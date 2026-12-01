@@ -217,6 +217,29 @@
   font-size: 15px;
 }
 
+.ai-video-player {
+  display: block;
+  padding: 0;
+  margin: 0;
+  border: 1px solid rgba(0, 224, 255, 0.28);
+  background: #0d0d12;
+  overflow: hidden;
+  box-shadow: 0 30px 80px -40px rgba(61, 90, 254, 0.6);
+}
+.ai-video-player video {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  background: #0d0d12;
+}
+.ai-page .ai-video-cap {
+  margin-top: 12px;
+  text-align: center;
+  color: var(--ai-muted);
+  font-size: 14px;
+}
+
 /* Question sections */
 .ai-qa {
   padding: clamp(56px, 7vw, 96px) 0 0;

@@ -300,6 +300,21 @@ function htmlFor(route) {
       })),
     });
     graph.push({
+      "@type": "VideoObject",
+      "@id": origin + "services/ai-marketing-automation/#video",
+      name: ar
+        ? "كيف يشتغل فريق التسويق بالذكاء الاصطناعي في دقيقة"
+        : "How the AI Marketing Team works, in one minute",
+      description: ar
+        ? "جولة 60 ثانية: بحث وتحليل منافسين، كتابة بالخليجي والإنجليزي، فحص جودة، موافقة الإدارة، نشر تلقائي، وتقارير وتنبيهات الإعلانات."
+        : "A 60-second tour: research and competitor analysis, Gulf Arabic and English writing, QA, management approval, auto-publishing, and ad reports and alerts.",
+      thumbnailUrl: origin + "video/ai-team-poster.jpg",
+      contentUrl: origin + "video/ai-team-ar.mp4",
+      uploadDate: "2026-12-01",
+      duration: "PT1M",
+      inLanguage: "ar",
+    });
+    graph.push({
       "@type": "FAQPage",
       mainEntity: [
         ...t.sections.map((x) => [x.q, x.a]),
