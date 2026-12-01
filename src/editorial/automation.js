@@ -1,6 +1,6 @@
 // Copy for the AI Marketing Team service page.
 // Numbers here must match the proof bank: 20–30+ clients and
-// 2,500–3,000 store orders a month across e-commerce clients.
+// 700–1,500 store orders a month across e-commerce clients.
 export const automationSlug = "ai-marketing-automation";
 
 export const automation = {
@@ -13,7 +13,7 @@ export const automation = {
     whatsappText: "AUTOMATE: أبغى أعرف أكثر عن فريق التسويق بالذكاء الاصطناعي",
     stats: [
       ["20–30+", "عميل في السعودية والخليج"],
-      ["2,500–3,000", "طلب شهريًا لمتاجر عملائي"],
+      ["700–1,500", "طلب شهريًا لمتاجر عملائي"],
       ["8", "أدوار في فريق المحتوى"],
       ["0", "منشور ينزل بدون موافقتك"],
     ],
@@ -186,7 +186,7 @@ export const automation = {
     whatsappText: "AUTOMATE: I want to know more about the AI Marketing Team",
     stats: [
       ["20–30+", "clients in Saudi Arabia & the GCC"],
-      ["2,500–3,000", "orders a month for client stores"],
+      ["700–1,500", "orders a month for client stores"],
       ["8", "roles in the content team"],
       ["0", "posts published without your approval"],
     ],
