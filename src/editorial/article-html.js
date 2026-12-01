@@ -4,6 +4,7 @@
 import { content } from "./articles.body.js";
 import { blog, articles } from "./articles.meta.js";
 import { platforms } from "./copy.js";
+import { automationSlug } from "./automation.js";
 
 const WHATSAPP = "970597200690";
 
@@ -61,17 +62,34 @@ export function articleHtml(slug, base = "/") {
   const d = articleData(slug);
   if (!d) return "";
   const { article } = d;
-  const service = platforms.find((p) => p.slug === article.service);
+  const ai = article.service === automationSlug;
+  const service = ai
+    ? { slug: automationSlug, name: "فريق التسويق بالذكاء الاصطناعي" }
+    : platforms.find((p) => p.slug === article.service);
   const servicePath = base + "services/" + service.slug + "/";
-  const cta = `
+  const cta = ai
+    ? `
+<aside class="article-cta">
+  <p class="eyebrow">${esc(service.name)}</p>
+  <p class="article-cta-title">تبي النظام كله يشتغل عندك جاهز؟</p>
+  <p>بحث، خطة محتوى فيها ريلز وفيديوهات، كتابة وتصميم، فحص جودة، موافقة، نشر مجدول، وتنبيهات لإعلاناتك. وما ينزل شي إلا بموافقتك.</p>
+  <a class="article-cta-link" href="${servicePath}">شوف الخدمة والفيديو</a>
+</aside>`
+    : `
 <aside class="article-cta">
   <p class="eyebrow">${esc(service.name)}</p>
   <p class="article-cta-title">تريد أن أراجع هذا في حسابك؟</p>
   <p>أدير حملات ${esc(service.name)} للمتاجر والشركات في السعودية والخليج، وأبدأ دائمًا بالتأكد من أن القياس صحيح.</p>
   <a class="article-cta-link" href="${servicePath}">تعرّف على خدمة إدارة ${esc(service.name)}</a>
 </aside>`;
-  const message = `AUDIT\nقرأت مقال «${article.title}» وأريد مراجعة حسابي. رابط متجري أو حسابي: `;
+  const keyword = ai ? "AUTOMATE" : "AUDIT";
+  const message = ai
+    ? `AUTOMATE\nقرأت مقال «${article.title}» وأبغى أعرف أكثر عن فريق التسويق بالذكاء الاصطناعي.`
+    : `AUDIT\nقرأت مقال «${article.title}» وأريد مراجعة حسابي. رابط متجري أو حسابي: `;
   const waURL = `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(message)}`;
+  const finalText = ai
+    ? "إذا تبي نشوف وين يوفر لك النظام وقت، أرسل «AUTOMATE» على واتساب ونحدد مكالمة قصيرة."
+    : "إذا تبي أراجع حسابك، أرسل «AUDIT» على واتساب مع رابط متجرك، وأحدد لك أهم 3 نقاط تبدأ فيها.";
   const body = d.body
     .replace("<!--cta-->", cta)
     .replaceAll('href="/', `href="${base}`)
@@ -118,7 +136,7 @@ ${
   </div>
 </aside>
 <div class="article-final-cta">
-  <p>إذا تبي أراجع حسابك، أرسل «AUDIT» على واتساب مع رابط متجرك، وأحدد لك أهم 3 نقاط تبدأ فيها.</p>
-  <a class="button" href="${esc(waURL)}" target="_blank" rel="noreferrer" data-track="click_whatsapp_cta">أرسل AUDIT على واتساب</a>
+  <p>${finalText}</p>
+  <a class="button" href="${esc(waURL)}" target="_blank" rel="noreferrer" data-track="click_whatsapp_cta">أرسل ${keyword} على واتساب</a>
 </div>`;
 }
