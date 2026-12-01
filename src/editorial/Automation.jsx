@@ -1,4 +1,4 @@
-import { routePath } from "../paths";
+import { routePath, sitePath } from "../paths";
 import { automation } from "./automation.js";
 import { content } from "./copy";
 import "./automation.css";
@@ -25,15 +25,6 @@ function Spark() {
     </svg>
   );
 }
-function Play() {
-  return (
-    <svg viewBox="0 0 64 64" aria-hidden="true">
-      <circle cx="32" cy="32" r="31" fill="none" stroke="currentColor" />
-      <path d="M26 20l18 12-18 12z" fill="currentColor" />
-    </svg>
-  );
-}
-
 export function AutomationPage({ lang }) {
   const t = automation[lang];
   const pricingHref = "#pricing";
@@ -74,15 +65,19 @@ export function AutomationPage({ lang }) {
       </section>
 
       <section className="ai-wrap ai-video-section">
-        <div
-          className="ai-video"
-          role="img"
-          aria-label={t.videoLabel}
-          data-video-slot="ai-intro"
-        >
-          <Play />
-          <span>{t.videoNote}</span>
-        </div>
+        <figure className="ai-video ai-video-player" data-video-slot="ai-intro">
+          <video
+            controls
+            playsInline
+            preload="none"
+            poster={sitePath("video/ai-team-poster.jpg")}
+            aria-label={t.videoLabel}
+            onPlay={() => track("play_service_video", "ai-intro")}
+          >
+            <source src={sitePath("video/ai-team-ar.mp4")} type="video/mp4" />
+          </video>
+        </figure>
+        <p className="ai-video-cap">{t.videoNote}</p>
       </section>
 
       <section className="ai-wrap ai-qa" id={t.sections[0].id}>
@@ -229,4 +224,3 @@ export function AutomationPage({ lang }) {
     </div>
   );
 }
-

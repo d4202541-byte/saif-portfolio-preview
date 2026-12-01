@@ -18,7 +18,7 @@ export const automation = {
       ["0", "منشور ينزل بدون موافقتك"],
     ],
     videoLabel: "فيديو النظام وهو يشتغل",
-    videoNote: "مكان الفيديو: جولة 60 ثانية من البحث إلى النشر",
+    videoNote: "دقيقة واحدة: من البحث إلى النشر وتنبيهات الإعلانات",
     sections: [
       {
         id: "team",
@@ -192,7 +192,7 @@ export const automation = {
     ],
     videoLabel: "Video of the system at work",
     videoNote:
-      "Video placeholder: a 60-second tour from research to publishing",
+      "One minute, from research to publishing and ad alerts (Arabic, with subtitles)",
     sections: [
       {
         id: "team",
