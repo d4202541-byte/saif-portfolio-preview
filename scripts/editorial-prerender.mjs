@@ -348,7 +348,9 @@ function htmlFor(route) {
     });
   }
   if (article) {
-    const service = platforms.find((p) => p.slug === article.service);
+    const service = platforms.find((p) => p.slug === article.service) || {
+      slug: article.service,
+    };
     graph.push({
       "@type": "BlogPosting",
       "@id": origin + path + "#article",
