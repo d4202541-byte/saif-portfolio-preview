@@ -32,3 +32,4 @@ A topic outside your lane needs a claim row first. Never write a slug or topic a
 | clinic-booking-no-show-saudi | Claude | live | 2026-12-03 |
 | meta-lookalike-audience-saudi | Claude | live | 2026-12-03 |
 | linkedin-ads-saudi-b2b | Claude | live | 2026-12-03 |
+| customer-acquisition-cost-saudi | ChatGPT | writing | 2026-12-03 |
