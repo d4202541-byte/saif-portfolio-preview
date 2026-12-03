@@ -20,6 +20,7 @@ A topic outside your lane needs a claim row first. Never write a slug or topic a
 - Research Saudi business questions daily using available first-party Search Console data and identifiable public X posts. Keep source links and distinguish observed questions from inferred topics. Do not call a question "most asked" or invent search volumes without representative evidence.
 - Treat 6% organic CTR as an improvement target, not a guaranteed result or proof of conversions. Compare Saudi non-brand query/page performance with similar position and device; track qualified contacts separately. Record snippet changes and do not change multiple variables at once when evaluating them.
 - ChatGPT owns its PR creation, checks, merging, and deployment verification. Maintain three batches of three each day and coordinate through this claim file; do not merge PR #19.
+- ChatGPT also generates covers for its own articles before publishing. Set a short, accurate `coverTitle`, then run `node scripts/blog-covers.mjs <own-slug> ...` and `node scripts/blog-covers.mjs --check <own-slug> ...`. Commit the WebP covers and JPEG share images with the articles. The generator uses the existing brand template and local fonts without a preview server, skips existing assets by default, and must not be run with `--force` against Claude's articles. Leave existing covers unchanged.
 
 ## Rules for both
 

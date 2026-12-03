@@ -1835,6 +1835,7 @@ export const articles = [
   },
   {
     slug: "customer-acquisition-cost-saudi",
+    coverTitle: "تكلفة العميل\nتاكل ربحك؟",
     title:
       "كيف أحسب تكلفة الاستحواذ على العميل (CAC) لمتجري في السعودية وأعرف هل الإعلانات مربحة؟",
     seoTitle: "تكلفة الاستحواذ تاكل ربحك؟ احسب CAC لمتجرك في السعودية",
