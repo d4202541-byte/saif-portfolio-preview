@@ -43,3 +43,11 @@ A topic outside your lane needs a claim row first. Never write a slug or topic a
 | meta-lookalike-audience-saudi | Claude | live | 2026-12-03 |
 | linkedin-ads-saudi-b2b | Claude | live | 2026-12-03 |
 | customer-acquisition-cost-saudi | ChatGPT | live | 2026-12-03 |
+| increase-average-order-value-saudi | ChatGPT | live | 2026-12-03 |
+| whatsapp-abandoned-cart-recovery-saudi | ChatGPT | live | 2026-12-03 |
+| best-ad-schedule-saudi | ChatGPT | live | 2026-12-03 |
+| product-page-for-ads-saudi | ChatGPT | live | 2026-12-03 |
+| furniture-store-ads-saudi | ChatGPT | live | 2026-12-03 |
+| gifts-flowers-ads-saudi | ChatGPT | live | 2026-12-03 |
+| menswear-store-ads-saudi | ChatGPT | live | 2026-12-03 |
+| specialty-coffee-store-ads-saudi | ChatGPT | live | 2026-12-03 |
