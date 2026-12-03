@@ -142,31 +142,37 @@ export function AutomationPage({ lang }) {
       <section className="ai-wrap ai-pricing" id="pricing">
         <h2>{t.pricingQ}</h2>
         <p className="ai-answer">{t.pricingA}</p>
-        <div className="ai-plan-grid">
-          {t.plans.map((p) => (
-            <article
-              key={p.name}
-              className={"ai-plan" + (p.popular ? " is-popular" : "")}
-            >
-              {p.popular && <span className="ai-badge">{t.popular}</span>}
-              <h3>{p.name}</h3>
-              <p className="ai-plan-for">{p.for}</p>
-              <p className="ai-price">
-                <small>{t.from}</small>
-                <strong dir="ltr">{p.price}</strong>
-                <small>{t.perMonth}</small>
-              </p>
-              <p className="ai-setup">
-                <span dir="ltr">{p.setup}</span> {t.sar} · {t.setup}
-              </p>
+        <article className="ai-plan ai-custom is-popular">
+          <h3>{t.custom.name}</h3>
+          <p className="ai-plan-for">{t.custom.for}</p>
+          <div className="ai-custom-cols">
+            <div>
+              <p className="ai-setup">{t.custom.itemsTitle}</p>
               <ul>
-                {p.items.map((item) => (
+                {t.custom.items.map((item) => (
                   <li key={item}>{item}</li>
                 ))}
               </ul>
-            </article>
-          ))}
-        </div>
+            </div>
+            <div>
+              <p className="ai-setup">{t.custom.factorsTitle}</p>
+              <ul>
+                {t.custom.factors.map((item) => (
+                  <li key={item}>{item}</li>
+                ))}
+              </ul>
+            </div>
+          </div>
+          <a
+            className="ai-btn ai-plan-cta"
+            href={wa(lang, t.whatsappText)}
+            target="_blank"
+            rel="noreferrer"
+            onClick={() => track("click_whatsapp_cta", "ai-plan")}
+          >
+            {t.custom.cta}
+          </a>
+        </article>
         <p className="ai-offer">{t.launchOffer}</p>
       </section>
 

@@ -98,7 +98,7 @@ const seo = {
     ],
     automation: [
       "كيف تأتمت المحتوى والحملات الإعلانية بالذكاء الاصطناعي في السعودية والخليج؟ | سيف الشرفا",
-      "فريق تسويق بالذكاء الاصطناعي: بحث وتحليل منافسين ومحتوى بالخليجي وفحص جودة ونشر تلقائي بعد موافقتك، مع أتمتة تقارير ميتا وقوقل. الباقات تبدأ من 3,900 ريال شهريًا.",
+      "فريق تسويق بالذكاء الاصطناعي: بحث وتحليل منافسين ومحتوى بلغة جمهورك وفحص جودة ونشر تلقائي بعد موافقتك، مع أتمتة تقارير ميتا وقوقل. السعر حسب احتياجك بعد مكالمة قصيرة.",
     ],
     "meta-ads":
       "إدارة إعلانات فيسبوك وإنستغرام في السعودية والخليج | سيف الشرفا",
@@ -120,7 +120,7 @@ const seo = {
     ],
     automation: [
       "How can GCC businesses automate content and ad campaigns with AI? | Saif Shorfa",
-      "An AI marketing team: research, competitor analysis, Gulf Arabic and English content, QA and auto-publishing after your approval, plus automated Meta and Google reporting. Plans from SAR 3,900 a month.",
+      "An AI marketing team: research, competitor analysis, content in your audience's language, QA and auto-publishing after your approval, plus automated Meta and Google reporting. Pricing after a short call.",
     ],
     "meta-ads": "Meta Ads Management for Saudi & GCC Businesses | Saif Shorfa",
     "google-ads":
@@ -286,18 +286,12 @@ function htmlFor(route) {
         "Oman",
       ],
       availableLanguage: ["ar", "en"],
-      offers: t.plans.map((p) => ({
+      offers: {
         "@type": "Offer",
-        name: p.name,
-        price: p.price.replace(",", ""),
-        priceCurrency: "SAR",
-        priceSpecification: {
-          "@type": "UnitPriceSpecification",
-          price: p.price.replace(",", ""),
-          priceCurrency: "SAR",
-          unitText: "MONTH",
-        },
-      })),
+        name: t.custom.name,
+        description: t.pricingA,
+        availability: "https://schema.org/InStock",
+      },
     });
     graph.push({
       "@type": "VideoObject",
