@@ -154,7 +154,7 @@ export function AutomationPage({ lang }) {
               <p className="ai-price">
                 <small>{t.from}</small>
                 <strong dir="ltr">{p.price}</strong>
-                <small>{t.perMonth}</small>
+                <small>{p.unit || t.perMonth}</small>
               </p>
               <p className="ai-setup">
                 <span dir="ltr">{p.setup}</span> {t.sar} · {t.setup}
