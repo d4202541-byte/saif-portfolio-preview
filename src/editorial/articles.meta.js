@@ -1833,6 +1833,26 @@ export const articles = [
     updated: "2026-12-03",
     readMinutes: 6,
   },
+  {
+    slug: "customer-acquisition-cost-saudi",
+    title:
+      "كيف أحسب تكلفة الاستحواذ على العميل (CAC) لمتجري في السعودية وأعرف هل الإعلانات مربحة؟",
+    seoTitle: "تكلفة الاستحواذ تاكل ربحك؟ احسب CAC لمتجرك في السعودية",
+    description:
+      "عملاء جدد وربح أقل؟ احسب تكلفة الاستحواذ على العميل لمتجرك في السعودية بعد الإعلانات والإدارة والتصاميم. وحدد كم تقدر تدفع قبل ما تزيد الميزانية.",
+    targetKeyword: "تكلفة الاستحواذ على العميل في السعودية",
+    secondaryKeywords: [
+      "حساب CAC للمتاجر الإلكترونية",
+      "الفرق بين CAC وتكلفة الشراء",
+      "تكلفة اكتساب العميل الجديد",
+    ],
+    category: "strategy",
+    service: "meta-ads",
+    cta: "whatsapp",
+    published: "2026-12-03",
+    updated: "2026-12-03",
+    readMinutes: 6,
+  },
 ].map((a) => ({
   ...a,
   cover: {
