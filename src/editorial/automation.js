@@ -81,11 +81,11 @@ export const automation = {
     ],
     pricingQ: "هل في باقات جاهزة، وكيف يتحدد السعر؟",
     pricingA:
-      "ما في باقة جاهزة تنفع للكل. الخدمة وحدة، ونفصّلها على بزنسك: نسمع وش تحتاج بمكالمة قصيرة، ونختار معك الأدوار والمنصات وكمية المحتوى، وبعدها يوصلك عرض وسعر على مقاسك. أرسل AUTOMATE على واتساب ونرتب المكالمة.",
+      "ما في باقة جاهزة تنفع للكل. الخدمة وحدة، ونفصّلها على بزنسك: كل الأدوار أساسية ومتاحة لك، ونخصصها حسب طلبك. نسمع وش تحتاج بمكالمة قصيرة، ونضبط معك المنصات وكمية المحتوى وتركيز البحث والإعلانات، وبعدها يوصلك عرض وسعر على مقاسك. أرسل AUTOMATE على واتساب ونرتب المكالمة.",
     custom: {
       name: "فريق تسويق بالذكاء الاصطناعي، مفصّل على بزنسك",
       for: "لمتجر أو شركة أو براند في السعودية والخليج",
-      itemsTitle: "نختار منها اللي يحتاجه بزنسك",
+      itemsTitle: "كلها أساسية ومتاحة لبزنسك",
       items: [
         "بحث السوق والترند وأسئلة جمهورك",
         "تحليل المنافسين وعروضهم وإعلاناتهم",
@@ -97,7 +97,7 @@ export const automation = {
         "تقارير يومية وتنبيهات لما ترتفع تكلفة الطلب",
         "ربط طلبات سلة أو زد بالتقارير",
       ],
-      factorsTitle: "وش يحدد شكل العرض؟",
+      factorsTitle: "ونخصصها حسب طلبك",
       factors: [
         "نوع بزنسك وهدفك: مبيعات، حجوزات، أو حضور براند",
         "عدد الصفحات والمنصات",
@@ -241,11 +241,11 @@ export const automation = {
     ],
     pricingQ: "Are there fixed packages, and how is pricing set?",
     pricingA:
-      "There is no one-size package. It is one service, tailored to your business: we hear what you need on a short call, choose the roles, platforms and content volume with you, then you get a proposal and price built for you. Send AUTOMATE on WhatsApp and we will book the call.",
+      "There is no one-size package. It is one service, tailored to your business: every role is essential and included, and we tailor each one to your request. We hear what you need on a short call, set the platforms, content volume and research and ads focus with you, then you get a proposal and price built for you. Send AUTOMATE on WhatsApp and we will book the call.",
     custom: {
       name: "An AI marketing team, tailored to your business",
       for: "For stores, companies and brands in Saudi Arabia and the GCC",
-      itemsTitle: "We pick what your business needs from",
+      itemsTitle: "All essential, all included",
       items: [
         "Market, trend and audience-question research",
         "Competitor analysis: offers and running ads",
@@ -257,7 +257,7 @@ export const automation = {
         "Daily reports and alerts when cost per order rises",
         "Salla or Zid orders linked to reports",
       ],
-      factorsTitle: "What shapes your proposal?",
+      factorsTitle: "Tailored to your request",
       factors: [
         "Your business and goal: sales, bookings or brand presence",
         "Number of pages and platforms",
