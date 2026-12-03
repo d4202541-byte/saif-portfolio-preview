@@ -286,13 +286,11 @@ function htmlFor(route) {
         "Oman",
       ],
       availableLanguage: ["ar", "en"],
-      hasOfferCatalog: {
-        "@type": "OfferCatalog",
-        name: t.pricingQ,
-        itemListElement: t.plans.map((p) => ({
-          "@type": "Offer",
-          itemOffered: { "@type": "Service", name: p.name, description: p.for },
-        })),
+      offers: {
+        "@type": "Offer",
+        name: t.custom.name,
+        description: t.pricingA,
+        availability: "https://schema.org/InStock",
       },
     });
     graph.push({
