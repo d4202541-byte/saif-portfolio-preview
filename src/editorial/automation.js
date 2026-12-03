@@ -9,7 +9,7 @@ export const automation = {
     title: "فريق تسويق بالذكاء الاصطناعي يشتغل 24 ساعة، وأنت توافق فقط",
     lead: "بحث، تحليل منافسين، محتوى حسب بزنسك ولغة جمهورك ونيشك، فحص جودة، ونشر تلقائي، مع أتمتة لتقارير حملاتك. كل شيء يمر على موافقتك قبل ما ينزل.",
     ctaPrimary: "أرسل AUTOMATE على واتساب",
-    ctaSecondary: "شوف الباقات والأسعار",
+    ctaSecondary: "شوف الباقات",
     whatsappText: "AUTOMATE: أبغى أعرف أكثر عن فريق التسويق بالذكاء الاصطناعي",
     stats: [
       ["20–30+", "عميل في السعودية والخليج"],
@@ -79,20 +79,15 @@ export const automation = {
         "اقرأ المقالات",
       ],
     ],
-    pricingQ: "كم تكلفة أتمتة التسويق بالذكاء الاصطناعي في السعودية والخليج؟",
+    pricingQ: "وش تشمل باقات فريق التسويق بالذكاء الاصطناعي، وكيف يتحدد السعر؟",
     pricingA:
-      "إدارة الحملات تبدأ من 950 ريال شهريًا لكل حساب إعلاني، وفريق المحتوى من 2,250 ريال شهريًا لـ 2 إلى 3 صفحات، والفريق الكامل من 2,990 ريال. مع رسوم تأسيس بسيطة لمرة واحدة، والسعر النهائي يعتمد على عدد الصفحات والحسابات الإعلانية.",
-    from: "تبدأ من",
-    perMonth: "ريال / شهريًا",
-    setup: "تأسيس لمرة واحدة",
-    sar: "ريال",
+      "عندنا 3 باقات: إدارة الحملات، فريق المحتوى، وفريق تسويق كامل. السعر يتحدد بعد مكالمة قصيرة حسب احتياجك: عدد الصفحات، كمية المحتوى، وعدد الحسابات الإعلانية. أرسل AUTOMATE على واتساب ونرتب المكالمة.",
+    priceNote: "السعر حسب احتياجك",
+    planCta: "اطلب السعر على واتساب",
     popular: "الأكثر طلبًا",
     plans: [
       {
         name: "إدارة الحملات",
-        price: "950",
-        unit: "ريال / شهريًا لكل حساب إعلاني",
-        setup: "490",
         for: "متجر أو شركة عندها إعلانات شغالة",
         items: [
           "إدارة حملات ميتا أو قوقل أو تيك توك أو سناب",
@@ -105,8 +100,6 @@ export const automation = {
       },
       {
         name: "فريق المحتوى",
-        price: "2,250",
-        setup: "750",
         for: "براند يبي حضور قوي على 2 إلى 3 صفحات",
         items: [
           "بحث سوق وتحليل منافسين كل شهر",
@@ -120,8 +113,6 @@ export const automation = {
       },
       {
         name: "فريق تسويق كامل",
-        price: "2,990",
-        setup: "990",
         for: "اللي يبي المحتوى والإعلانات بنظام واحد",
         popular: true,
         items: [
@@ -191,7 +182,7 @@ export const automation = {
       "An AI marketing team that works around the clock. You just approve.",
     lead: "Research, competitor analysis, Gulf Arabic and English content, quality checks and auto-publishing, plus automated ad reporting. Nothing goes live without your approval.",
     ctaPrimary: "Send AUTOMATE on WhatsApp",
-    ctaSecondary: "See plans and pricing",
+    ctaSecondary: "See the packages",
     whatsappText: "AUTOMATE: I want to know more about the AI Marketing Team",
     stats: [
       ["20–30+", "clients in Saudi Arabia & the GCC"],
@@ -269,20 +260,15 @@ export const automation = {
       ],
     ],
     pricingQ:
-      "How much does AI marketing automation cost in Saudi Arabia and the GCC?",
+      "What do the AI Marketing Team packages include, and how is pricing set?",
     pricingA:
-      "Campaign management starts at SAR 950 a month per ad account, the Content Team at SAR 2,250 a month for 2 to 3 pages, and the Full Marketing Team at SAR 2,990. Plus a small one-time setup fee; the final price depends on the number of pages and ad accounts.",
-    from: "From",
-    perMonth: "SAR / month",
-    setup: "one-time setup",
-    sar: "SAR",
+      "There are 3 packages: Campaign Management, Content Team and Full Marketing Team. Pricing is set after a short call, based on what you need: number of pages, content volume and ad accounts. Send AUTOMATE on WhatsApp and we will book the call.",
+    priceNote: "Priced to your needs",
+    planCta: "Ask for a quote on WhatsApp",
     popular: "Most popular",
     plans: [
       {
         name: "Campaign Management",
-        price: "950",
-        unit: "SAR / month per ad account",
-        setup: "490",
         for: "A store or business already running ads",
         items: [
           "Meta, Google, TikTok or Snapchat campaigns managed",
@@ -295,8 +281,6 @@ export const automation = {
       },
       {
         name: "Content Team",
-        price: "2,250",
-        setup: "750",
         for: "A brand that wants a strong presence on 2 to 3 pages",
         items: [
           "Monthly market research and competitor analysis",
@@ -310,8 +294,6 @@ export const automation = {
       },
       {
         name: "Full Marketing Team",
-        price: "2,990",
-        setup: "990",
         for: "Content and ads in one system",
         popular: true,
         items: [

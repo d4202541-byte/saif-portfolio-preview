@@ -151,19 +151,21 @@ export function AutomationPage({ lang }) {
               {p.popular && <span className="ai-badge">{t.popular}</span>}
               <h3>{p.name}</h3>
               <p className="ai-plan-for">{p.for}</p>
-              <p className="ai-price">
-                <small>{t.from}</small>
-                <strong dir="ltr">{p.price}</strong>
-                <small>{p.unit || t.perMonth}</small>
-              </p>
-              <p className="ai-setup">
-                <span dir="ltr">{p.setup}</span> {t.sar} · {t.setup}
-              </p>
+              <p className="ai-setup">{t.priceNote}</p>
               <ul>
                 {p.items.map((item) => (
                   <li key={item}>{item}</li>
                 ))}
               </ul>
+              <a
+                className="ai-btn ai-plan-cta"
+                href={wa(lang, t.whatsappText)}
+                target="_blank"
+                rel="noreferrer"
+                onClick={() => track("click_whatsapp_cta", "ai-plan")}
+              >
+                {t.planCta}
+              </a>
             </article>
           ))}
         </div>
