@@ -70,11 +70,20 @@ export function AutomationPage({ lang }) {
             controls
             playsInline
             preload="none"
-            poster={sitePath("video/ai-team-poster.jpg")}
+            poster={sitePath(
+              lang === "ar"
+                ? "video/ai-team-poster.jpg"
+                : "video/ai-team-poster-en.jpg",
+            )}
             aria-label={t.videoLabel}
             onPlay={() => track("play_service_video", "ai-intro")}
           >
-            <source src={sitePath("video/ai-team-ar.mp4")} type="video/mp4" />
+            <source
+              src={sitePath(
+                "video/ai-team-" + (lang === "ar" ? "ar" : "en") + ".mp4",
+              )}
+              type="video/mp4"
+            />
           </video>
         </figure>
         <p className="ai-video-cap">{t.videoNote}</p>
