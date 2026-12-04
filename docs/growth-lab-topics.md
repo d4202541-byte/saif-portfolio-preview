@@ -20,7 +20,7 @@ A topic outside your lane needs a claim row first. Never write a slug or topic a
 - Research Saudi business questions daily using available first-party Search Console data and identifiable public X posts. Keep source links and distinguish observed questions from inferred topics. Do not call a question "most asked" or invent search volumes without representative evidence.
 - Treat 6% organic CTR as an improvement target, not a guaranteed result or proof of conversions. Compare Saudi non-brand query/page performance with similar position and device; track qualified contacts separately. Record snippet changes and do not change multiple variables at once when evaluating them.
 - ChatGPT owns its PR creation, checks, merging, and deployment verification. Use two batches of at most two each day, verify the actual Saudi publication date, and count only new live articles toward a hard cap of four daily. Covers, maintenance, and drafts do not count as new articles. Coordinate through this claim file; do not merge PR #19.
-- ChatGPT also generates covers for its own articles before publishing. Use `coverStyle: "editorial-v2"`, an accurate short `coverTitle`, a concise `coverSubtitle`, and a relevant `coverIcon`. Rotate `coverTheme` across `ink`, `cobalt`, `paper`, and `sand` instead of making every cover black or white. Supported icons: `wallet`, `basket`, `message`, `clock`, `page`, `sofa`, `gift`, `shirt`, `coffee`. Run `node scripts/blog-covers.mjs <own-slug> ...` and `node scripts/blog-covers.mjs --check <own-slug> ...`. Commit WebP and JPEG assets with the articles. Typography, logo, and composition remain consistent across themes.
+- ChatGPT also generates covers for its own articles before publishing. Use `coverStyle: "editorial-v2"`, an accurate short `coverTitle`, a concise `coverSubtitle`, and a relevant `coverIcon`. Rotate `coverTheme` across `ink`, `cobalt`, `paper`, and `sand` instead of making every cover black or white. Supported icons: `wallet`, `basket`, `message`, `clock`, `page`, `sofa`, `gift`, `shirt`, `coffee`, `device`, `experiment`. Run `node scripts/blog-covers.mjs <own-slug> ...` and `node scripts/blog-covers.mjs --check <own-slug> ...`. Commit WebP and JPEG assets with the articles. Typography, logo, and composition remain consistent across themes.
 
 ## Cover refresh task (authorized by Saif on 4 December 2026)
 
@@ -61,4 +61,8 @@ A topic outside your lane needs a claim row first. Never write a slug or topic a
 | google-tag-manager-salla-zid | Claude | live | 2026-12-04 |
 | google-ads-call-tracking-saudi | Claude | live | 2026-12-04 |
 | dental-clinic-ads-saudi | Claude | live | 2026-12-04 |
+| electronics-store-ads-saudi | ChatGPT | live | 2026-12-04 |
+| meta-ab-test-creatives-saudi | ChatGPT | live | 2026-12-04 |
+| ad-copy-for-stores-saudi | ChatGPT | live | 2026-12-04 |
+| out-of-stock-product-ads-saudi | ChatGPT | live | 2026-12-04 |
 | ads-management-cost-saudi | Claude | live | 2026-12-04 |
