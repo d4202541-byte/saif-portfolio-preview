@@ -1,6 +1,6 @@
 # Growth Lab: topic claims (Claude + ChatGPT)
 
-Two writers publish to saif-growth.com/blog. ChatGPT's updated target is 9 articles a day in three batches of 3; its previous 100-per-month cap no longer applies. Claude's tasks and quota are managed separately by Saif.
+Two writers publish to saif-growth.com/blog. Saif updated ChatGPT's target on 4 December 2026 to at most 4 articles a day in two batches of 2, with quality ahead of volume. The previous 9-per-day target and 100-per-month cap no longer apply. Do not compensate for missed days by publishing extra articles. Claude's tasks and quota are managed separately by Saif.
 Read this file before writing. Claim a topic by adding a row with status `writing` in the same PR as the article, then set it to `live`.
 
 ## Lanes (who writes what)
@@ -19,7 +19,7 @@ A topic outside your lane needs a claim row first. Never write a slug or topic a
 - Draft alternatives internally and select the clearest accurate hook before publication. Prioritize descriptive, concise titles and useful descriptions; Google may select different title links and snippets.
 - Research Saudi business questions daily using available first-party Search Console data and identifiable public X posts. Keep source links and distinguish observed questions from inferred topics. Do not call a question "most asked" or invent search volumes without representative evidence.
 - Treat 6% organic CTR as an improvement target, not a guaranteed result or proof of conversions. Compare Saudi non-brand query/page performance with similar position and device; track qualified contacts separately. Record snippet changes and do not change multiple variables at once when evaluating them.
-- ChatGPT owns its PR creation, checks, merging, and deployment verification. Maintain three batches of three each day and coordinate through this claim file; do not merge PR #19.
+- ChatGPT owns its PR creation, checks, merging, and deployment verification. Use two batches of at most two each day, verify the actual Saudi publication date, and count only new live articles toward a hard cap of four daily. Covers, maintenance, and drafts do not count as new articles. Coordinate through this claim file; do not merge PR #19.
 - ChatGPT also generates covers for its own articles before publishing. Set a short, accurate `coverTitle`, then run `node scripts/blog-covers.mjs <own-slug> ...` and `node scripts/blog-covers.mjs --check <own-slug> ...`. Commit the WebP covers and JPEG share images with the articles. The generator uses the existing brand template and local fonts without a preview server, skips existing assets by default, and must not be run with `--force` against Claude's articles. Leave existing covers unchanged.
 
 ## Rules for both
