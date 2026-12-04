@@ -1805,6 +1805,11 @@ export const articles = [
   },
   {
     slug: "customer-acquisition-cost-saudi",
+    coverStyle: "editorial-v2",
+    coverTheme: "ink",
+    coverIcon: "wallet",
+    coverSubtitle: "افهم تكلفة الاستحواذ قبل ما توسّع إعلانك",
+    coverRefreshed: "2026-12-04",
     coverTitle: "تكلفة العميل\nتاكل ربحك؟",
     title:
       "كيف أحسب تكلفة الاستحواذ على العميل (CAC) لمتجري في السعودية وأعرف هل الإعلانات مربحة؟",
@@ -1826,6 +1831,11 @@ export const articles = [
   },
   {
     slug: "increase-average-order-value-saudi",
+    coverStyle: "editorial-v2",
+    coverTheme: "cobalt",
+    coverIcon: "basket",
+    coverSubtitle: "كبّر قيمة السلة مع الحفاظ على الهامش",
+    coverRefreshed: "2026-12-04",
     coverTitle: "السلة صغيرة\nوالإعلان مكلف؟",
     title:
       "كيف أرفع متوسط قيمة الطلب في متجري على سلة أو زد في السعودية بدون ما أرفع الأسعار؟",
@@ -1847,6 +1857,11 @@ export const articles = [
   },
   {
     slug: "whatsapp-abandoned-cart-recovery-saudi",
+    coverStyle: "editorial-v2",
+    coverTheme: "paper",
+    coverIcon: "message",
+    coverSubtitle: "ساعد العميل يرجع بدون رسائل مزعجة",
+    coverRefreshed: "2026-12-04",
     coverTitle: "السلة متروكة\nوالعميل متردد؟",
     title:
       "كيف أسترجع السلات المتروكة بالواتساب لمتجري في السعودية بدون ما أزعج العميل أو أوزع خصومات؟",
@@ -1868,6 +1883,11 @@ export const articles = [
   },
   {
     slug: "best-ad-schedule-saudi",
+    coverStyle: "editorial-v2",
+    coverTheme: "sand",
+    coverIcon: "clock",
+    coverSubtitle: "اختبر التوقيت من طلبات متجرك الفعلية",
+    coverRefreshed: "2026-12-04",
     coverTitle: "تصرف بوقت غلط؟\nافحص جدول إعلانك",
     title:
       "وش أفضل وقت لتشغيل إعلانات متجري في السعودية، وكيف أعرف إذا جدولة الإعلانات توفر أو تضيع مبيعات؟",
@@ -1889,6 +1909,11 @@ export const articles = [
   },
   {
     slug: "product-page-for-ads-saudi",
+    coverStyle: "editorial-v2",
+    coverTheme: "cobalt",
+    coverIcon: "page",
+    coverSubtitle: "خل الصفحة تكمل الوعد اللي في الإعلان",
+    coverRefreshed: "2026-12-04",
     coverTitle: "الإعلان يجيب زيارات\nوالصفحة ما تقنع؟",
     title:
       "كيف أسوي صفحة منتج تقنع الزائر اللي جاء من الإعلان ويكمل شراءه من متجري في السعودية؟",
