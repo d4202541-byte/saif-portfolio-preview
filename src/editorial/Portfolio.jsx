@@ -13,6 +13,7 @@ import {
   aboutDetails,
   consultation,
   servicePages,
+  serviceMenu,
 } from "./services-content.js";
 
 function Arrow({ diagonal = false }) {
@@ -508,8 +509,24 @@ function PlatformIcon({ slug }) {
     </span>
   );
 }
+function offerHref(o, lang, c) {
+  if (o.route === "automation") return routePath(lang, "automation");
+  if (o.route === "service") return routePath(lang, "service", o.slug);
+  if (o.anchor) return o.anchor;
+  return (
+    "https://wa.me/" + c.contacts.whatsapp + "?text=" + encodeURIComponent(o.wa)
+  );
+}
 function Services({ c, l, lang, directory = false }) {
   const Heading = directory ? "h1" : "h2";
+  const m = serviceMenu[lang];
+  const byId = Object.fromEntries(m.offers.map((o) => [o.id, o]));
+  const [featured, ...rest] = m.offers;
+  const waAI =
+    "https://wa.me/" +
+    c.contacts.whatsapp +
+    "?text=" +
+    encodeURIComponent(featured.wa);
   return (
     <section id="services" className="services-section section container">
       <SectionLabel>{l.services}</SectionLabel>
@@ -517,47 +534,101 @@ function Services({ c, l, lang, directory = false }) {
         <Heading>
           {directory ? servicePages.hub[lang].h1 : c.services.heading}
         </Heading>
-        {directory && <p>{servicePages.hub[lang].intro}</p>}
+        <p>{directory ? servicePages.hub[lang].intro : m.intro}</p>
       </div>
-      <div className="platform-grid">
-        {platforms.map((p) => (
+      {directory && <h2 className="offer-menu-title">{m.title}</h2>}
+      <article className="offer-featured" data-reveal>
+        <div className="offer-featured-copy">
+          <span className="offer-badge">{m.newBadge}</span>
+          <span className="eyebrow">{featured.tag}</span>
+          <h3>{featured.name}</h3>
+          <p>{featured.summary}</p>
+          <p className="offer-fit">
+            <strong>{m.bestFor}</strong> {featured.bestFor}
+          </p>
+        </div>
+        <div className="offer-featured-side">
+          <ul>
+            {featured.points.map((pt) => (
+              <li key={pt}>{pt}</li>
+            ))}
+          </ul>
           <a
-            className="platform-card"
-            href={routePath(lang, "service", p.slug)}
-            key={p.slug}
-            data-reveal
+            className="offer-featured-cta"
+            href={offerHref(featured, lang, c)}
+            onClick={() => track("click_service_card", "ai")}
           >
-            <div className="platform-top">
-              <span className="eyebrow">{p.tag}</span>
-              <PlatformIcon slug={p.slug} />
-            </div>
-            <h3 dir="ltr">
-              {p.name}
-              <Arrow diagonal />
-            </h3>
-            <p>{p[lang].description}</p>
-            <span className="text-link">
-              {l.serviceLink}
-              <Arrow />
-            </span>
+            {featured.cta}
+            <Arrow />
           </a>
-        ))}
+          <a
+            className="offer-featured-wa"
+            href={waAI}
+            target="_blank"
+            rel="noreferrer"
+            onClick={() => track("click_whatsapp_cta", "services-ai")}
+          >
+            {featured.waLabel}
+          </a>
+        </div>
+      </article>
+      <div className="offer-grid">
+        {rest.map((o) => {
+          const external = !o.route && !o.anchor;
+          return (
+            <a
+              className="offer-card"
+              href={offerHref(o, lang, c)}
+              key={o.id}
+              data-reveal
+              {...(external ? { target: "_blank", rel: "noreferrer" } : {})}
+              onClick={() => track("click_service_card", o.id)}
+            >
+              <div className="platform-top">
+                <span className="eyebrow" dir="ltr">
+                  {o.tag}
+                </span>
+                {o.slug && <PlatformIcon slug={o.slug} />}
+              </div>
+              <h3>{o.name}</h3>
+              <p>{o.summary}</p>
+              <p className="offer-fit">
+                <strong>{m.bestFor}</strong> {o.bestFor}
+              </p>
+              <ul>
+                {o.points.map((pt) => (
+                  <li key={pt}>{pt}</li>
+                ))}
+              </ul>
+              <span className="text-link">
+                {o.cta}
+                <Arrow />
+              </span>
+            </a>
+          );
+        })}
       </div>
       {directory && (
-        <a
-          className="services-ai-link text-link"
-          href={routePath(lang, "automation")}
-        >
-          {lang === "ar"
-            ? "فريق تسويق بالذكاء الاصطناعي: محتوى ونشر وتقارير إعلانات تلقائية"
-            : "AI marketing team: automated content, publishing and ad reports"}
-          <Arrow />
-        </a>
+        <div className="offer-guide" aria-labelledby="offer-guide-title">
+          <h2 id="offer-guide-title">{m.guideTitle}</h2>
+          <ul>
+            {m.guide.map(([problem, id]) => (
+              <li key={problem}>
+                <span>{problem}</span>
+                <a
+                  href={offerHref(byId[id], lang, c)}
+                  {...(!byId[id].route && !byId[id].anchor
+                    ? { target: "_blank", rel: "noreferrer" }
+                    : {})}
+                >
+                  <small>{m.guideGo}</small> {byId[id].name}
+                  <Arrow />
+                </a>
+              </li>
+            ))}
+          </ul>
+        </div>
       )}
-      <div className="capability-ribbon">
-        <span>{l.capability}</span>
-        <p dir="ltr">{l.capabilityBody}</p>
-      </div>
       {!directory && (
         <a
           className="text-link services-all"

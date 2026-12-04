@@ -94,8 +94,8 @@ const seo = {
       "سيف الشرفا متخصص مستقل في إدارة إعلانات Meta وGoogle وقياس التحويلات للشركات والمتاجر والعيادات في السعودية والخليج، بنتائج موثقة بلقطات.",
     ],
     services: [
-      "خدمات إدارة الإعلانات في السعودية والخليج | سيف الشرفا",
-      "إدارة إعلانات Google وMeta وتدقيق تتبع التحويلات للمتاجر والعيادات والشركات في السعودية والخليج، بتواصل مباشر مع المتخصص وحسابات تبقى ملكك.",
+      "خدمات التسويق والإعلانات بالذكاء الاصطناعي في السعودية | سيف الشرفا",
+      "فريق تسويق بالذكاء الاصطناعي، وإدارة إعلانات Google وMeta، وإعداد القياس، واستشارات للمتاجر والعيادات والشركات في السعودية والخليج. السعر حسب احتياجك.",
     ],
     automation: [
       "كيف تأتمت المحتوى والإعلانات بالذكاء الاصطناعي في الخليج؟",
@@ -116,8 +116,8 @@ const seo = {
       "Saif Shorfa is an independent Meta Ads and Google Ads specialist working with stores, clinics and businesses in Saudi Arabia and the GCC, with documented results.",
     ],
     services: [
-      "Paid Ads Management Services in Saudi Arabia | Saif Shorfa",
-      "Google Ads and Meta Ads management plus conversion tracking audits for stores, clinics and businesses in Saudi Arabia and the GCC, run directly by the specialist.",
+      "AI Marketing & Paid Ads Services in Saudi Arabia | Saif Shorfa",
+      "An AI marketing team, Google Ads and Meta Ads management, tracking setup and consultations for stores, clinics and businesses in Saudi Arabia and the GCC. Priced to your needs.",
     ],
     automation: [
       "How can GCC businesses automate content and ads with AI?",

@@ -313,9 +313,9 @@ const googleEn = {
 };
 
 const hubAr = {
-  h1: "خدمات إدارة الإعلانات الممولة في السعودية والخليج",
+  h1: "خدمات التسويق وإدارة الإعلانات بالذكاء الاصطناعي في السعودية والخليج",
   intro:
-    "أنا سيف الشرفا، متخصص مستقل في إعلانات Meta وGoogle وقياس التحويلات. أعمل مباشرة مع المتاجر والعيادات والشركات في السعودية والخليج، بدون وسطاء: نفس الشخص الذي يراجع حسابك هو من يبني الحملات ويقرأ النتائج ويرد عليك. عملت مع 20 إلى 30+ عميلًا، وكل نتيجة أعرضها معها لقطة الشاشة التي تثبتها.",
+    "أنا سيف الشرفا، متخصص مستقل في إعلانات Meta وGoogle وقياس التحويلات، وأبني فرق تسويق بالذكاء الاصطناعي تجهز المحتوى وتنشره وتراقب الإعلانات. أعمل مباشرة مع المتاجر والعيادات والشركات في السعودية والخليج، بدون وسطاء: نفس الشخص الذي يراجع حسابك هو من يبني الحملات ويقرأ النتائج ويرد عليك. عملت مع 20 إلى 30+ عميلًا، وكل نتيجة أعرضها معها لقطة الشاشة التي تثبتها.",
   forWhoTitle: "لمن هذه الخدمات؟",
   forWho: [
     "متاجر إلكترونية على سلة وزد وShopify تريد طلبات بتكلفة معروفة وقياس يطابق لوحة المتجر.",
@@ -386,9 +386,9 @@ const hubAr = {
 };
 
 const hubEn = {
-  h1: "Paid Ads Management Services for Saudi Arabia & the GCC",
+  h1: "AI Marketing & Paid Ads Services for Saudi Arabia & the GCC",
   intro:
-    "I'm Saif Shorfa, an independent Meta Ads, Google Ads and conversion tracking specialist. I work directly with stores, clinics and businesses in Saudi Arabia and the GCC, with no middle layer: the person who reviews your account is the one who builds the campaigns, reads the numbers and answers your messages. I've worked with 20 to 30+ clients, and every result I show comes with the screenshot behind it.",
+    "I'm Saif Shorfa, an independent Meta Ads, Google Ads and conversion tracking specialist, and I build AI marketing teams that prepare and publish content and watch your ads. I work directly with stores, clinics and businesses in Saudi Arabia and the GCC, with no middle layer: the person who reviews your account is the one who builds the campaigns, reads the numbers and answers your messages. I've worked with 20 to 30+ clients, and every result I show comes with the screenshot behind it.",
   forWhoTitle: "Who are these services for?",
   forWho: [
     "Online stores on Salla, Zid and Shopify that want orders at a known cost and tracking that matches the store dashboard.",
@@ -546,5 +546,245 @@ export const consultation = {
     message:
       "Consultation\nHi Saif, I'd like to book a consultation on my ad campaigns.\nPlatform: \nStore or business link: ",
     note: "You send the message yourself in WhatsApp, and we set the time there.",
+  },
+};
+
+// The services menu shown on the services hub and the homepage: one featured
+// card for the AI Marketing Team, then the ads and tracking services, then a
+// "which service fits you?" guide. No prices (price is given after contact),
+// no client names. `wa` is a prefilled WhatsApp message; `href` is a route key.
+export const serviceMenu = {
+  ar: {
+    title: "اختر الخدمة التي تناسب مرحلتك",
+    intro:
+      "خمس خدمات واضحة، وكلها بدون باقات ثابتة: نسمع ما تحتاجه، ثم يصلك عرض وسعر على مقاس نشاطك.",
+    newBadge: "خدمة جديدة",
+    bestFor: "تناسب:",
+    offers: [
+      {
+        id: "ai",
+        route: "automation",
+        tag: "محتوى · نشر · تقارير إعلانات",
+        name: "فريق تسويق بالذكاء الاصطناعي",
+        summary:
+          "فريق رقمي يعمل لنشاطك كل يوم: يبحث عن الأفكار ويحلل المنافسين، يكتب المحتوى ويصممه، ينتظر موافقتك قبل النشر، وينبهك إذا تغيّر أداء الإعلانات.",
+        bestFor:
+          "المتاجر والعيادات والشركات التي تريد محتوى منتظمًا وتقارير يومية بدون توظيف فريق كامل.",
+        points: [
+          "بحث أفكار وتحليل منافسين بشكل مستمر",
+          "محتوى جاهز يمر بمراجعة جودة ثم موافقتك",
+          "نشر تلقائي وتنبيهات وتقارير للإعلانات",
+        ],
+        cta: "شاهد كيف يعمل الفريق",
+        wa: "AUTOMATE",
+        waLabel: "أو أرسل AUTOMATE على واتساب",
+      },
+      {
+        id: "meta-ads",
+        route: "service",
+        slug: "meta-ads",
+        tag: "Facebook / Instagram",
+        name: "إدارة إعلانات Meta",
+        summary:
+          "حملات فيسبوك وإنستغرام للمبيعات والحجوزات ورسائل واتساب، مع اختبار للإعلانات والجمهور وقرار أسبوعي واضح للميزانية.",
+        bestFor:
+          "منتجات يحتاج الناس أن يروها قبل أن يشتروها، والعيادات التي تستقبل العملاء على واتساب.",
+        points: [
+          "مراجعة الحساب وهيكل حملات منظم",
+          "إعداد Pixel وConversions API",
+          "تقرير يطابق النتائج مع طلباتك الفعلية",
+        ],
+        cta: "تفاصيل خدمة Meta",
+      },
+      {
+        id: "google-ads",
+        route: "service",
+        slug: "google-ads",
+        tag: "Search / Shopping / PMax",
+        name: "إدارة إعلانات Google",
+        summary:
+          "حملات بحث وShopping وPerformance Max ويوتيوب تظهر لعميلك في اللحظة التي يبحث فيها عن خدمتك أو منتجك.",
+        bestFor:
+          "الخدمات التي يبحث عنها الناس بالاسم، والمتاجر التي لديها كتالوج منتجات.",
+        points: [
+          "حملات بحث حسب نية العميل",
+          "Shopping وPerformance Max للمتاجر",
+          "قياس المكالمات والحجوزات والطلبات",
+        ],
+        cta: "تفاصيل خدمة Google",
+      },
+      {
+        id: "tracking",
+        tag: "GA4 · GTM · Pixel · CAPI",
+        name: "إعداد وفحص القياس",
+        summary:
+          "أتأكد أن كل طلب أو حجز أو عميل محتمل يُسجّل مرة واحدة وبشكل صحيح، حتى تبني قراراتك وميزانيتك على أرقام حقيقية.",
+        bestFor:
+          "من يرى أرقامًا في الإعلانات لا تطابق طلبات المتجر، أو يبدأ إعلانات لأول مرة.",
+        points: [
+          "GA4 وGoogle Tag Manager",
+          "Meta Pixel وConversions API",
+          "ربط متاجر سلة وزد وShopify",
+        ],
+        cta: "اطلب فحص القياس على واتساب",
+        wa: "TRACKING\nمرحبًا سيف، أبغى فحص أو إعداد القياس لنشاطي.\nرابط المتجر أو النشاط: ",
+      },
+      {
+        id: "consultation",
+        anchor: "#consultation",
+        tag: "جلسة واحدة",
+        name: "استشارة ومراجعة حساب",
+        summary:
+          "أراجع حسابك الإعلاني والتتبع قبل الجلسة، ثم نجلس معًا وتطلع بخطة: ماذا توقف، وماذا تكبّر، وماذا تصلح أولًا.",
+        bestFor:
+          "من يدير إعلاناته بنفسه أو مع فريق، ويريد رأيًا ثانيًا قبل أن يتعاقد مع أحد.",
+        points: [
+          "مراجعة مسبقة لأرقامك",
+          "أولويات مرتبة حسب الأثر",
+          "خطوات تنفذها من اليوم التالي",
+        ],
+        cta: "احجز استشارة",
+      },
+    ],
+    guideTitle: "لست متأكدًا أي خدمة تحتاج؟",
+    guide: [
+      [
+        "أنشر محتوى بشكل متقطع، وليس عندي فريق أو وقت للبحث والكتابة والتصميم",
+        "ai",
+      ],
+      [
+        "أريد أن أعرف يوميًا ماذا يحدث في إعلاناتي بدون أن أفتح مدير الإعلانات",
+        "ai",
+      ],
+      [
+        "أبيع منتجات أو خدمة تحتاج أن يراها الناس أولًا، مثل العطور والأزياء والتجميل",
+        "meta-ads",
+      ],
+      ["عملائي يبحثون في Google عن خدمتي أو منتجي بالاسم", "google-ads"],
+      ["أرقام الإعلانات لا تطابق طلبات المتجر أو الحجوزات الفعلية", "tracking"],
+      ["أدير إعلاناتي بنفسي وأريد رأيًا ثانيًا وخطة واضحة", "consultation"],
+    ],
+    guideGo: "الخدمة المناسبة:",
+  },
+  en: {
+    title: "Pick the service that fits where you are",
+    intro:
+      "Five clear services, none sold as a fixed package: we hear what you need, then you get a proposal and price built for your business.",
+    newBadge: "New service",
+    bestFor: "Best for:",
+    offers: [
+      {
+        id: "ai",
+        route: "automation",
+        tag: "Content · Publishing · Ad reports",
+        name: "AI Marketing Team",
+        summary:
+          "A digital team that works for your business every day: it researches ideas and competitors, writes and designs content, waits for your approval before publishing, and alerts you when ad performance changes.",
+        bestFor:
+          "Stores, clinics and businesses that want steady content and daily reporting without hiring a full team.",
+        points: [
+          "Ongoing idea research and competitor analysis",
+          "Content that passes a quality check, then your approval",
+          "Auto-publishing, ad alerts and reports",
+        ],
+        cta: "See how the team works",
+        wa: "AUTOMATE",
+        waLabel: "or send AUTOMATE on WhatsApp",
+      },
+      {
+        id: "meta-ads",
+        route: "service",
+        slug: "meta-ads",
+        tag: "Facebook / Instagram",
+        name: "Meta Ads management",
+        summary:
+          "Facebook and Instagram campaigns for sales, bookings and WhatsApp chats, with creative and audience testing and a clear weekly budget decision.",
+        bestFor:
+          "Products people need to see before they want them, and clinics that take bookings on WhatsApp.",
+        points: [
+          "Account review and a clean campaign structure",
+          "Pixel and Conversions API setup",
+          "Reports matched to your real orders",
+        ],
+        cta: "Meta Ads service details",
+      },
+      {
+        id: "google-ads",
+        route: "service",
+        slug: "google-ads",
+        tag: "Search / Shopping / PMax",
+        name: "Google Ads management",
+        summary:
+          "Search, Shopping, Performance Max and YouTube campaigns that show up the moment a customer searches for your service or product.",
+        bestFor:
+          "Services people search for by name, and stores with a product catalogue.",
+        points: [
+          "Intent-led Search campaigns",
+          "Shopping and Performance Max for stores",
+          "Call, booking and order tracking",
+        ],
+        cta: "Google Ads service details",
+      },
+      {
+        id: "tracking",
+        tag: "GA4 · GTM · Pixel · CAPI",
+        name: "Tracking setup and audit",
+        summary:
+          "I make sure every order, booking or lead is recorded once and correctly, so your decisions and budget rest on real numbers.",
+        bestFor:
+          "Anyone whose ad numbers don't match their store orders, or who is starting ads for the first time.",
+        points: [
+          "GA4 and Google Tag Manager",
+          "Meta Pixel and Conversions API",
+          "Salla, Zid and Shopify connections",
+        ],
+        cta: "Ask for a tracking check on WhatsApp",
+        wa: "TRACKING\nHi Saif, I'd like a tracking audit or setup for my business.\nStore or business link: ",
+      },
+      {
+        id: "consultation",
+        anchor: "#consultation",
+        tag: "One session",
+        name: "Consultation and account review",
+        summary:
+          "I review your ad account and tracking before we meet, and you leave with a plan: what to stop, what to scale and what to fix first.",
+        bestFor:
+          "Owners who run ads themselves or with a team and want a second opinion before hiring anyone.",
+        points: [
+          "A review of your numbers beforehand",
+          "Priorities ranked by impact",
+          "Steps you can act on the next day",
+        ],
+        cta: "Book a consultation",
+      },
+    ],
+    guideTitle: "Not sure which service you need?",
+    guide: [
+      [
+        "I post content irregularly and have no team or time for research, writing and design",
+        "ai",
+      ],
+      [
+        "I want a daily view of what's happening in my ads without opening Ads Manager",
+        "ai",
+      ],
+      [
+        "I sell products or a service people need to see first, like perfume, fashion or beauty",
+        "meta-ads",
+      ],
+      [
+        "My customers search Google for my service or product by name",
+        "google-ads",
+      ],
+      [
+        "My ad numbers don't match my real store orders or bookings",
+        "tracking",
+      ],
+      [
+        "I run my own ads and want a second opinion and a clear plan",
+        "consultation",
+      ],
+    ],
+    guideGo: "The right service:",
   },
 };
