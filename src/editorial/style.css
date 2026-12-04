@@ -2500,3 +2500,140 @@ em {
   direction: rtl;
   text-align: right;
 }
+
+/* SEO audit (Dec 2026): keyword H1s and long-form service pages */
+.hero h1 .hero-kicker {
+  display: block;
+  font-family: Manrope, Arial, sans-serif;
+  font-size: 11px;
+  letter-spacing: 0.24em;
+  line-height: 1.6;
+  white-space: normal;
+  margin: 0 0 30px;
+  max-width: 720px;
+}
+[dir="rtl"] .hero h1 .hero-kicker {
+  text-transform: none;
+  font-family: inherit;
+  font-size: 13px;
+  letter-spacing: 0;
+}
+.hero h1 .hero-name {
+  display: block;
+}
+.service-tagline {
+  font-family: var(--display);
+  font-size: clamp(24px, 2.6vw, 38px);
+  line-height: 1.3;
+  margin: 18px 0 0;
+  max-width: 900px;
+  position: relative;
+  z-index: 1;
+}
+.section-heading > p {
+  max-width: 760px;
+  color: var(--muted);
+  font-size: 17px;
+}
+.services-all,
+.services-ai-link {
+  margin-top: 30px;
+  display: inline-flex;
+}
+.service-points {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.service-points li {
+  padding: 18px 0;
+  border-bottom: 1px solid var(--line);
+  font-size: 17px;
+  line-height: 1.7;
+}
+.service-reads a {
+  color: var(--ink);
+}
+.service-area {
+  font-size: 18px;
+  line-height: 1.8;
+  color: var(--muted);
+  margin: 0;
+}
+.service-steps {
+  border-top: 1px solid var(--line);
+}
+.service-steps h2,
+.service-faq h2 {
+  font-size: 48px;
+  margin-bottom: 40px;
+}
+.service-scope h2 {
+  font-size: 48px;
+}
+.service-steps ol {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 32px;
+  counter-reset: step;
+}
+.service-steps li {
+  counter-increment: step;
+  border-top: 1px solid var(--ink);
+  padding-top: 20px;
+}
+.service-steps li::before {
+  content: "0" counter(step);
+  font-family: var(--display);
+  font-size: 28px;
+}
+.service-steps h3 {
+  font-size: 20px;
+  margin: 12px 0 8px;
+}
+.service-steps p {
+  color: var(--muted);
+  margin: 0;
+}
+.service-faq {
+  display: grid;
+  grid-template-columns: 1fr 1.4fr;
+  gap: 70px;
+  border-top: 1px solid var(--line);
+}
+.service-faq details {
+  border-bottom: 1px solid var(--line);
+  padding: 18px 0;
+}
+.service-faq summary {
+  cursor: pointer;
+  font-weight: 700;
+  font-size: 18px;
+}
+.service-faq details p {
+  color: var(--muted);
+  margin: 12px 0 4px;
+  line-height: 1.8;
+}
+@media (max-width: 900px) {
+  .service-steps ol {
+    grid-template-columns: 1fr 1fr;
+  }
+  .service-faq {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+  .service-steps h2,
+  .service-faq h2,
+  .service-scope h2 {
+    font-size: 34px;
+  }
+}
+@media (max-width: 560px) {
+  .service-steps ol {
+    grid-template-columns: 1fr;
+  }
+}
