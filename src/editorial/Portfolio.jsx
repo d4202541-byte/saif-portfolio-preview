@@ -9,7 +9,11 @@ import {
   formatDate,
 } from "./articles.meta.js";
 import { AutomationPage } from "./Automation.jsx";
-import { aboutDetails, servicePages } from "./services-content.js";
+import {
+  aboutDetails,
+  consultation,
+  servicePages,
+} from "./services-content.js";
 
 function Arrow({ diagonal = false }) {
   return (
@@ -174,8 +178,11 @@ function Header({ lang, page, serviceSlug, l }) {
           >
             {lang === "en" ? "عربي" : "EN"}
           </a>
-          <a className="header-cta" href="#contact">
-            {l.talk}
+          <a
+            className="header-cta"
+            href={page === "automation" ? "#contact" : "#consultation"}
+          >
+            {page === "automation" ? l.talk : l.consult}
             <Arrow diagonal />
           </a>
           <button
@@ -755,6 +762,43 @@ function AboutDetails({ lang }) {
     </>
   );
 }
+function Consultation({ c, lang }) {
+  const t = consultation[lang];
+  const url =
+    "https://wa.me/" +
+    c.contacts.whatsapp +
+    "?text=" +
+    encodeURIComponent(t.message);
+  return (
+    <section
+      id="consultation"
+      className="consultation-section section container"
+      aria-labelledby="consultation-title"
+    >
+      <div>
+        <SectionLabel>{t.eyebrow}</SectionLabel>
+        <h2 id="consultation-title">{t.title}</h2>
+        <p className="consultation-intro">{t.intro}</p>
+        <a
+          className="button"
+          href={url}
+          target="_blank"
+          rel="noreferrer"
+          onClick={() => track("click_consultation", "consultation")}
+        >
+          {t.cta}
+          <Arrow diagonal />
+        </a>
+        <p className="fine-print">{t.note}</p>
+      </div>
+      <ul className="service-points">
+        {t.points.map((item) => (
+          <li key={item}>{item}</li>
+        ))}
+      </ul>
+    </section>
+  );
+}
 function Contact({ c, l, lang, serviceSlug }) {
   const [ready, setReady] = useState(false);
   const [messageURL, setMessageURL] = useState("");
@@ -1300,6 +1344,7 @@ export default function Portfolio({
             <Button href={routePath(lang)}>{l.home}</Button>
           </section>
         )}
+        {page !== "automation" && <Consultation c={c} lang={lang} />}
         <Contact {...{ c, l, lang, serviceSlug }} />
       </main>
       <Footer {...{ l, lang }} />

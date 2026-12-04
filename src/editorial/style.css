@@ -2637,3 +2637,40 @@ em {
     grid-template-columns: 1fr;
   }
 }
+
+/* Book a consultation */
+.consultation-section {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  gap: 70px;
+  border-top: 1px solid var(--line);
+  align-items: start;
+}
+.consultation-section h2 {
+  font-size: 56px;
+  margin: 10px 0 20px;
+}
+.consultation-intro {
+  font-size: 18px;
+  line-height: 1.8;
+  color: var(--muted);
+  max-width: 620px;
+  margin: 0 0 30px;
+}
+.consultation-section .fine-print {
+  margin-top: 14px;
+}
+@media (max-width: 900px) {
+  .consultation-section {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+  .consultation-section h2 {
+    font-size: 36px;
+  }
+}
+@media (min-width: 768px) and (max-width: 1100px) {
+  .header-cta {
+    gap: 6px;
+  }
+}

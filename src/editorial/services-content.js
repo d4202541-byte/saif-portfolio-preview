@@ -511,3 +511,40 @@ export const aboutDetails = {
     servicesLink: "See the services and how I work",
   },
 };
+
+// "Book a consultation" block shown above the contact form. No prices:
+// the visitor sends a prefilled WhatsApp message.
+export const consultation = {
+  ar: {
+    eyebrow: "استشارة",
+    title: "احجز استشارة لحملاتك الإعلانية",
+    intro:
+      "جلسة مباشرة معي نراجع فيها حملاتك على Meta أو Google والقياس، وتطلع منها بخطة واضحة: وش توقف، ووش تكبّر، ووش تصلح في التتبع أولًا. تناسب أصحاب المتاجر والعيادات والشركات اللي يديرون إعلاناتهم بأنفسهم أو مع فريق، أو قبل ما يتعاقدون مع أحد.",
+    points: [
+      "أراجع حسابك الإعلاني والتتبع قبل الجلسة، فنبدأ من أرقامك مو من كلام عام.",
+      "نناقش أهم المشاكل والفرص في حملاتك، ونرتبها حسب الأولوية.",
+      "تطلع بخطوات عملية تقدر تنفذها بنفسك أو مع فريقك من اليوم التالي.",
+      "السعر يتحدد حسب حجم الحساب ونطاق المراجعة، وأرسله لك قبل الحجز.",
+    ],
+    cta: "احجز استشارة على واتساب",
+    message:
+      "استشارة\nمرحبًا سيف، أبغى أحجز استشارة لحملاتي الإعلانية.\nالمنصة: \nرابط المتجر أو النشاط: ",
+    note: "ترسل الرسالة بنفسك من واتساب، ونحدد الموعد هناك.",
+  },
+  en: {
+    eyebrow: "Consultation",
+    title: "Book a consultation on your ad campaigns",
+    intro:
+      "A direct session with me to review your Meta or Google campaigns and tracking, ending with a clear plan: what to stop, what to scale, and what to fix in tracking first. Built for store, clinic and business owners who run ads themselves or with a team, or who want a second opinion before hiring someone.",
+    points: [
+      "I review your ad account and tracking before the session, so we start from your numbers, not generic advice.",
+      "We go through the main problems and opportunities in your campaigns and rank them by priority.",
+      "You leave with practical next steps you or your team can act on the next day.",
+      "The price depends on the account size and review scope, and I send it before you book.",
+    ],
+    cta: "Book a consultation on WhatsApp",
+    message:
+      "Consultation\nHi Saif, I'd like to book a consultation on my ad campaigns.\nPlatform: \nStore or business link: ",
+    note: "You send the message yourself in WhatsApp, and we set the time there.",
+  },
+};
