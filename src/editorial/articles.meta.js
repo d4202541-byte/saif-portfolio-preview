@@ -2022,6 +2022,72 @@ export const articles = [
     updated: "2026-12-03",
     readMinutes: 6,
   },
+  {
+    slug: "google-tag-manager-salla-zid",
+    title:
+      "كيف أربط Google Tag Manager بمتجري على سلة أو زد في السعودية؟ ومتى أحتاجه أصلًا",
+    seoTitle:
+      "ربط Google Tag Manager بمتجر سلة أو زد: متى تحتاجه وكيف تتجنب تكرار التتبع",
+    coverTitle: "التتبع مكرر\nأو ناقص؟",
+    description:
+      "تفكر تستخدم Google Tag Manager في متجرك على سلة أو زد؟ متى تحتاجه ومتى يكفي الربط الجاهز، كيف تتجنب تكرار أحداث الشراء، وكيف تتأكد إن التتبع شغال صح قبل ما تصرف على الإعلانات في السعودية والخليج.",
+    targetKeyword: "ربط جوجل تاق مانجر بسلة",
+    secondaryKeywords: [
+      "google tag manager سلة",
+      "تاق مانجر زد",
+      "تتبع المتجر جوجل",
+    ],
+    category: "tracking",
+    service: "google-ads",
+    cta: "whatsapp",
+    published: "2026-12-04",
+    updated: "2026-12-04",
+    readMinutes: 6,
+  },
+  {
+    slug: "google-ads-call-tracking-saudi",
+    title:
+      "كيف أتتبع المكالمات اللي تجي من إعلانات جوجل لعيادتي أو شركتي في السعودية والخليج؟",
+    seoTitle:
+      "تتبع المكالمات من Google Ads للعيادات والشركات في السعودية والخليج",
+    coverTitle: "المكالمات تجي\nوما تنحسب؟",
+    description:
+      "إعلانات جوجل تجيب اتصالات لعيادتك أو شركتك بس ما تعرف أي حملة جابتها؟ كيف تتبع المكالمات في Google Ads في السعودية والخليج، الفرق بين أنواع تتبع الاتصال، وكيف تحسب المكالمة اللي تستاهل بدل كل رنة.",
+    targetKeyword: "تتبع المكالمات جوجل ادز",
+    secondaryKeywords: [
+      "اعلانات الاتصال جوجل",
+      "call tracking السعودية",
+      "قياس المكالمات من الاعلانات",
+    ],
+    category: "tracking",
+    service: "google-ads",
+    cta: "whatsapp",
+    published: "2026-12-04",
+    updated: "2026-12-04",
+    readMinutes: 6,
+  },
+  {
+    slug: "dental-clinic-ads-saudi",
+    title:
+      "كيف أسوي إعلانات لعيادة أسنان في الرياض أو جدة أو باقي الخليج وتجيب مرضى فعلًا؟",
+    seoTitle:
+      "إعلانات عيادات الأسنان في الرياض وجدة والخليج: جوجل ولا ميتا وكيف تجيب حجوزات",
+    coverTitle: "عيادة أسنان\nبدون حجوزات؟",
+    description:
+      "عيادة أسنان في الرياض أو جدة أو الخليج وتبي حجوزات من الإعلانات؟ أي منصة تبدأ فيها، كيف تكتب إعلان يحترم سياسات الإعلانات الطبية، وش الخدمات اللي تعلن عنها أول، وكيف تقيس الحجز الحقيقي مو بس الاتصال.",
+    targetKeyword: "اعلانات عيادة اسنان",
+    secondaryKeywords: [
+      "تسويق عيادة اسنان الرياض",
+      "اعلانات عيادات الاسنان جدة",
+      "جلب مرضى لعيادة اسنان",
+    ],
+    category: "google-ads",
+    service: "google-ads",
+    cta: "whatsapp",
+    published: "2026-12-04",
+    updated: "2026-12-04",
+    readMinutes: 6,
+  },
 ].map((a) => ({
   ...a,
   cover: {
