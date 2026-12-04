@@ -132,7 +132,7 @@ ${
   <div>
     <p class="article-author-name"><a href="${base}about/">${esc(blog.author)}</a></p>
     <p>${esc(blog.authorRole)} مستقل. أدير حملات المتاجر والعيادات والشركات وأتحقق من قياسها، في السعودية والخليج، بالعربية والإنجليزية.</p>
-    <a class="text-link" href="${base}about/">المزيد عن سيف</a>
+    <p class="article-author-links"><a class="text-link" href="${base}about/">المزيد عن سيف</a> · <a class="text-link" href="${base}services/">خدمات إدارة الإعلانات</a></p>
   </div>
 </aside>
 <div class="article-final-cta">

@@ -54,3 +54,4 @@ A topic outside your lane needs a claim row first. Never write a slug or topic a
 | google-tag-manager-salla-zid | Claude | live | 2026-12-04 |
 | google-ads-call-tracking-saudi | Claude | live | 2026-12-04 |
 | dental-clinic-ads-saudi | Claude | live | 2026-12-04 |
+| ads-management-cost-saudi | Claude | live | 2026-12-04 |

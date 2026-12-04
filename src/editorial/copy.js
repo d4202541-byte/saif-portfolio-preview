@@ -189,7 +189,7 @@ export const platforms = [
     en: {
       headline: "Be there when intent turns into opportunity.",
       description:
-        "Google campaigns that connect search intent with a relevant offer. Search, Shopping, Performance Max and app acquisition, selected around what your business actually needs.",
+        "Google campaigns that connect search intent with a relevant offer: Search, Shopping, Performance Max and app campaigns, chosen for what your business needs.",
       items: [
         "Account audit & intent-led strategy",
         "Search campaign structure & keywords",

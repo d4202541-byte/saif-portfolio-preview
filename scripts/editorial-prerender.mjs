@@ -7,6 +7,7 @@ import {
   categories,
   articleData,
   automation,
+  servicePages,
 } from "../.ssr/entry-server.js";
 const base = process.env.VITE_BASE_PATH || "/";
 const template = fs.readFileSync("dist/index.html", "utf8");
@@ -93,12 +94,12 @@ const seo = {
       "سيف الشرفا متخصص مستقل في إدارة إعلانات Meta وGoogle وقياس التحويلات للشركات والمتاجر والعيادات في السعودية والخليج، بنتائج موثقة بلقطات.",
     ],
     services: [
-      "خدمات إعلانات Google وMeta للشركات والمتاجر | سيف الشرفا",
-      "إدارة حملات Google Ads وMeta Ads وتدقيق تتبع التحويلات للمتاجر والعيادات والشركات في السعودية والخليج.",
+      "خدمات إدارة الإعلانات في السعودية والخليج | سيف الشرفا",
+      "إدارة إعلانات Google وMeta وتدقيق تتبع التحويلات للمتاجر والعيادات والشركات في السعودية والخليج، بتواصل مباشر مع المتخصص وحسابات تبقى ملكك.",
     ],
     automation: [
-      "كيف تأتمت المحتوى والحملات الإعلانية بالذكاء الاصطناعي في السعودية والخليج؟ | سيف الشرفا",
-      "فريق تسويق بالذكاء الاصطناعي: بحث وتحليل منافسين ومحتوى بلغة جمهورك وفحص جودة ونشر تلقائي بعد موافقتك، مع أتمتة تقارير ميتا وقوقل. السعر حسب احتياجك بعد مكالمة قصيرة.",
+      "كيف تأتمت المحتوى والإعلانات بالذكاء الاصطناعي في الخليج؟",
+      "فريق تسويق بالذكاء الاصطناعي: بحث ومحتوى بلغة جمهورك وفحص جودة ونشر بعد موافقتك، مع أتمتة تقارير ميتا وقوقل. السعر حسب احتياجك بعد مكالمة قصيرة.",
     ],
     "meta-ads":
       "إدارة إعلانات فيسبوك وإنستغرام في السعودية والخليج | سيف الشرفا",
@@ -107,20 +108,20 @@ const seo = {
   },
   en: {
     home: [
-      "Saif Shorfa | Meta Ads & Google Ads Specialist for Saudi Arabia & GCC",
-      "Independent Meta Ads and Google Ads specialist for businesses and online stores in Saudi Arabia and the GCC, with reliable conversion tracking and documented results.",
+      "Saif Shorfa | Meta & Google Ads Specialist, Saudi Arabia & GCC",
+      "Independent Meta Ads and Google Ads specialist for businesses and online stores in Saudi Arabia and the GCC, with reliable tracking and documented results.",
     ],
     about: [
       "About Saif Shorfa: Meta Ads & Google Ads Specialist",
       "Saif Shorfa is an independent Meta Ads and Google Ads specialist working with stores, clinics and businesses in Saudi Arabia and the GCC, with documented results.",
     ],
     services: [
-      "Meta Ads & Google Ads Services | Saif Shorfa",
-      "Google Ads and Meta Ads management plus conversion tracking audits for stores, clinics and businesses in Saudi Arabia and the GCC.",
+      "Paid Ads Management Services in Saudi Arabia | Saif Shorfa",
+      "Google Ads and Meta Ads management plus conversion tracking audits for stores, clinics and businesses in Saudi Arabia and the GCC, run directly by the specialist.",
     ],
     automation: [
-      "How can GCC businesses automate content and ad campaigns with AI? | Saif Shorfa",
-      "An AI marketing team: research, competitor analysis, content in your audience's language, QA and auto-publishing after your approval, plus automated Meta and Google reporting. Pricing after a short call.",
+      "How can GCC businesses automate content and ads with AI?",
+      "An AI marketing team: research, content in your audience's language, QA and publishing after your approval, plus automated Meta and Google reports.",
     ],
     "meta-ads": "Meta Ads Management for Saudi & GCC Businesses | Saif Shorfa",
     "google-ads":
@@ -131,10 +132,17 @@ function htmlFor(route) {
   const { lang, page, path, local = "", platform, article, category } = route;
   const data = article ? articleData(article.slug) : null;
   const ar = lang === "ar";
+  // Keep the title tag within ~65 characters so Google shows it whole: the
+  // brand suffix is added only when it still fits.
+  const brandSuffix = ar ? " | سيف الشرفا" : " | Saif Shorfa";
+  const withBrand = (text) =>
+    (text + brandSuffix).length <= 65 ? text + brandSuffix : text;
   const title = article
-    ? `${article.seoTitle} | سيف الشرفا`
+    ? withBrand(article.seoTitle)
     : category
-      ? `${category.title} | ${blog.name}`
+      ? (category.title + " | " + blog.name).length <= 65
+        ? `${category.title} | ${blog.name}`
+        : category.title
       : page === "blog"
         ? `${blog.name}: أدلة إعلانات Google وMeta والقياس | سيف الشرفا`
         : platform
@@ -256,16 +264,76 @@ function htmlFor(route) {
       mainEntity: { "@id": personId },
       inLanguage: lang,
     });
-  if (platform)
+  const faqPage = (faqs) => ({
+    "@type": "FAQPage",
+    mainEntity: faqs.map(([q, a]) => ({
+      "@type": "Question",
+      name: q,
+      acceptedAnswer: { "@type": "Answer", text: a },
+    })),
+  });
+  const gcc = [
+    "Saudi Arabia",
+    "Riyadh",
+    "Jeddah",
+    "Dammam",
+    "Kuwait",
+    "United Arab Emirates",
+    "Qatar",
+    "Bahrain",
+    "Oman",
+  ];
+  if (platform) {
+    const copy = servicePages[platform.slug][lang];
     graph.push({
       "@type": "Service",
       "@id": origin + "services/" + platform.slug + "/#service",
-      name: platform.name + (ar ? " إدارة" : " management"),
+      name: copy.h1,
+      serviceType: platform.name + " management",
       description,
       url: origin + path,
       provider: { "@id": personId },
-      areaServed: ["Saudi Arabia", "Riyadh", "Jeddah", "Dammam", "GCC"],
+      areaServed: gcc,
+      availableLanguage: ["ar", "en"],
     });
+    graph.push(faqPage(copy.faqs));
+  }
+  if (page === "services") {
+    const copy = servicePages.hub[lang];
+    graph.push({
+      "@type": "Service",
+      "@id": origin + path + "#service",
+      name: copy.h1,
+      serviceType: "Paid advertising management",
+      description,
+      url: origin + path,
+      provider: { "@id": personId },
+      areaServed: gcc,
+      availableLanguage: ["ar", "en"],
+      hasOfferCatalog: {
+        "@type": "OfferCatalog",
+        name: copy.h1,
+        itemListElement: [
+          ...platforms.map((p) => ({
+            "@type": "Offer",
+            itemOffered: {
+              "@id": origin + "services/" + p.slug + "/#service",
+            },
+            url: origin + (ar ? "" : "en/") + "services/" + p.slug + "/",
+          })),
+          {
+            "@type": "Offer",
+            itemOffered: {
+              "@id": origin + "services/ai-marketing-automation/#service",
+            },
+            url:
+              origin + (ar ? "" : "en/") + "services/ai-marketing-automation/",
+          },
+        ],
+      },
+    });
+    graph.push(faqPage(copy.faqs));
+  }
   if (page === "automation") {
     const t = automation[lang];
     const serviceId = origin + "services/ai-marketing-automation/#service";

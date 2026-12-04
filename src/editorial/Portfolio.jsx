@@ -9,6 +9,7 @@ import {
   formatDate,
 } from "./articles.meta.js";
 import { AutomationPage } from "./Automation.jsx";
+import { aboutDetails, servicePages } from "./services-content.js";
 
 function Arrow({ diagonal = false }) {
   return (
@@ -114,6 +115,20 @@ function Header({ lang, page, serviceSlug, l }) {
               {text}
             </a>
           ))}
+          <a
+            href={routePath(lang, "services")}
+            aria-current={
+              page === "services" || page === "service" ? "page" : undefined
+            }
+            className={
+              page === "services" || page === "service"
+                ? "is-current"
+                : undefined
+            }
+            onClick={() => setOpen(false)}
+          >
+            {l.services}
+          </a>
           <a
             href={routePath(lang, "automation")}
             aria-current={page === "automation" ? "page" : undefined}
@@ -239,17 +254,23 @@ function Hero({ c, l, lang }) {
     >
       <FloatingGrid />
       <div className="hero-copy">
-        <p className="eyebrow">{c.hero.eyebrow}</p>
         <h1 id="hero-heading">
-          {lang === "en" ? (
-            <>
-              Meet <em>Saif</em>
-            </>
-          ) : (
-            <>
-              تعرّف على <em>سيف</em>
-            </>
-          )}
+          <span className="eyebrow hero-kicker">
+            {lang === "en"
+              ? "Saif Shorfa · Meta Ads & Google Ads management in Saudi Arabia & the GCC"
+              : "سيف الشرفا · إدارة إعلانات Meta وGoogle في السعودية والخليج"}
+          </span>{" "}
+          <span className="hero-name">
+            {lang === "en" ? (
+              <>
+                Meet <em>Saif</em>
+              </>
+            ) : (
+              <>
+                تعرّف على <em>سيف</em>
+              </>
+            )}
+          </span>
         </h1>
         <p className="hero-role">
           <span dir="ltr">Meta Ads</span>
@@ -474,7 +495,7 @@ function PlatformIcon({ slug }) {
         )}
         width="64"
         height="64"
-        alt=""
+        alt={slug === "meta-ads" ? "Meta Ads" : "Google Ads"}
         loading="lazy"
       />
     </span>
@@ -486,7 +507,10 @@ function Services({ c, l, lang, directory = false }) {
     <section id="services" className="services-section section container">
       <SectionLabel>{l.services}</SectionLabel>
       <div className="section-heading">
-        <Heading>{c.services.heading}</Heading>
+        <Heading>
+          {directory ? servicePages.hub[lang].h1 : c.services.heading}
+        </Heading>
+        {directory && <p>{servicePages.hub[lang].intro}</p>}
       </div>
       <div className="platform-grid">
         {platforms.map((p) => (
@@ -512,12 +536,120 @@ function Services({ c, l, lang, directory = false }) {
           </a>
         ))}
       </div>
+      {directory && (
+        <a
+          className="services-ai-link text-link"
+          href={routePath(lang, "automation")}
+        >
+          {lang === "ar"
+            ? "فريق تسويق بالذكاء الاصطناعي: محتوى ونشر وتقارير إعلانات تلقائية"
+            : "AI marketing team: automated content, publishing and ad reports"}
+          <Arrow />
+        </a>
+      )}
       <div className="capability-ribbon">
         <span>{l.capability}</span>
         <p dir="ltr">{l.capabilityBody}</p>
       </div>
+      {!directory && (
+        <a
+          className="text-link services-all"
+          href={routePath(lang, "services")}
+        >
+          {lang === "ar"
+            ? "كل الخدمات وطريقة العمل"
+            : "All services and how I work"}
+          <Arrow />
+        </a>
+      )}
       {directory && <Button href="#contact">{l.serviceCTA}</Button>}
     </section>
+  );
+}
+function ServiceLongform({ copy, lang }) {
+  const read = (copy.read || [])
+    .map((slug) => articles.find((a) => a.slug === slug))
+    .filter(Boolean);
+  return (
+    <>
+      <section className="service-scope section container">
+        <h2>{copy.forWhoTitle}</h2>
+        <ul className="service-points">
+          {copy.forWho.map((item) => (
+            <li key={item}>{item}</li>
+          ))}
+        </ul>
+      </section>
+      <section className="service-steps section container">
+        <h2>{copy.stepsTitle}</h2>
+        <ol>
+          {copy.steps.map(([title, body]) => (
+            <li key={title}>
+              <h3>{title}</h3>
+              <p>{body}</p>
+            </li>
+          ))}
+        </ol>
+      </section>
+      <section className="service-fit container section">
+        <h2>{copy.deliverTitle}</h2>
+        <ul className="service-points">
+          {copy.deliver.map((item) => (
+            <li key={item}>{item}</li>
+          ))}
+        </ul>
+      </section>
+      {copy.proof && (
+        <section className="service-scope section container">
+          <h2>{copy.proofTitle}</h2>
+          <div>
+            <ul className="service-points">
+              {copy.proof.map((item) => (
+                <li key={item}>{item}</li>
+              ))}
+            </ul>
+            <p className="fine-print">
+              {copy.proofNote}{" "}
+              <a href={routePath(lang) + "#work"}>
+                {lang === "ar" ? "شاهد الأعمال" : "See the work"}
+              </a>
+            </p>
+          </div>
+        </section>
+      )}
+      {copy.area && (
+        <section className="service-scope section container">
+          <h2>{copy.areaTitle}</h2>
+          <p className="service-area">{copy.area}</p>
+        </section>
+      )}
+      {lang === "ar" && read.length > 0 && (
+        <section className="service-scope section container">
+          <h2>{copy.readTitle}</h2>
+          <ul className="service-points service-reads">
+            {read.map((a) => (
+              <li key={a.slug}>
+                <a href={routePath("ar", "article", a.slug)}>{a.title}</a>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
+      <section
+        className="service-faq section container"
+        aria-labelledby="service-faq-title"
+      >
+        <h2 id="service-faq-title">{copy.faqTitle}</h2>
+        <div>
+          {copy.faqs.map(([q, a]) => (
+            <details key={q}>
+              <summary>{q}</summary>
+              <p>{a}</p>
+            </details>
+          ))}
+        </div>
+      </section>
+    </>
   );
 }
 function Process({ c, l }) {
@@ -581,6 +713,46 @@ function About({ c, l, lang, asPage = false }) {
         </ul>
       </div>
     </section>
+  );
+}
+function AboutDetails({ lang }) {
+  const d = aboutDetails[lang];
+  return (
+    <>
+      <section className="service-scope section container">
+        <h2>{d.title}</h2>
+        <ul className="service-points">
+          {d.facts.map((item) => (
+            <li key={item}>{item}</li>
+          ))}
+        </ul>
+      </section>
+      <section className="service-scope section container">
+        <h2>{d.workTitle}</h2>
+        <div>
+          <p className="service-area">{d.work}</p>
+          <a
+            className="text-link services-all"
+            href={routePath(lang, "services")}
+          >
+            {d.servicesLink}
+            <Arrow />
+          </a>
+        </div>
+      </section>
+      <section className="service-scope section container">
+        <h2>{d.credentialsTitle}</h2>
+        <ul className="service-points service-reads">
+          {d.credentials.map(([name, url]) => (
+            <li key={url}>
+              <a href={url} target="_blank" rel="noreferrer me">
+                {name}
+              </a>
+            </li>
+          ))}
+        </ul>
+      </section>
+    </>
   );
 }
 function Contact({ c, l, lang, serviceSlug }) {
@@ -758,6 +930,7 @@ function Footer({ l, lang }) {
         <span>{l.rights}</span>
         <span dir="ltr">Meta Ads · Google Ads · Growth</span>
         <div>
+          <a href={routePath(lang, "services")}>{l.services}</a>
           <a href={routePath(lang, "service", "meta-ads")}>Meta Ads</a>
           <a href={routePath(lang, "service", "google-ads")}>Google Ads</a>
           <a href={routePath(lang, "automation")}>
@@ -790,9 +963,10 @@ function ServiceDetail({ platform: p, lang, l }) {
             {p.name} · {l.serviceEyebrow}
           </p>
         </div>
-        <h1>{p[lang].headline}</h1>
+        <h1>{servicePages[p.slug][lang].h1}</h1>
+        <p className="service-tagline">{p[lang].headline}</p>
         <div className="service-lead">
-          <p>{p[lang].description}</p>
+          <p>{servicePages[p.slug][lang].intro}</p>
           <Button href="#contact">{l.serviceCTA}</Button>
         </div>
         <span className="service-watermark" aria-hidden="true">
@@ -817,6 +991,7 @@ function ServiceDetail({ platform: p, lang, l }) {
         <h2>{l.fit}</h2>
         <p>{p[lang].fit}</p>
       </section>
+      <ServiceLongform copy={servicePages[p.slug][lang]} lang={lang} />
       <section className="related-service container">
         <p className="eyebrow">{l.related}</p>
         {platforms
@@ -827,6 +1002,10 @@ function ServiceDetail({ platform: p, lang, l }) {
               <Arrow diagonal />
             </a>
           ))}
+        <a href={routePath(lang, "services")}>
+          {lang === "ar" ? "كل الخدمات" : "All services"}
+          <Arrow diagonal />
+        </a>
       </section>
     </>
   );
@@ -906,12 +1085,31 @@ function BlogIndex({ category = "" }) {
     </>
   );
 }
-function relatedArticles(article, count = 3) {
-  const others = articles.filter((a) => a.slug !== article.slug);
-  return [
-    ...others.filter((a) => a.category === article.category),
-    ...others.filter((a) => a.category !== article.category),
-  ].slice(0, count);
+// Related articles rotate through the category: each article links to the
+// ones that follow it (wrapping around), so every article receives links from
+// the articles before it instead of the newest few collecting all the links.
+// The fourth card comes from another category on the same service.
+function relatedArticles(article, count = 4) {
+  const same = articles.filter((a) => a.category === article.category);
+  const at = same.findIndex((a) => a.slug === article.slug);
+  const picked = [];
+  for (let i = 1; i < same.length && picked.length < count - 1; i++)
+    picked.push(same[(at + i) % same.length]);
+  const cross = articles.filter(
+    (a) =>
+      a.slug !== article.slug &&
+      a.category !== article.category &&
+      a.service === article.service,
+  );
+  const fill = cross.length
+    ? cross
+    : articles.filter((a) => a.category !== article.category);
+  const index = articles.findIndex((a) => a.slug === article.slug);
+  for (let i = 0; i < fill.length && picked.length < count; i++) {
+    const next = fill[(index + i) % fill.length];
+    if (!picked.includes(next)) picked.push(next);
+  }
+  return picked;
 }
 function Article({ article, html }) {
   const cat = categoryBySlug[article.category];
@@ -931,7 +1129,7 @@ function Article({ article, html }) {
             src={sitePath("brand/saif-portrait-current.webp")}
             width="48"
             height="60"
-            alt=""
+            alt="سيف الشرفا"
           />
           <p>
             <a href={routePath("ar", "about")}>{blog.author}</a>،{" "}
@@ -1065,6 +1263,7 @@ export default function Portfolio({
         ) : page === "about" ? (
           <>
             <About {...{ c, l, lang }} asPage />
+            <AboutDetails lang={lang} />
             <ProofStrip c={c} />
             <Process {...{ c, l }} />
             <ArticleTeasers
@@ -1081,7 +1280,11 @@ export default function Portfolio({
         ) : page === "automation" ? (
           <AutomationPage lang={lang} />
         ) : page === "services" ? (
-          <Services {...{ c, l, lang }} directory />
+          <>
+            <Services {...{ c, l, lang }} directory />
+            <ServiceLongform copy={servicePages.hub[lang]} lang={lang} />
+            <ArticleTeasers lang={lang} title={"أحدث الأدلة من " + blog.name} />
+          </>
         ) : !missing ? (
           <>
             <ServiceDetail {...{ platform, lang, l }} />
