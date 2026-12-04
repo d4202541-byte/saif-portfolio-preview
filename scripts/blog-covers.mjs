@@ -2,6 +2,7 @@ import { chromium } from "@playwright/test";
 import fs from "node:fs";
 import path from "node:path";
 import { articles, categoryBySlug } from "../src/editorial/articles.meta.js";
+import { renderEditorialCover } from "./blog-cover-design.mjs";
 
 // Self-contained covers: no preview server, remote fonts, or image tools needed.
 // node scripts/blog-covers.mjs <slug> [<slug> ...]
@@ -133,7 +134,7 @@ if (flags.has("--check")) {
           /\n/g,
           "<br>",
         );
-        await page.setContent(`<!doctype html><html dir="rtl" lang="ar"><head><meta charset="utf-8"><style>
+        const legacyHTML = `<!doctype html><html dir="rtl" lang="ar"><head><meta charset="utf-8"><style>
 ${faces}
 *{box-sizing:border-box}
 body{margin:0;width:1200px;height:630px;background:#f7f5f0;font-family:'IBM Plex Sans Arabic',sans-serif;color:#101010;position:relative;overflow:hidden}
@@ -146,18 +147,32 @@ h1{position:absolute;right:80px;left:80px;top:150px;font-size:${article.coverTit
 .s b{display:block;font-size:64px;line-height:1.1;font-weight:700;direction:ltr;text-align:right;unicode-bidi:plaintext}
 .s span{display:block;margin-top:12px;font-size:24px;color:#5e5c58}
 body.has-s h1{left:500px;font-size:56px}
-</style></head><body class="${stat ? "has-s" : ""}"><div class="bar"></div>${stat}<div class="k">مختبر النمو · ${escape(categoryBySlug[article.category].name)}</div><h1>${title}</h1><div class="f"><span>بقلم سيف الشرفا</span><img src="data:image/svg+xml;base64,${logo}"></div></body></html>`);
+</style></head><body class="${stat ? "has-s" : ""}"><div class="bar"></div>${stat}<div class="k">مختبر النمو · ${escape(categoryBySlug[article.category].name)}</div><h1>${title}</h1><div class="f"><span>بقلم سيف الشرفا</span><img src="data:image/svg+xml;base64,${logo}"></div></body></html>`;
+        await page.setContent(
+          article.coverStyle === "editorial-v2"
+            ? renderEditorialCover({
+                article,
+                category: categoryBySlug[article.category].name,
+                faces,
+                logo,
+              })
+            : legacyHTML,
+        );
         await page.evaluate(() => document.fonts.ready);
         const fits = await page.evaluate(() => {
           const heading = document.querySelector("h1");
+          const limit = document.querySelector(".support") ? 380 : 470;
           let size = parseFloat(getComputedStyle(heading).fontSize);
-          while (heading.getBoundingClientRect().bottom > 470 && size > 36) {
+          while (heading.getBoundingClientRect().bottom > limit && size > 36) {
             size -= 2;
             heading.style.fontSize = `${size}px`;
           }
           return (
-            heading.getBoundingClientRect().bottom <= 470 &&
-            heading.scrollWidth <= heading.clientWidth
+            heading.getBoundingClientRect().bottom <= limit &&
+            heading.scrollWidth <= heading.clientWidth &&
+            (!document.querySelector(".support") ||
+              document.querySelector(".support").getBoundingClientRect()
+                .bottom <= 480)
           );
         });
         if (!fits)
