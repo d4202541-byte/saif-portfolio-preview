@@ -43,6 +43,8 @@ export const coverThemes = {
 };
 
 const icons = {
+  device: `<rect x="77" y="29" width="110" height="205" rx="18"/><path d="M107 48h49M96 192h72M113 216h37M200 94h24v48h-24m12-48V81m0 61v20M96 77h71v87H96V77Z"/>`,
+  experiment: `<rect x="28" y="42" width="91" height="128" rx="9"/><rect x="145" y="95" width="91" height="128" rx="9"/><path d="M47 133h51M164 185h51M133 49h43v25m0 0-12-12m12 12 12-12M132 215H92v-23m0 0-12 12m12-12 12 12"/><text x="73" y="105" text-anchor="middle" fill="currentColor" stroke="none" font-size="40" font-weight="600">A</text><text x="190" y="159" text-anchor="middle" fill="currentColor" stroke="none" font-size="40" font-weight="600">B</text>`,
   wallet: `<path d="M49 102V84c0-10 8-18 18-18h132v36M49 102h157v111H67c-10 0-18-8-18-18v-93Z"/><path d="M172 136h42v43h-42c-11 0-20-10-20-21s9-22 20-22Z"/><circle cx="176" cy="157" r="4" fill="currentColor" stroke="none"/><circle cx="103" cy="67" r="23" fill="var(--panel)"/><path d="m93 67 7 7 13-14M228 75V46m0 0-13 13m13-13 13 13M80 179h37"/>`,
   basket: `<path d="m54 100 26 106h123l22-106H54ZM87 100l28-48m77 48-28-48M42 100h194M101 128v48m39-48v48m39-48v48"/><circle cx="110" cy="62" r="5" fill="currentColor" stroke="none"/><circle cx="168" cy="62" r="5" fill="currentColor" stroke="none"/>`,
   message: `<path d="M50 63h164v118h-83l-42 34v-34H50V63ZM79 99h106M79 128h74"/><path d="M174 205h45v-40m0 0-15 15m15-15 15 15"/>`,
