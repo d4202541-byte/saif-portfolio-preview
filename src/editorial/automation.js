@@ -172,7 +172,7 @@ export const automation = {
     ],
     videoLabel: "Video of the system at work",
     videoNote:
-      "One minute, from research to publishing and ad alerts (Arabic, with subtitles)",
+      "One minute, from research to publishing and ad alerts",
     sections: [
       {
         id: "team",

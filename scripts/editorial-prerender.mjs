@@ -369,12 +369,15 @@ function htmlFor(route) {
         : "How the AI Marketing Team works, in one minute",
       description: ar
         ? "جولة 60 ثانية: بحث وتحليل منافسين، كتابة بالخليجي والإنجليزي، فحص جودة، موافقة الإدارة، نشر تلقائي، وتقارير وتنبيهات الإعلانات."
-        : "A 60-second tour: research and competitor analysis, Gulf Arabic and English writing, QA, management approval, auto-publishing, and ad reports and alerts.",
-      thumbnailUrl: origin + "video/ai-team-poster.jpg",
-      contentUrl: origin + "video/ai-team-ar.mp4",
-      uploadDate: "2026-12-01",
-      duration: "PT1M",
-      inLanguage: "ar",
+        : "A one-minute tour: research and competitor analysis, Gulf Arabic and English writing, QA, management approval, auto-publishing, and ad reports and alerts.",
+      thumbnailUrl:
+        origin +
+        (ar ? "video/ai-team-poster.jpg" : "video/ai-team-poster-en.jpg"),
+      contentUrl:
+        origin + (ar ? "video/ai-team-ar.mp4" : "video/ai-team-en.mp4"),
+      uploadDate: ar ? "2026-12-01" : "2026-12-04",
+      duration: ar ? "PT1M" : "PT1M3S",
+      inLanguage: ar ? "ar" : "en",
     });
     graph.push({
       "@type": "FAQPage",
