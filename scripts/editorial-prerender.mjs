@@ -99,7 +99,7 @@ const seo = {
     ],
     automation: [
       "كيف تأتمت المحتوى والإعلانات بالذكاء الاصطناعي في الخليج؟",
-      "فريق تسويق بالذكاء الاصطناعي: بحث ومحتوى بلغة جمهورك وفحص جودة ونشر بعد موافقتك، مع أتمتة تقارير ميتا وقوقل. السعر حسب احتياجك بعد مكالمة قصيرة.",
+      "أتمتة المحتوى والإعلانات بالذكاء الاصطناعي في السعودية والخليج بست خطوات: صوت براند بلهجة جمهورك، بحث وكتابة وفحص جودة، موافقتك قبل النشر، نشر مجدول، وتقارير ميتا وقوقل تلقائية.",
     ],
     "meta-ads":
       "إدارة إعلانات فيسبوك وإنستغرام في السعودية والخليج | سيف الشرفا",
@@ -121,7 +121,7 @@ const seo = {
     ],
     automation: [
       "How can GCC businesses automate content and ads with AI?",
-      "An AI marketing team: research, content in your audience's language, QA and publishing after your approval, plus automated Meta and Google reports.",
+      "Automate content and ads with AI in Saudi Arabia and the GCC in six steps: brand voice in your audience's dialect, research, writing and QA, your approval, scheduled publishing and automatic Meta and Google reports.",
     ],
     "meta-ads": "Meta Ads Management for Saudi & GCC Businesses | Saif Shorfa",
     "google-ads":
@@ -380,8 +380,24 @@ function htmlFor(route) {
       inLanguage: ar ? "ar" : "en",
     });
     graph.push({
+      "@type": "HowTo",
+      "@id": origin + path + "#how",
+      name: t.h1,
+      description: t.howTo.a,
+      inLanguage: lang,
+      step: t.howTo.steps.map(([name, text], i) => ({
+        "@type": "HowToStep",
+        position: i + 1,
+        name,
+        text,
+        url: origin + path + "#how",
+      })),
+    });
+    graph.push({
       "@type": "FAQPage",
       mainEntity: [
+        [t.howTo.q, t.howTo.a],
+        [t.gulf.q, t.gulf.a],
         ...t.sections.map((x) => [x.q, x.a]),
         [t.pricingQ, t.pricingA],
         ...t.faqs,

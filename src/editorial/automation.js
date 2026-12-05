@@ -6,6 +6,7 @@ export const automationSlug = "ai-marketing-automation";
 export const automation = {
   ar: {
     eyebrow: "خدمة جديدة · فريق تسويق بالذكاء الاصطناعي",
+    h1: "كيف تأتمت المحتوى والإعلانات بالذكاء الاصطناعي في الخليج؟",
     title: "فريق تسويق بالذكاء الاصطناعي يشتغل 24 ساعة، وأنت توافق فقط",
     lead: "بحث، تحليل منافسين، محتوى حسب بزنسك ولغة جمهورك ونيشك، فحص جودة، ونشر تلقائي، مع أتمتة لتقارير حملاتك. كل شيء يمر على موافقتك قبل ما ينزل.",
     ctaPrimary: "أرسل AUTOMATE على واتساب",
@@ -17,6 +18,66 @@ export const automation = {
       ["8", "أدوار في فريق المحتوى"],
       ["0", "منشور ينزل بدون موافقتك"],
     ],
+    howTo: {
+      q: "ما هي خطوات أتمتة المحتوى والإعلانات بالذكاء الاصطناعي لبزنس في السعودية والخليج؟",
+      a: "الجواب المختصر: حدد المهام المتكررة اللي تاخذ وقت فريقك، وابنِ صوت البراند بلهجة جمهورك الخليجي، ووزّع الشغل على أدوار ذكاء اصطناعي بالترتيب: بحث، كتابة وتصميم، فحص جودة. ما ينزل أي منشور إلا بعد موافقتك، والنشر يتجدول على كل المنصات، وتقارير ميتا وقوقل وتيك توك وسناب توصلك تلقائيًا مع تنبيهات التكلفة.",
+      steps: [
+        [
+          "حدد وش ينأتمت أولًا",
+          "اكتب المهام اللي تتكرر كل أسبوع: أفكار المحتوى، الكابشنات، الجدولة، تقارير الحملات. هذي أول شي ينأتمت، والقرار والموافقة يبقون عندك.",
+        ],
+        [
+          "ابنِ صوت البراند بلهجة جمهورك",
+          "ملف بزنس من صفحة وحدة: وش تبيع، لمين، بأي دولة، لهجة جمهورك، أسعارك، منافسينك، والكلمات الممنوعة. كل الأدوار تشتغل منه.",
+        ],
+        [
+          "رتّب أدوار الذكاء الاصطناعي",
+          "بحث السوق والمنافسين، ثم الخطة، ثم الكتابة والتصميم والريلز، ثم مدقق جودة يراجع اللهجة والأسعار والادعاءات.",
+        ],
+        [
+          "خلّ الموافقة قبل النشر",
+          "كل منشور يوصلك في لوحة وحدة مع نتيجة الفحص: توافق بضغطة أو ترجعه بملاحظة. صفر منشور ينزل بدون موافقتك.",
+        ],
+        [
+          "جدول النشر على كل المنصات",
+          "الموافق عليه ينزل بمواعيده على إنستغرام وتيك توك وسناب شات وX ولينكدإن ومدونة موقعك.",
+        ],
+        [
+          "أتمت تقارير الإعلانات وتنبيهاتها",
+          "تقرير يومي لحملات ميتا وقوقل وتيك توك وسناب، وتنبيه لما ترتفع تكلفة الطلب أو تخلص الميزانية، مع ربط طلبات سلة وزد.",
+        ],
+      ],
+    },
+    gulf: {
+      q: "وش اللي يختلف في أتمتة التسويق بالذكاء الاصطناعي في الخليج؟",
+      a: "أدوات الذكاء الاصطناعي العامة تكتب محتوى عام. في السعودية والخليج لازم النظام يفهم اللهجة والمنصات والمواسم المحلية، ويقيس الطلبات من سلة وزد، وإلا يطلع محتوى ما يشبه جمهورك وتقارير ما تعكس المبيعات الحقيقية.",
+      items: [
+        [
+          "اللهجة",
+          "سعودي أو خليجي أو فصحى حسب جمهورك، مع مراجعة النبرة والكلمات الحساسة قبل النشر.",
+        ],
+        [
+          "المنصات",
+          "سناب شات وتيك توك وإنستغرام وX أساسية في الخليج، ولكل منصة صيغة ومقاس مختلف.",
+        ],
+        [
+          "المواسم",
+          "رمضان والعيدين واليوم الوطني والجمعة البيضاء تدخل في خطة المحتوى والإعلانات قبلها بوقت.",
+        ],
+        [
+          "الطلبات الحقيقية",
+          "ربط سلة وزد بالتقارير حتى تشوف الطلبات المؤكدة، مو أرقام المنصة بس.",
+        ],
+        [
+          "الحسابات والبيانات",
+          "كلها تبقى ملكك وعلى حساباتك، بصلاحيات تقدر تسحبها أي وقت.",
+        ],
+        [
+          "عربي وإنجليزي",
+          "نفس النظام يكتب بالعربي والإنجليزي للجمهور المحلي والمقيمين.",
+        ],
+      ],
+    },
     videoLabel: "فيديو النظام وهو يشتغل",
     videoNote: "دقيقة واحدة: من البحث إلى النشر وتنبيهات الإعلانات",
     sections: [
@@ -139,7 +200,7 @@ export const automation = {
       ],
       [
         "هل تحتاج الخدمة ميزانية إعلانات؟",
-        "لا. باقة محرك المحتوى تشتغل بدون إعلانات، وأتمتة الإعلانات تضاف لما يكون عندك حملات شغالة.",
+        "لا. جزء المحتوى يشتغل بدون إعلانات، وأتمتة الإعلانات نضيفها لما يكون عندك حملات شغالة.",
       ],
       [
         "في أي دول تقدم الخدمة؟",
@@ -158,6 +219,7 @@ export const automation = {
   },
   en: {
     eyebrow: "New service · AI Marketing Team",
+    h1: "How can GCC businesses automate content and ads with AI?",
     title:
       "An AI marketing team that works around the clock. You just approve.",
     lead: "Research, competitor analysis, Gulf Arabic and English content, quality checks and auto-publishing, plus automated ad reporting. Nothing goes live without your approval.",
@@ -170,9 +232,68 @@ export const automation = {
       ["8", "roles in the content team"],
       ["0", "posts published without your approval"],
     ],
+    howTo: {
+      q: "What are the steps to automate content and ads with AI for a business in Saudi Arabia and the GCC?",
+      a: "The short answer: list the repetitive work that eats your team's week, build a brand voice in your audience's dialect, and run AI roles in order: research, writing and design, then a quality check. Nothing is published until you approve it, posts are scheduled across every platform, and Meta, Google, TikTok and Snapchat reports arrive automatically with cost alerts.",
+      steps: [
+        [
+          "Decide what to automate first",
+          "Write down the weekly repeat work: content ideas, captions, scheduling, campaign reports. That is what gets automated; decisions and approval stay with you.",
+        ],
+        [
+          "Build a brand voice for your audience",
+          "A one-page business file: what you sell, to whom, in which country, your audience's dialect, prices, competitors and banned claims. Every role works from it.",
+        ],
+        [
+          "Put the AI roles in order",
+          "Market and competitor research, then the plan, then writing, design and reels, then a QA role that checks dialect, prices and claims.",
+        ],
+        [
+          "Approve before anything goes live",
+          "Every post reaches one dashboard with its QA result: approve in one click or send it back with a note. Zero posts go out without you.",
+        ],
+        [
+          "Schedule publishing everywhere",
+          "Approved posts go out on time to Instagram, TikTok, Snapchat, X, LinkedIn and your website blog.",
+        ],
+        [
+          "Automate ad reports and alerts",
+          "A daily report for Meta, Google, TikTok and Snapchat campaigns, alerts when cost per order rises or budget runs out, and Salla or Zid orders linked in.",
+        ],
+      ],
+    },
+    gulf: {
+      q: "What is different about AI marketing automation in the GCC?",
+      a: "Generic AI tools write generic content. In Saudi Arabia and the GCC the system has to handle local dialect, platforms and seasons, and measure orders from Salla and Zid. Otherwise the content does not sound like your audience and the reports do not reflect real sales.",
+      items: [
+        [
+          "Dialect",
+          "Saudi, Gulf or Modern Standard Arabic to match your audience, with tone and sensitive words checked before publishing.",
+        ],
+        [
+          "Platforms",
+          "Snapchat, TikTok, Instagram and X matter in the Gulf, and each has its own format and size.",
+        ],
+        [
+          "Seasons",
+          "Ramadan, both Eids, Saudi National Day and White Friday are planned into content and ads well ahead.",
+        ],
+        [
+          "Real orders",
+          "Salla and Zid linked to the reports so you see confirmed orders, not just platform numbers.",
+        ],
+        [
+          "Accounts and data",
+          "Everything stays yours and on your accounts, with access you can revoke at any time.",
+        ],
+        [
+          "Arabic and English",
+          "The same system writes in Arabic and English for locals and expat audiences.",
+        ],
+      ],
+    },
     videoLabel: "Video of the system at work",
-    videoNote:
-      "One minute, from research to publishing and ad alerts",
+    videoNote: "One minute, from research to publishing and ad alerts",
     sections: [
       {
         id: "team",
@@ -308,7 +429,7 @@ export const automation = {
       ],
       [
         "Do I need an ad budget?",
-        "No. The Content Engine plan works without ads, and ads automation is added when you have live campaigns.",
+        "No. The content side works without ads, and ads automation is added when you have live campaigns.",
       ],
       [
         "Which countries do you serve?",

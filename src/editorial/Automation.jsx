@@ -37,7 +37,8 @@ export function AutomationPage({ lang }) {
             <Spark />
             {t.eyebrow}
           </p>
-          <h1>{t.title}</h1>
+          <h1 className="ai-h1-q">{t.h1}</h1>
+          <p className="ai-headline">{t.title}</p>
           <p className="ai-lead">{t.lead}</p>
           <div className="ai-actions">
             <a
@@ -62,6 +63,22 @@ export function AutomationPage({ lang }) {
             ))}
           </ul>
         </div>
+      </section>
+
+      <section className="ai-wrap ai-qa ai-howto" id="how">
+        <h2>{t.howTo.q}</h2>
+        <p className="ai-answer">{t.howTo.a}</p>
+        <ol className="ai-howto-steps">
+          {t.howTo.steps.map(([name, text], i) => (
+            <li key={name}>
+              <span className="ai-num" dir="ltr">
+                {String(i + 1).padStart(2, "0")}
+              </span>
+              <strong>{name}</strong>
+              <p>{text}</p>
+            </li>
+          ))}
+        </ol>
       </section>
 
       <section className="ai-wrap ai-video-section">
@@ -118,6 +135,19 @@ export function AutomationPage({ lang }) {
             </article>
           ))}
         </div>
+      </section>
+
+      <section className="ai-wrap ai-qa ai-gulf" id="gulf">
+        <h2>{t.gulf.q}</h2>
+        <p className="ai-answer">{t.gulf.a}</p>
+        <ul className="ai-gulf-grid">
+          {t.gulf.items.map(([name, text]) => (
+            <li key={name}>
+              <strong>{name}</strong>
+              <span>{text}</span>
+            </li>
+          ))}
+        </ul>
       </section>
 
       {t.sections.slice(1).map((s) => (
