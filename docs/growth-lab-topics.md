@@ -66,3 +66,6 @@ A topic outside your lane needs a claim row first. Never write a slug or topic a
 | ad-copy-for-stores-saudi | ChatGPT | live | 2026-12-04 |
 | out-of-stock-product-ads-saudi | ChatGPT | live | 2026-12-04 |
 | ads-management-cost-saudi | Claude | live | 2026-12-04 |
+
+| x-ads-stores-saudi | ChatGPT | writing | 2026-12-05 |
+| ad-budget-allocation-saudi | ChatGPT | writing | 2026-12-05 |
