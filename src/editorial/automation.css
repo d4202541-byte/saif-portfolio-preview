@@ -90,7 +90,18 @@
     );
   filter: blur(10px);
 }
-.ai-hero h1 {
+/* The H1 carries the search question; the big gradient line under it
+   keeps the original hero headline look. */
+.ai-hero h1.ai-h1-q {
+  font-size: clamp(20px, 2.3vw, 28px);
+  line-height: 1.5;
+  max-width: 34ch;
+  color: var(--ai-text);
+  margin-bottom: 18px;
+}
+.ai-headline {
+  font-weight: 700;
+  letter-spacing: -0.02em;
   font-size: clamp(38px, 6.4vw, 84px);
   line-height: 1.08;
   max-width: 15ch;
@@ -99,7 +110,10 @@
   background-clip: text;
   color: transparent;
 }
-[dir="rtl"] .ai-hero h1 {
+.ai-page .ai-headline {
+  margin-inline: auto;
+}
+[dir="rtl"] .ai-headline {
   line-height: 1.3;
   max-width: 17ch;
 }
@@ -599,7 +613,45 @@
   white-space: nowrap;
 }
 
+/* Answer-first how-to steps and the Gulf specifics grid */
+.ai-howto-steps,
+.ai-gulf-grid {
+  list-style: none;
+  padding: 0;
+  margin: 36px 0 0;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+}
+.ai-howto-steps li,
+.ai-gulf-grid li {
+  display: grid;
+  align-content: start;
+  gap: 8px;
+  padding: 20px;
+  background: var(--ai-surface);
+  border: 1px solid var(--ai-line);
+  border-radius: 18px;
+}
+.ai-howto-steps li strong,
+.ai-gulf-grid li strong {
+  font-size: 18px;
+}
+.ai-howto-steps li p,
+.ai-gulf-grid li span {
+  color: var(--ai-muted);
+  line-height: 1.7;
+}
+.ai-howto-steps .ai-num {
+  color: var(--ai-lime);
+}
+.ai-gulf-grid li {
+  border-top: 2px solid var(--ai-cyan);
+}
+
 @media (max-width: 960px) {
+  .ai-howto-steps,
+  .ai-gulf-grid,
   .ai-layers,
   .ai-branch-grid,
   .ai-steps ol {
@@ -621,6 +673,8 @@
     font-size: 22px;
     white-space: nowrap;
   }
+  .ai-howto-steps,
+  .ai-gulf-grid,
   .ai-layers,
   .ai-branch-grid,
   .ai-steps ol {
@@ -664,6 +718,7 @@
   text-align: center;
 }
 .ai-hero h1,
+.ai-headline,
 .ai-lead,
 .ai-page h2,
 .ai-final p {
@@ -690,6 +745,8 @@
   border-radius: 3px;
   background: linear-gradient(90deg, var(--ai-blue), var(--ai-pink));
 }
+.ai-howto-steps li,
+.ai-gulf-grid li,
 .ai-layers li,
 .ai-branch,
 .ai-work-card,
