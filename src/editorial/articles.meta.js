@@ -2282,6 +2282,72 @@ export const articles = [
     coverTitle: "ميزانيتك مشتتة؟\nحدد دور كل منصة",
     coverSubtitle: "احمِ البيع القائم واختبر بقرار واضح",
   },
+  {
+    slug: "google-consent-mode-saudi",
+    title:
+      "هل أحتاج Google Consent Mode في متجري أو موقعي في السعودية والخليج؟ وكيف يأثر على تتبع الإعلانات",
+    seoTitle:
+      "Google Consent Mode في السعودية والخليج: متى تحتاجه وكيف يأثر على تتبع الإعلانات",
+    coverTitle: "موافقة الكوكيز\nتخرب التتبع؟",
+    description:
+      "تسمع عن Consent Mode وبنر الكوكيز وما تدري هل يخصك؟ متى يحتاجه متجرك أو موقعك في السعودية والخليج، الفرق بين الوضع الأساسي والمتقدم، وكيف تركبه بدون ما تخسر قياس تحويلات Google Ads وGA4.",
+    targetKeyword: "consent mode جوجل",
+    secondaryKeywords: [
+      "بنر الكوكيز للمتجر",
+      "موافقة الكوكيز جوجل ادز",
+      "حماية البيانات الشخصية والتتبع",
+    ],
+    category: "tracking",
+    service: "google-ads",
+    cta: "whatsapp",
+    published: "2026-12-05",
+    updated: "2026-12-05",
+    readMinutes: 6,
+  },
+  {
+    slug: "attribution-window-saudi",
+    title:
+      "ليش كل منصة إعلانية تحسب نفس الطلب لنفسها؟ نافذة الإسناد في Google Ads وGA4 للمتاجر في السعودية والخليج",
+    seoTitle:
+      "نافذة الإسناد في Google Ads وGA4: ليش المنصات تحسب نفس الطلب أكثر من مرة",
+    coverTitle: "الطلب واحد\nوالمنصات ثلاث؟",
+    description:
+      "مجموع المبيعات في جوجل وميتا وتيك توك أكبر من طلبات متجرك؟ وش هي نافذة الإسناد (Attribution Window)، كيف تختلف بين Google Ads وGA4 والمنصات الثانية، وكيف تقرأ الأرقام صح في السعودية والخليج.",
+    targetKeyword: "نافذة الاسناد",
+    secondaryKeywords: [
+      "attribution window",
+      "نموذج الاسناد جوجل ادز",
+      "اختلاف التحويلات بين المنصات",
+    ],
+    category: "tracking",
+    service: "google-ads",
+    cta: "whatsapp",
+    published: "2026-12-05",
+    updated: "2026-12-05",
+    readMinutes: 7,
+  },
+  {
+    slug: "dermatology-cosmetic-clinic-ads-saudi",
+    title:
+      "كيف أسوي إعلانات لعيادة جلدية وتجميل في الرياض أو جدة أو باقي الخليج تجيب حجوزات حقيقية؟",
+    seoTitle:
+      "إعلانات عيادات الجلدية والتجميل في الرياض وجدة والخليج: جوجل ولا ميتا وكيف تجيب حجوزات",
+    coverTitle: "عيادة تجميل\nوالحجوزات قليلة؟",
+    description:
+      "عيادة جلدية أو تجميل في الرياض أو جدة أو الخليج وتبي حجوزات من الإعلانات؟ أي منصة تبدأ فيها، وش الخدمات اللي تعلن عنها، كيف تحترم سياسات الإعلانات الطبية، وكيف تقيس الحجز اللي حضر مو بس الرسالة.",
+    targetKeyword: "اعلانات عيادة تجميل",
+    secondaryKeywords: [
+      "تسويق عيادة جلدية الرياض",
+      "اعلانات الليزر والبوتوكس",
+      "جلب حجوزات لعيادة تجميل",
+    ],
+    category: "google-ads",
+    service: "google-ads",
+    cta: "whatsapp",
+    published: "2026-12-05",
+    updated: "2026-12-05",
+    readMinutes: 6,
+  },
 ].map((a) => ({
   ...a,
   cover: {
