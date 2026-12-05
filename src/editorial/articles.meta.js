@@ -2232,6 +2232,56 @@ export const articles = [
     updated: "2026-12-04",
     readMinutes: 6,
   },
+  {
+    slug: "x-ads-stores-saudi",
+    title:
+      "هل إعلانات إكس تنفع متجري في السعودية إذا تجيب نقرات وتفاعل بدون طلبات، وكيف أختبرها قبل زيادة الصرف؟",
+    seoTitle: "نقرات إكس بلا طلبات؟ إعلانات X للمتاجر في السعودية",
+    description:
+      "نقرات إكس بلا طلبات؟ افحص إعلانات X لمتجرك السعودي من هدف الحملة إلى وعد الإعلان وصفحة المنتج. واعرف متى تختبر القناة ومتى توقف التوسع بدل مطاردة النقرات الرخيصة.",
+    targetKeyword: "إعلانات إكس للمتاجر في السعودية",
+    secondaryKeywords: [
+      "إعلانات تويتر للمتاجر",
+      "إعلانات X بدون مبيعات",
+      "اختبار إعلان إكس",
+    ],
+    category: "strategy",
+    service: "meta-ads",
+    cta: "whatsapp",
+    published: "2026-12-05",
+    updated: "2026-12-05",
+    readMinutes: 6,
+    coverStyle: "editorial-v2",
+    coverTheme: "ink",
+    coverIcon: "message",
+    coverTitle: "نقرات إكس كثيرة\nوين الطلبات؟",
+    coverSubtitle: "افحص الهدف والعرض قبل زيادة الصرف",
+  },
+  {
+    slug: "ad-budget-allocation-saudi",
+    title:
+      "كيف أوزع ميزانية إعلانات متجري في السعودية بين جوجل وميتا وسناب وتيك توك بدون ما أشتت الصرف وأوقف اللي يبيع؟",
+    seoTitle: "ميزانيتك مشتتة؟ توزيع ميزانية الإعلانات بالسعودية",
+    description:
+      "ميزانيتك مشتتة؟ رتب توزيع ميزانية الإعلانات لمتجرك السعودي حسب دور القناة وربح الطلب وجاهزية المحتوى. واعرف متى تركز الصرف ومتى تختبر منصة جديدة بدون نسب جاهزة للجميع.",
+    targetKeyword: "توزيع ميزانية الإعلانات",
+    secondaryKeywords: [
+      "تقسيم ميزانية إعلانات المتجر",
+      "ميزانية ميتا وسناب وتيك توك",
+      "توزيع الصرف بين منصات الإعلانات",
+    ],
+    category: "strategy",
+    service: "meta-ads",
+    cta: "whatsapp",
+    published: "2026-12-05",
+    updated: "2026-12-05",
+    readMinutes: 6,
+    coverStyle: "editorial-v2",
+    coverTheme: "sand",
+    coverIcon: "wallet",
+    coverTitle: "ميزانيتك مشتتة؟\nحدد دور كل منصة",
+    coverSubtitle: "احمِ البيع القائم واختبر بقرار واضح",
+  },
 ].map((a) => ({
   ...a,
   cover: {
