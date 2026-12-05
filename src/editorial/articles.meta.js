@@ -380,6 +380,12 @@ export const articles = [
   },
   {
     slug: "meta-ads-manager-guide",
+    coverStyle: "editorial-v2",
+    coverTheme: "cobalt",
+    coverIcon: "page",
+    coverTitle: "ضايع في مدير\nإعلانات ميتا؟",
+    coverSubtitle: "افهم الحملة والمجموعة والإعلان",
+    coverRefreshed: "2026-12-05",
     title:
       "مدير الإعلانات في ميتا (فيسبوك وإنستغرام): شرح Meta Ads Manager خطوة بخطوة",
     seoTitle: "مدير الإعلانات ميتا وفيس بوك: شرح Ads Manager بالعربي 2027",
@@ -960,6 +966,12 @@ export const articles = [
   },
   {
     slug: "tiktok-ad-rejected-trademark",
+    coverStyle: "editorial-v2",
+    coverTheme: "paper",
+    coverIcon: "page",
+    coverTitle: "إعلانك مرفوض؟\nراجع سبب التقييد",
+    coverSubtitle: "افحص الإعلان والصفحة وجهّز اعتراضك",
+    coverRefreshed: "2026-12-05",
     title: "تيك توك قيّد إعلاناتك بسبب «تقليد»: وش تسوي",
     seoTitle: "تيك توك رفض الإعلان بسبب علامة تجارية أو تقليد؟ وش تسوي",
     description:
@@ -1304,6 +1316,12 @@ export const articles = [
   },
   {
     slug: "static-ad-formats-gulf",
+    coverStyle: "editorial-v2",
+    coverTheme: "ink",
+    coverIcon: "experiment",
+    coverTitle: "تصميم حلو\nبس ما يبيع؟",
+    coverSubtitle: "اختر فكرة الإعلان قبل تفاصيل التصميم",
+    coverRefreshed: "2026-12-05",
     title:
       "وش أفضل تصاميم إعلانات الصور اللي تبيع لمتجر في السعودية والخليج؟ 12 مثال مع برومبت لكل واحد",
     seoTitle: "أفضل تصاميم إعلانات الصور (Static Ads) في السعودية: 12 مثال",
@@ -1325,6 +1343,12 @@ export const articles = [
   },
   {
     slug: "ai-static-ads-in-one-hour",
+    coverStyle: "editorial-v2",
+    coverTheme: "cobalt",
+    coverIcon: "experiment",
+    coverTitle: "تحتاج أفكار إعلان؟\nابدأ بزاوية البيع",
+    coverSubtitle: "من فكرة واضحة إلى نسخ قابلة للاختبار",
+    coverRefreshed: "2026-12-05",
     title:
       "كيف أصمم إعلانات لمتجري بالذكاء الاصطناعي بدون مصمم؟ 20 إعلان في ساعة مع البرومبتات",
     seoTitle: "كيف أصمم إعلان بالذكاء الاصطناعي لمتجري بدون مصمم؟",
@@ -1446,6 +1470,12 @@ export const articles = [
   },
   {
     slug: "ramadan-ads-prep-saudi",
+    coverStyle: "editorial-v2",
+    coverTheme: "sand",
+    coverIcon: "clock",
+    coverTitle: "رمضان قرب؟\nجهّز حملتك",
+    coverSubtitle: "رتب العرض والمخزون والإعلانات قبل الموسم",
+    coverRefreshed: "2026-12-05",
     title:
       "متى أبدأ أجهز إعلانات رمضان لمتجري في السعودية والخليج؟ وش أسوي قبل الموسم بشهر",
     seoTitle: "تسوق رمضان 2027 في الخليج: متى تجهز إعلانات متجرك؟",
