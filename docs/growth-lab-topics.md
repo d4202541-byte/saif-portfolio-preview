@@ -72,3 +72,6 @@ A topic outside your lane needs a claim row first. Never write a slug or topic a
 | google-consent-mode-saudi | Claude | live | 2026-12-05 |
 | attribution-window-saudi | Claude | live | 2026-12-05 |
 | dermatology-cosmetic-clinic-ads-saudi | Claude | live | 2026-12-05 |
+| law-firm-ads-saudi | Claude | live | 2026-12-06 |
+| looker-studio-ads-report-saudi | Claude | live | 2026-12-06 |
+| contracting-company-ads-saudi | Claude | live | 2026-12-06 |
