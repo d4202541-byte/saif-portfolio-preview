@@ -2624,6 +2624,72 @@ export const articles = [
     coverTitle: "عندك تقييمات؟\nخلّها تجاوب التردد",
     coverSubtitle: "اختَر رأيًا حقيقيًا يناسب المنتج المعلن",
   },
+  {
+    slug: "salon-spa-ads-saudi",
+    title:
+      "كيف أسوي إعلانات لصالون نسائي أو سبا في الرياض أو جدة أو باقي الخليج تجيب حجوزات تتكرر؟",
+    seoTitle:
+      "إعلانات الصالونات والسبا في الرياض وجدة والخليج: جوجل ولا سناب وكيف تجيب حجوزات تتكرر",
+    coverTitle: "صالون فاضي\nوسط الأسبوع؟",
+    description:
+      "صالون نسائي أو سبا في الرياض أو جدة أو الخليج وتبي حجوزات من الإعلانات؟ أي منصة تبدأ فيها، وش الخدمات اللي تعلن عنها، كيف تملا أيام وسط الأسبوع، وكيف تقيس العميلة اللي ترجع مو بس أول حجز.",
+    targetKeyword: "اعلانات صالون نسائي",
+    secondaryKeywords: [
+      "تسويق صالون الرياض",
+      "اعلانات سبا جدة",
+      "حجوزات صالون من الاعلانات",
+    ],
+    category: "google-ads",
+    service: "google-ads",
+    cta: "whatsapp",
+    published: "2026-12-07",
+    updated: "2026-12-07",
+    readMinutes: 6,
+  },
+  {
+    slug: "google-ads-enhanced-conversions-saudi",
+    title:
+      "وش هي Enhanced Conversions في Google Ads؟ وهل تحتاجها لمتجرك أو شركتك في السعودية والخليج",
+    seoTitle:
+      "Enhanced Conversions في Google Ads: متى تحتاجها وكيف تفعلها لمتجر في السعودية والخليج",
+    coverTitle: "تحويلات ضايعة\nمن التتبع؟",
+    description:
+      "Google Ads يقترح عليك تفعيل التحويلات المحسنة (Enhanced Conversions) وما تدري وش هي؟ كيف تشتغل، متى تفيد متجرك أو شركتك في السعودية والخليج، طرق تفعيلها، وكيف تتأكد إنها ما سببت تكرار في التحويلات.",
+    targetKeyword: "enhanced conversions جوجل ادز",
+    secondaryKeywords: [
+      "التحويلات المحسنة جوجل",
+      "تحسين تتبع التحويلات",
+      "دقة تحويلات جوجل ادز",
+    ],
+    category: "tracking",
+    service: "google-ads",
+    cta: "whatsapp",
+    published: "2026-12-07",
+    updated: "2026-12-07",
+    readMinutes: 6,
+  },
+  {
+    slug: "google-ads-offline-conversions-saudi",
+    title:
+      "كيف أعلّم Google Ads أي عميل محتمل صار بيع فعلي؟ استيراد التحويلات من الـ CRM للشركات والعيادات في السعودية والخليج",
+    seoTitle:
+      "استيراد التحويلات الأوفلاين في Google Ads: علّم جوجل أي عميل صار بيع فعلي",
+    coverTitle: "عملاء كثير\nوالمبيعات قليلة؟",
+    description:
+      "إعلاناتك تجيب نماذج واتصالات كثيرة بس قليل منها يشتري؟ كيف ترجع نتيجة كل عميل من الـ CRM أو ملف المتابعة إلى Google Ads، عشان الحملات تتعلم تجيب عملاء يشترون مو بس يعبون نموذج، للشركات والعيادات في السعودية والخليج.",
+    targetKeyword: "استيراد التحويلات جوجل ادز",
+    secondaryKeywords: [
+      "offline conversions google ads",
+      "ربط crm بجوجل ادز",
+      "جودة العملاء المحتملين",
+    ],
+    category: "tracking",
+    service: "google-ads",
+    cta: "whatsapp",
+    published: "2026-12-07",
+    updated: "2026-12-07",
+    readMinutes: 7,
+  },
 ].map((a) => ({
   ...a,
   cover: {
