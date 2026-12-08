@@ -2690,6 +2690,68 @@ export const articles = [
     updated: "2026-12-07",
     readMinutes: 7,
   },
+  {
+    slug: "google-ads-quality-score-saudi",
+    title:
+      "ليش أدفع أكثر من منافسي على نفس الكلمة في Google Ads؟ نقاط الجودة وكيف ترفعها في السعودية والخليج",
+    seoTitle:
+      "نقاط الجودة في Google Ads: ليش تدفع أكثر على نفس الكلمة وكيف ترفعها في السعودية والخليج",
+    coverTitle: "نفس الكلمة\nوتدفع أكثر؟",
+    description:
+      "تكلفة النقرة عندك أعلى من المتوقع في Google Ads؟ وش هي نقاط الجودة (Quality Score)، الأجزاء الثلاثة اللي تتكون منها، وكيف ترفعها بإعلان وصفحة هبوط أقرب لبحث العميل، للمتاجر والشركات في السعودية والخليج.",
+    targetKeyword: "نقاط الجودة جوجل ادز",
+    secondaryKeywords: [
+      "quality score google ads",
+      "تقليل تكلفة النقرة جوجل",
+      "ترتيب الاعلان جوجل",
+    ],
+    category: "google-ads",
+    service: "google-ads",
+    cta: "whatsapp",
+    published: "2026-12-08",
+    updated: "2026-12-08",
+    readMinutes: 6,
+  },
+  {
+    slug: "ga4-key-events-setup-saudi",
+    title:
+      "وش الأحداث الرئيسية اللي لازم أفعلها في GA4 لمتجري أو موقع خدماتي في السعودية والخليج؟",
+    seoTitle:
+      "الأحداث الرئيسية في GA4: وش تفعل لمتجرك أو موقع خدماتك في السعودية والخليج",
+    coverTitle: "GA4 يقيس كل شي\nإلا المهم؟",
+    description:
+      "فتحت GA4 وشفت أحداث كثيرة وما تدري أيها المهم؟ وش هي الأحداث الرئيسية (Key Events)، أي أحداث تفعلها لمتجر أو لموقع خدمات أو عيادة في السعودية والخليج، وكيف تربطها مع Google Ads بدون تكرار.",
+    targetKeyword: "الاحداث الرئيسية ga4",
+    secondaryKeywords: ["key events ga4", "اعداد ga4 للمتجر", "تحويلات ga4"],
+    category: "tracking",
+    service: "google-ads",
+    cta: "whatsapp",
+    published: "2026-12-08",
+    updated: "2026-12-08",
+    readMinutes: 6,
+  },
+  {
+    slug: "home-services-ads-saudi",
+    title:
+      "كيف أسوي إعلانات لشركة تنظيف أو صيانة منزلية في الرياض أو جدة أو باقي الخليج تجيب طلبات حقيقية؟",
+    seoTitle:
+      "إعلانات شركات التنظيف والصيانة المنزلية في السعودية والخليج: كيف تجيب طلبات حقيقية",
+    coverTitle: "شركة صيانة\nوالطلبات متقطعة؟",
+    description:
+      "شركة تنظيف أو صيانة مكيفات أو سباكة في الرياض أو جدة أو الخليج وتبي طلبات من الإعلانات؟ أي منصة تبدأ فيها، كيف تقسم الحملات حسب الخدمة والحي، كيف ترد بسرعة، وكيف تقيس الطلب اللي تنفذ مو بس الاتصال.",
+    targetKeyword: "اعلانات شركة تنظيف",
+    secondaryKeywords: [
+      "اعلانات صيانة مكيفات",
+      "تسويق شركة خدمات منزلية",
+      "اعلانات جوجل للخدمات المنزلية",
+    ],
+    category: "google-ads",
+    service: "google-ads",
+    cta: "whatsapp",
+    published: "2026-12-08",
+    updated: "2026-12-08",
+    readMinutes: 6,
+  },
 ].map((a) => ({
   ...a,
   cover: {

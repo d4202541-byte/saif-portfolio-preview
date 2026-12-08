@@ -84,3 +84,6 @@ A topic outside your lane needs a claim row first. Never write a slug or topic a
 | salon-spa-ads-saudi | Claude | live | 2026-12-07 |
 | google-ads-enhanced-conversions-saudi | Claude | live | 2026-12-07 |
 | google-ads-offline-conversions-saudi | Claude | live | 2026-12-07 |
+| google-ads-quality-score-saudi | Claude | live | 2026-12-08 |
+| ga4-key-events-setup-saudi | Claude | live | 2026-12-08 |
+| home-services-ads-saudi | Claude | live | 2026-12-08 |
