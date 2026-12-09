@@ -2831,6 +2831,84 @@ export const articles = [
     coverTitle: "المقطع مو مناسب؟\nابدأ ببريف واضح",
     coverSubtitle: "حدد الرسالة واللقطات قبل التصوير",
   },
+  {
+    slug: "google-shopping-feed-optimization-saudi",
+    coverStyle: "editorial-v2",
+    coverTheme: "sand",
+    coverIcon: "basket",
+    coverSubtitle: "العنوان والصورة والسعر في الخلاصة هم إعلانك الحقيقي",
+    title:
+      "ليش منتجاتي ما تظهر أو ما تنضغط في إعلانات Google Shopping؟ كيف أحسن خلاصة المنتجات لمتجري في السعودية والخليج",
+    seoTitle:
+      "تحسين خلاصة المنتجات في Google Shopping لمتاجر السعودية والخليج: العناوين والصور والأسعار",
+    coverTitle: "منتجاتك في Shopping\nوما أحد يضغط؟",
+    description:
+      "ربطت متجرك على سلة أو زد بـ Google Merchant Center والمنتجات ما تظهر أو ما تنضغط؟ كيف تكتب عناوين المنتجات، تختار الصور، تضبط السعر والتوفر، وتصلح رفض المنتجات عشان إعلانات Shopping تشتغل لمتجرك في السعودية والخليج.",
+    targetKeyword: "تحسين خلاصة المنتجات جوجل",
+    secondaryKeywords: [
+      "google shopping feed",
+      "عناوين المنتجات جوجل شوبنق",
+      "رفض المنتجات ميرشنت سنتر",
+    ],
+    category: "google-ads",
+    service: "google-ads",
+    cta: "whatsapp",
+    published: "2026-12-09",
+    updated: "2026-12-09",
+    readMinutes: 6,
+  },
+  {
+    slug: "physiotherapy-center-ads-saudi",
+    coverStyle: "editorial-v2",
+    coverTheme: "paper",
+    coverIcon: "clock",
+    coverSubtitle: "اعلن عن الألم اللي يدور عليه المريض، مو عن اسم المركز",
+    title:
+      "كيف أسوي إعلانات لمركز علاج طبيعي في الرياض أو جدة أو باقي الخليج تجيب حجوزات جلسات حقيقية؟",
+    seoTitle:
+      "إعلانات مراكز العلاج الطبيعي في السعودية والخليج: كيف تجيب حجوزات جلسات حقيقية",
+    coverTitle: "مركز علاج طبيعي؟\nخل المريض يلقاك وقت الألم",
+    description:
+      "عندك مركز علاج طبيعي أو تأهيل في الرياض أو جدة أو الخليج وتبي حجوزات من الإعلانات؟ أي منصة تبدأ فيها، كيف تقسم الحملات حسب الحالة (الظهر، الركبة، الإصابات الرياضية)، كيف تتعامل مع سياسات الإعلانات الطبية، وكيف تقيس الحجز اللي حضر.",
+    targetKeyword: "اعلانات مركز علاج طبيعي",
+    secondaryKeywords: [
+      "تسويق مركز علاج طبيعي",
+      "اعلانات جوجل للعلاج الطبيعي",
+      "حجوزات علاج طبيعي",
+    ],
+    category: "google-ads",
+    service: "google-ads",
+    cta: "whatsapp",
+    published: "2026-12-09",
+    updated: "2026-12-09",
+    readMinutes: 6,
+  },
+  {
+    slug: "b2b-software-google-ads-saudi",
+    coverStyle: "editorial-v2",
+    coverTheme: "ink",
+    coverIcon: "device",
+    coverSubtitle: "قِس الاجتماع والعقد، مو تحميل الملف",
+    title:
+      "كيف أسوي إعلانات Google لشركة برمجيات أو نظام SaaS تبيع للشركات في السعودية والخليج وتجيب طلبات عرض حقيقية؟",
+    seoTitle:
+      "إعلانات Google لشركات البرمجيات وSaaS في السعودية والخليج: كيف تجيب طلبات عرض حقيقية",
+    coverTitle: "نظامك للشركات؟\nخل الإعلان يجيب صاحب القرار",
+    description:
+      "تبيع نظام محاسبة أو موارد بشرية أو نقاط بيع أو أي SaaS للشركات في السعودية والخليج؟ أي كلمات تستهدف، ليش الكلمات العامة تحرق الميزانية، وش تحط في صفحة الهبوط، وكيف ترجع بيانات الاجتماعات والعقود لـ Google Ads عشان يجيب لك عملاء أفضل.",
+    targetKeyword: "اعلانات جوجل لشركات البرمجيات",
+    secondaryKeywords: [
+      "تسويق saas السعودية",
+      "اعلانات b2b جوجل",
+      "طلب عرض توضيحي",
+    ],
+    category: "google-ads",
+    service: "google-ads",
+    cta: "whatsapp",
+    published: "2026-12-09",
+    updated: "2026-12-09",
+    readMinutes: 7,
+  },
 ].map((a) => ({
   ...a,
   cover: {
