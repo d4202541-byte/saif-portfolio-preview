@@ -92,3 +92,5 @@ A topic outside your lane needs a claim row first. Never write a slug or topic a
 | google-shopping-feed-optimization-saudi | Claude | live | 2026-12-09 |
 | physiotherapy-center-ads-saudi | Claude | live | 2026-12-09 |
 | b2b-software-google-ads-saudi | Claude | live | 2026-12-09 |
+| ad-safe-zone-saudi | ChatGPT | live | 2026-12-10 |
+| tiktok-promote-vs-ads-manager-saudi | ChatGPT | live | 2026-12-10 |
