@@ -2989,6 +2989,84 @@ export const articles = [
     coverTitle: "دفعت للترويج؟\nراجع هدف الحملة",
     coverSubtitle: "اختَر الأداة حسب الطلبات اللي تبي تقيسها",
   },
+  {
+    slug: "youtube-ads-clinics-saudi",
+    coverStyle: "editorial-v2",
+    coverTheme: "cobalt",
+    coverIcon: "device",
+    coverSubtitle: "فيديو قصير يشرح الإجراء ويطمن المريض قبل ما يحجز",
+    title:
+      "هل إعلانات يوتيوب تنفع العيادات في السعودية والخليج؟ وكيف أسوي فيديو إعلاني يجيب حجوزات مو بس مشاهدات؟",
+    seoTitle:
+      "إعلانات يوتيوب للعيادات في السعودية والخليج: كيف تجيب حجوزات مو بس مشاهدات",
+    coverTitle: "يوتيوب للعيادة؟\nخل الفيديو يطمّن قبل الحجز",
+    description:
+      "تفكر تعلن لعيادتك على يوتيوب في الرياض أو جدة أو الخليج؟ متى يوتيوب ينفع العيادات ومتى لا، أي نوع حملة تختار، وش تحط في أول 5 ثواني، كيف تستهدف الناس اللي بحثوا عن خدمتك، وكيف تقيس الحجز مو المشاهدة.",
+    targetKeyword: "اعلانات يوتيوب للعيادات",
+    secondaryKeywords: [
+      "اعلانات فيديو للعيادات",
+      "تسويق عيادة يوتيوب",
+      "youtube ads clinic",
+    ],
+    category: "google-ads",
+    service: "google-ads",
+    cta: "whatsapp",
+    published: "2026-12-10",
+    updated: "2026-12-10",
+    readMinutes: 6,
+  },
+  {
+    slug: "performance-max-stores-setup-saudi",
+    coverStyle: "editorial-v2",
+    coverTheme: "sand",
+    coverIcon: "experiment",
+    coverSubtitle: "الخلاصة والأصول واستبعاد البراند قبل ما تضغط تشغيل",
+    title:
+      "كيف أجهز حملة Performance Max لمتجري على سلة أو زد في السعودية والخليج عشان تجيب مبيعات جديدة مو بس طلبات كانت بتجي؟",
+    seoTitle:
+      "إعداد Performance Max للمتاجر في السعودية والخليج: الخلاصة والأصول واستبعاد البراند",
+    coverTitle: "Performance Max؟\nجهّزها قبل لا تشغلها",
+    description:
+      "تبي تشغل Performance Max لمتجرك على سلة أو زد؟ وش تجهز قبل التشغيل: خلاصة المنتجات، تتبع الشراء، مجموعات الأصول، إشارات الجمهور، استبعاد كلمات البراند، والميزانية، وكيف تعرف إن المبيعات جديدة مو مسروقة من بحث اسمك.",
+    targetKeyword: "حملة بيرفورمنس ماكس للمتاجر",
+    secondaryKeywords: [
+      "performance max salla",
+      "اعداد pmax",
+      "حملات جوجل للمتاجر",
+    ],
+    category: "google-ads",
+    service: "google-ads",
+    cta: "whatsapp",
+    published: "2026-12-10",
+    updated: "2026-12-10",
+    readMinutes: 7,
+  },
+  {
+    slug: "real-estate-lead-quality-saudi",
+    coverStyle: "editorial-v2",
+    coverTheme: "paper",
+    coverIcon: "sofa",
+    coverSubtitle: "الفلترة في الإعلان والنموذج أرخص من مكالمات ما ترد",
+    title:
+      "ليش ليدات إعلانات العقار ما ترد أو مو جادة؟ وكيف أرفع جودة العملاء المحتملين للمشاريع العقارية في السعودية والخليج؟",
+    seoTitle:
+      "جودة ليدات العقار في السعودية والخليج: ليش العملاء ما يردون وكيف تجيب مشترين جادين",
+    coverTitle: "ليدات عقار كثيرة؟\nبس ولا واحد يرد",
+    description:
+      "مشروعك العقاري في الرياض أو جدة أو الخليج يجيب ليدات كثيرة بس أغلبها ما يرد أو يسأل بس؟ ليش يصير هذا، كيف تفلتر من الإعلان والنموذج، كيف ترد بسرعة، وكيف ترجع للمنصة بيانات الزيارة والحجز عشان تجيب لك مشترين أجدّ.",
+    targetKeyword: "جودة ليدات العقار",
+    secondaryKeywords: [
+      "عملاء محتملين عقار",
+      "ليدات عقارية ما ترد",
+      "اعلانات عقارية السعودية",
+    ],
+    category: "google-ads",
+    service: "google-ads",
+    cta: "whatsapp",
+    published: "2026-12-10",
+    updated: "2026-12-10",
+    readMinutes: 6,
+  },
 ].map((a) => ({
   ...a,
   cover: {
