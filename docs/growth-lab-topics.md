@@ -97,3 +97,6 @@ A topic outside your lane needs a claim row first. Never write a slug or topic a
 | youtube-ads-clinics-saudi | Claude | live | 2026-12-10 |
 | performance-max-stores-setup-saudi | Claude | live | 2026-12-10 |
 | real-estate-lead-quality-saudi | Claude | live | 2026-12-10 |
+| utm-tracking-ads-saudi | Claude | live | 2026-12-11 |
+| car-services-ads-saudi | Claude | live | 2026-12-11 |
+| medical-complex-google-ads-saudi | Claude | live | 2026-12-11 |
