@@ -3145,6 +3145,80 @@ export const articles = [
     updated: "2026-12-11",
     readMinutes: 7,
   },
+  {
+    slug: "wedding-halls-ads-saudi",
+    coverStyle: "editorial-v2",
+    coverTheme: "paper",
+    coverIcon: "gift",
+    coverSubtitle: "من البحث في جوجل إلى زيارة المعاينة والعربون",
+    title:
+      "كيف أسوي إعلانات لقاعة أفراح أو قاعة مناسبات أو استراحة في الرياض أو جدة أو باقي الخليج تجيب حجوزات بعربون مو بس أسئلة عن السعر؟",
+    seoTitle:
+      "إعلانات قاعات الأفراح والمناسبات في السعودية والخليج: كيف تجيب زيارات معاينة وحجوزات بعربون",
+    coverTitle: "قاعة أفراح؟\nخل الحجز يبدأ من جوجل",
+    description:
+      "عندك قاعة أفراح أو قاعة مناسبات أو استراحة في الرياض أو جدة أو الخليج؟ أي منصة تبدأ فيها، وش تكتب في الإعلان، كيف تستفيد من خرائط جوجل والصور، كيف تفلتر سؤال «كم السعر؟»، وكيف تقيس زيارة المعاينة والعربون بدل الاتصال.",
+    targetKeyword: "اعلانات قاعات افراح",
+    secondaryKeywords: [
+      "تسويق قاعة مناسبات",
+      "اعلانات جوجل لقاعات الافراح",
+      "تسويق استراحة",
+    ],
+    category: "google-ads",
+    service: "google-ads",
+    cta: "whatsapp",
+    published: "2026-12-12",
+    updated: "2026-12-12",
+    readMinutes: 6,
+  },
+  {
+    slug: "ga4-reports-salla-zid-saudi",
+    coverStyle: "editorial-v2",
+    coverTheme: "ink",
+    coverIcon: "basket",
+    coverSubtitle: "خمسة تقارير تكفيك بدل مئة رقم ما تفهمه",
+    title:
+      "وش التقارير اللي لازم أشوفها في GA4 لمتجري على سلة أو زد في السعودية والخليج عشان أعرف وين المشكلة ووين الفرصة؟",
+    seoTitle:
+      "تقارير GA4 لمتاجر سلة وزد في السعودية والخليج: وش تشوف كل أسبوع وكيف تقرأها",
+    coverTitle: "فتحت GA4 وتهت؟\nهذي التقارير اللي تهمك",
+    description:
+      "ربطت GA4 بمتجرك في سلة أو زد وما تعرف وش تشوف؟ أهم التقارير لمصادر الزيارات والطلبات والمنتجات والصفحات وقمع الشراء، كيف تقرأ كل تقرير، ومتى تثق في رقم GA4 ومتى ترجع لأرقام المتجر، للمتاجر في السعودية والخليج.",
+    targetKeyword: "تقارير ga4 للمتاجر",
+    secondaryKeywords: ["ga4 سلة", "ga4 زد", "قراءة تقارير جوجل اناليتكس"],
+    category: "tracking",
+    service: "google-ads",
+    cta: "whatsapp",
+    published: "2026-12-12",
+    updated: "2026-12-12",
+    readMinutes: 6,
+  },
+  {
+    slug: "server-side-tracking-saudi",
+    coverStyle: "editorial-v2",
+    coverTheme: "cobalt",
+    coverIcon: "device",
+    coverSubtitle: "متى تحتاجه فعلًا، ومتى يكفيك ربط المنصة الجاهز",
+    title:
+      "وش هو التتبع من السيرفر Server-Side Tracking وهل يحتاجه متجري أو موقعي في السعودية والخليج عشان الإعلانات تحسب الطلبات صح؟",
+    seoTitle:
+      "التتبع من السيرفر Server-Side Tracking للمتاجر والمواقع في السعودية والخليج: متى تحتاجه وكيف تبدأ",
+    coverTitle: "البكسل يفوّت طلبات؟\nالتتبع من السيرفر هو الحل",
+    description:
+      "تحس إن ميتا وجوجل وسناب ما يحسبون كل طلباتك؟ وش الفرق بين البكسل في المتصفح والتتبع من السيرفر وConversions API، متى يستاهل متجرك أو موقعك في السعودية والخليج هالخطوة، وكيف تبدأ بدون ما تكرر الأحداث أو تخرب البيانات.",
+    targetKeyword: "server side tracking",
+    secondaryKeywords: [
+      "التتبع من السيرفر",
+      "conversions api",
+      "server side gtm",
+    ],
+    category: "tracking",
+    service: "google-ads",
+    cta: "whatsapp",
+    published: "2026-12-12",
+    updated: "2026-12-12",
+    readMinutes: 7,
+  },
 ].map((a) => ({
   ...a,
   cover: {
