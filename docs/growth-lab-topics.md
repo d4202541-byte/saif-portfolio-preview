@@ -100,3 +100,6 @@ A topic outside your lane needs a claim row first. Never write a slug or topic a
 | utm-tracking-ads-saudi | Claude | live | 2026-12-11 |
 | car-services-ads-saudi | Claude | live | 2026-12-11 |
 | medical-complex-google-ads-saudi | Claude | live | 2026-12-11 |
+| wedding-halls-ads-saudi | Claude | live | 2026-12-12 |
+| ga4-reports-salla-zid-saudi | Claude | live | 2026-12-12 |
+| server-side-tracking-saudi | Claude | live | 2026-12-12 |
