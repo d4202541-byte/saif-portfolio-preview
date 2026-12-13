@@ -110,3 +110,6 @@ A topic outside your lane needs a claim row first. Never write a slug or topic a
 
 | tiktok-ad-active-not-spending-saudi | ChatGPT | live | 2026-12-13 |
 | tiktok-spark-ads-creator-saudi | ChatGPT | live | 2026-12-13 |
+| youtube-ads-stores-saudi | Claude | live | 2026-12-13 |
+| day-surgery-center-ads-saudi | Claude | live | 2026-12-13 |
+| google-ads-brand-campaign-saudi | Claude | live | 2026-12-13 |
