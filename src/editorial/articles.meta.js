@@ -286,6 +286,12 @@ export const articles = [
     published: "2026-11-21",
     updated: "2026-11-21",
     readMinutes: 8,
+    coverTitle: "كم تصرف على جوجل؟\nاحسب ميزانيتك من الهدف",
+    coverSubtitle: "افصل تكلفة النقرة عن تكلفة العميل والميزانية",
+    coverTheme: "ink",
+    coverIcon: "wallet",
+    coverStyle: "editorial-v2",
+    coverRefreshed: "2026-12-13",
     coverStat: {
       value: "0.64–0.77",
       label: "ريال للنقرة في حسابين سعوديين",
@@ -1655,6 +1661,12 @@ export const articles = [
     published: "2026-11-30",
     updated: "2026-11-30",
     readMinutes: 7,
+    coverTitle: "بتتعاقد مع مسوق؟\nاسأله كيف يقيس النتيجة",
+    coverSubtitle: "راجع طريقة القياس وملكية الحسابات قبل الاتفاق",
+    coverTheme: "ink",
+    coverIcon: "message",
+    coverStyle: "editorial-v2",
+    coverRefreshed: "2026-12-13",
   },
   {
     slug: "snapchat-vs-tiktok-ads-saudi",
@@ -1880,6 +1892,12 @@ export const articles = [
     published: "2026-12-02",
     updated: "2026-12-02",
     readMinutes: 6,
+    coverTitle: "العطر ما ينشم؟\nوضّح الإحساس والمناسبة",
+    coverSubtitle: "جهّز إعلان العطر بالوصف والثقة والعرض المناسب",
+    coverTheme: "sand",
+    coverIcon: "gift",
+    coverStyle: "editorial-v2",
+    coverRefreshed: "2026-12-13",
   },
   {
     slug: "clinic-booking-no-show-saudi",
@@ -2229,7 +2247,6 @@ export const articles = [
     title:
       "كم تكلفة إدارة الإعلانات عند مسوق مستقل أو وكالة في السعودية؟ وش يدخل في السعر",
     seoTitle: "كم تكلفة إدارة الإعلانات في السعودية؟ مستقل أو وكالة",
-    coverTitle: "كم تدفع على\nإدارة إعلاناتك؟",
     description:
       "كم يأخذ مسوق الإعلانات المستقل أو الوكالة في السعودية؟ نطاقات السوق المنشورة، والفرق بين الرسوم الثابتة ونسبة الإنفاق، ووش لازم يدخل في السعر قبل ما توقع.",
     targetKeyword: "تكلفة إدارة الاعلانات في السعودية",
@@ -2245,6 +2262,12 @@ export const articles = [
     published: "2026-12-04",
     updated: "2026-12-04",
     readMinutes: 7,
+    coverTitle: "رسوم الإدارة مو الصرف\nوش يشمل عرض السعر؟",
+    coverSubtitle: "افصل أتعاب المسوق عن ميزانية الإعلان والخدمات",
+    coverTheme: "cobalt",
+    coverIcon: "wallet",
+    coverStyle: "editorial-v2",
+    coverRefreshed: "2026-12-13",
   },
   {
     slug: "electronics-store-ads-saudi",
@@ -2512,7 +2535,6 @@ export const articles = [
       "كيف أسوي إعلانات لشركة مقاولات في السعودية والخليج تجيب مشاريع وطلبات تسعير جادة؟",
     seoTitle:
       "إعلانات شركات المقاولات في السعودية والخليج: جوجل ولا لينكدإن وكيف تجيب طلبات تسعير",
-    coverTitle: "شركة مقاولات\nوالطلبات قليلة؟",
     description:
       "شركة مقاولات في الرياض أو جدة أو الخليج وتبي مشاريع من الإعلانات؟ أي منصة تبدأ فيها، كيف تقسم الحملات حسب نوع الخدمة، كيف تفلتر الطلبات الصغيرة، وكيف تقيس طلب التسعير اللي صار عقد مو بس الاتصال.",
     targetKeyword: "اعلانات شركة مقاولات",
@@ -2527,6 +2549,12 @@ export const articles = [
     published: "2026-12-06",
     updated: "2026-12-06",
     readMinutes: 6,
+    coverTitle: "طلبات تسعير بلا جدية؟\nوضّح نوع المشروع",
+    coverSubtitle: "راجع الخدمة والمدينة وطريقة تأهيل طلب التسعير",
+    coverTheme: "paper",
+    coverIcon: "page",
+    coverStyle: "editorial-v2",
+    coverRefreshed: "2026-12-13",
   },
   {
     slug: "saudi-national-day-store-ads",
