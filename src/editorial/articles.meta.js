@@ -3297,6 +3297,84 @@ export const articles = [
     coverTheme: "sand",
     coverIcon: "page",
   },
+  {
+    slug: "youtube-ads-stores-saudi",
+    coverStyle: "editorial-v2",
+    coverTheme: "sand",
+    coverIcon: "basket",
+    coverSubtitle: "فيديو قصير ومنتجاتك تحته، والطلب يجي من المتجر",
+    title:
+      "كيف أستخدم إعلانات يوتيوب لمتجري الإلكتروني على سلة أو زد في السعودية والخليج عشان تجيب طلبات مو بس مشاهدات؟",
+    seoTitle:
+      "إعلانات يوتيوب للمتاجر الإلكترونية في السعودية والخليج: كيف تحولها من مشاهدات إلى طلبات",
+    coverTitle: "يوتيوب لمتجرك؟\nخل المشاهدة تصير طلب",
+    description:
+      "تبي تجرب إعلانات يوتيوب لمتجرك على سلة أو زد في السعودية أو الخليج؟ أي نوع حملة يناسب المتجر، كيف تربط منتجات Merchant Center مع الفيديو، وش تصور، ومتى تحكم إن يوتيوب جاب طلبات فعلًا مو بس مشاهدات.",
+    targetKeyword: "اعلانات يوتيوب للمتاجر",
+    secondaryKeywords: [
+      "اعلانات يوتيوب متجر الكتروني",
+      "demand gen يوتيوب",
+      "يوتيوب شورتس اعلانات",
+    ],
+    category: "google-ads",
+    service: "google-ads",
+    cta: "whatsapp",
+    published: "2026-12-13",
+    updated: "2026-12-13",
+    readMinutes: 6,
+  },
+  {
+    slug: "day-surgery-center-ads-saudi",
+    coverStyle: "editorial-v2",
+    coverTheme: "paper",
+    coverIcon: "clock",
+    coverSubtitle: "المريض يقارن أسابيع قبل ما يقرر، فكن معه طول الطريق",
+    title:
+      "كيف أسوي إعلانات لمركز جراحة اليوم الواحد أو مستشفى عمليات في السعودية والخليج تجيب استشارات تتحول لعمليات؟",
+    seoTitle:
+      "إعلانات مراكز جراحة اليوم الواحد في السعودية والخليج: من البحث إلى الاستشارة إلى العملية",
+    coverTitle: "مركز جراحة اليوم الواحد؟\nالقرار يحتاج ثقة",
+    description:
+      "تدير إعلانات مركز جراحة اليوم الواحد أو قسم عمليات في السعودية أو الخليج؟ كيف تقسم الحملات حسب العملية، وش يبحث عنه المريض قبل القرار، كيف تتعامل مع أسئلة التأمين والسعر، وكيف تقيس الاستشارة اللي صارت عملية.",
+    targetKeyword: "اعلانات مركز جراحة اليوم الواحد",
+    secondaryKeywords: [
+      "تسويق مركز جراحة",
+      "اعلانات جوجل للعمليات",
+      "تسويق مستشفى عمليات",
+    ],
+    category: "google-ads",
+    service: "google-ads",
+    cta: "whatsapp",
+    published: "2026-12-13",
+    updated: "2026-12-13",
+    readMinutes: 6,
+  },
+  {
+    slug: "google-ads-brand-campaign-saudi",
+    coverStyle: "editorial-v2",
+    coverTheme: "ink",
+    coverIcon: "wallet",
+    coverSubtitle: "متى تحمي اسمك، ومتى تخدع نفسك بأرقام حلوة",
+    title:
+      "هل لازم أدفع على اسم براندي أو متجري في إعلانات Google في السعودية والخليج؟ وكيف أعرف إنها تجيب عملاء جدد مو نفس العملاء؟",
+    seoTitle:
+      "حملة اسم البراند في Google Ads للسعودية والخليج: متى تحتاجها وكيف تقرأ نتائجها",
+    coverTitle: "تدفع على اسمك؟\nاعرف متى يستاهل",
+    description:
+      "منافسك يظهر لما أحد يبحث باسم متجرك؟ متى تحتاج حملة باسم البراند في Google Ads، كيف تفصلها عن باقي الحملات، كيف تمنع Performance Max تاخذ مبيعات اسمك، وكيف تقرأ نتائجها بدون ما تنخدع، للمتاجر والشركات في السعودية والخليج.",
+    targetKeyword: "حملة اسم البراند جوجل",
+    secondaryKeywords: [
+      "brand campaign google ads",
+      "المنافس يعلن على اسمي",
+      "استبعاد البراند performance max",
+    ],
+    category: "google-ads",
+    service: "google-ads",
+    cta: "whatsapp",
+    published: "2026-12-13",
+    updated: "2026-12-13",
+    readMinutes: 6,
+  },
 ].map((a) => ({
   ...a,
   cover: {
