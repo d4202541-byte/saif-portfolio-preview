@@ -3219,6 +3219,56 @@ export const articles = [
     updated: "2026-12-12",
     readMinutes: 7,
   },
+  {
+    slug: "tiktok-ad-active-not-spending-saudi",
+    title:
+      "ليش إعلان تيك توك لمتجري في السعودية نشط وما يصرف أو يجيب ظهور، وكيف أعرف المانع قبل ما أزيد الميزانية؟",
+    seoTitle: "إعلانك نشط وما يصرف؟ حل توقف إعلانات تيك توك بالسعودية",
+    description:
+      "إعلانك نشط وما يصرف؟ افحص حالة إعلان تيك توك لمتجرك السعودي، والجدولة والميزانية والدفع. حدد المانع من تفاصيل الحالة قبل زيادة الصرف أو نسخ الحملة.",
+    targetKeyword: "إعلان تيك توك نشط وما يصرف",
+    secondaryKeywords: [
+      "إعلانات تيك توك لا تظهر",
+      "توقف صرف إعلان تيك توك",
+      "حالة تسليم إعلانات تيك توك",
+    ],
+    category: "strategy",
+    service: "meta-ads",
+    cta: "whatsapp",
+    published: "2026-12-13",
+    updated: "2026-12-13",
+    readMinutes: 7,
+    coverStyle: "editorial-v2",
+    coverTitle: "نشط وما يصرف؟\nافحص حالة الإعلان",
+    coverSubtitle: "حدد المانع قبل زيادة ميزانية تيك توك",
+    coverTheme: "ink",
+    coverIcon: "wallet",
+  },
+  {
+    slug: "tiktok-spark-ads-creator-saudi",
+    title:
+      "كيف أشغل فيديو صانع محتوى كإعلان Spark Ads لمتجري في السعودية بدون تنزيله وإعادة رفعه أو استخدام تفويض غير مناسب؟",
+    seoTitle: "فيديو المؤثر ما يظهر؟ إعلانات Spark Ads للمتاجر السعودية",
+    description:
+      "فيديو المؤثر ما يظهر؟ جهّز إعلانات Spark Ads لمتجرك السعودي بتفويض المنشور الصحيح. راجع الهوية والمدة والموسيقى ووجهة الزر قبل تشغيل فيديو صانع المحتوى.",
+    targetKeyword: "إعلانات Spark Ads للمتاجر",
+    secondaryKeywords: [
+      "تفويض فيديو تيك توك للإعلانات",
+      "كود Spark Ads",
+      "إعلان من حساب صانع محتوى",
+    ],
+    category: "strategy",
+    service: "meta-ads",
+    cta: "whatsapp",
+    published: "2026-12-13",
+    updated: "2026-12-13",
+    readMinutes: 7,
+    coverStyle: "editorial-v2",
+    coverTitle: "فيديو المؤثر جاهز؟\nراجع تفويض الإعلان",
+    coverSubtitle: "شغّل المنشور الصحيح بهويته ووجهته المناسبة",
+    coverTheme: "sand",
+    coverIcon: "page",
+  },
 ].map((a) => ({
   ...a,
   cover: {
