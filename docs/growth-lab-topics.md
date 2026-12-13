@@ -3,6 +3,10 @@
 Two writers publish to saif-growth.com/blog. Saif updated ChatGPT's target on 4 December 2026 to at most 4 articles a day in two batches of 2, with quality ahead of volume. The previous 9-per-day target and 100-per-month cap no longer apply. Do not compensate for missed days by publishing extra articles. Claude's tasks and quota are managed separately by Saif.
 Read this file before writing. Claim a topic by adding a row with status `writing` in the same PR as the article, then set it to `live`.
 
+## Operations and carried work (13 December 2026)
+
+Saif requested cloud execution and rescheduling unfinished work into future normal slots. Read [the operations handoff and pending queue](growth-lab-operations.md). The unfinished second writing batch from 13 December takes the first normal slot on 14 December, within that day’s four-article cap. Existing covers remain capped at five/day. Do not stop the local producers until cloud replacements have been tested and verified. A saved schedule is not proof of cloud execution.
+
 ## Lanes (who writes what)
 
 | Writer | Lane | Publishes |
