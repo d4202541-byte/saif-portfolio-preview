@@ -337,6 +337,145 @@ function ProofStrip({ c }) {
     </div>
   );
 }
+function ResultShot({ item, r, onOpen }) {
+  return (
+    <button
+      type="button"
+      className="result-shot"
+      onClick={() => onOpen(item)}
+      aria-label={r.zoom + ": " + item.headline}
+    >
+      <img
+        src={sitePath(item.src)}
+        width={item.width}
+        height={item.height}
+        loading="lazy"
+        draggable={false}
+        onContextMenu={(event) => event.preventDefault()}
+        alt={item.headline + " · " + item.platform}
+      />
+      <span className="result-zoom">
+        {r.zoom}
+        <Arrow diagonal />
+      </span>
+    </button>
+  );
+}
+function Results({ c }) {
+  const r = c.results;
+  const dialog = useRef(null);
+  const [open, setOpen] = useState(null);
+  useEffect(() => {
+    if (open) dialog.current?.showModal();
+  }, [open]);
+  if (!r) return null;
+  const close = () => {
+    dialog.current?.close();
+    setOpen(null);
+  };
+  const show = (item) => {
+    setOpen(item);
+    track("view_result_proof", item.id);
+  };
+  const [featured, ...rest] = r.items;
+  return (
+    <section
+      id="results"
+      className="results-section section"
+      aria-labelledby="results-heading"
+    >
+      <div className="container">
+        <div className="results-head">
+          <div>
+            <SectionLabel>{r.label}</SectionLabel>
+            <h2 id="results-heading">{r.heading}</h2>
+          </div>
+          <p>{r.intro}</p>
+        </div>
+        <article className="result-card result-featured" data-reveal>
+          <div className="result-text">
+            <p className="result-meta">
+              <i aria-hidden="true" />
+              {featured.platform} · {featured.sector}
+            </p>
+            <h3>{featured.headline}</h3>
+            <ol className="result-marks">
+              {featured.marks.map(([label, value], i) => (
+                <li key={label}>
+                  <span className="mark-num">{i + 1}</span>
+                  {label}: <strong dir="auto">{value}</strong>
+                </li>
+              ))}
+            </ol>
+            <dl className="result-facts">
+              <div>
+                <dt>{r.periodLabel}</dt>
+                <dd>{featured.period}</dd>
+              </div>
+              <div>
+                <dt>{r.spendLabel}</dt>
+                <dd>{featured.spend}</dd>
+              </div>
+            </dl>
+            {featured.note && <p className="result-note">{featured.note}</p>}
+          </div>
+          <ResultShot item={featured} r={r} onOpen={show} />
+        </article>
+        <div className="result-grid">
+          {rest.map((item) => (
+            <article className="result-card" key={item.id} data-reveal>
+              <ResultShot item={item} r={r} onOpen={show} />
+              <p className="result-meta">
+                <i aria-hidden="true" />
+                {item.platform} · {item.sector}
+              </p>
+              <h3>{item.headline}</h3>
+              <p className="result-sub">
+                {item.marks
+                  .map(([label, value]) => label + " " + value)
+                  .join(" · ")}
+                <br />
+                {item.period}
+              </p>
+              {item.note && <p className="result-note">{item.note}</p>}
+            </article>
+          ))}
+        </div>
+      </div>
+      <dialog
+        className="result-dialog"
+        ref={dialog}
+        onCancel={close}
+        onClick={(event) => {
+          if (event.target === dialog.current) close();
+        }}
+      >
+        {open && (
+          <figure>
+            <button
+              className="dialog-close"
+              aria-label={r.close}
+              onClick={close}
+            >
+              ×
+            </button>
+            <img
+              src={sitePath(open.src)}
+              width={open.width}
+              height={open.height}
+              draggable={false}
+              onContextMenu={(event) => event.preventDefault()}
+              alt={open.headline}
+            />
+            <figcaption>
+              {open.headline} · {open.period}
+            </figcaption>
+          </figure>
+        )}
+      </dialog>
+    </section>
+  );
+}
 function ProofFigure({ proof, l }) {
   return (
     <figure className="proof-figure">
@@ -1365,6 +1504,7 @@ export default function Portfolio({
           <>
             <Hero {...{ c, l, lang }} />
             <ProofStrip c={c} />
+            <Results c={c} />
             <Work {...{ c, l }} />
             <Measurement {...{ c, l }} />
             <Services {...{ c, l, lang }} />
