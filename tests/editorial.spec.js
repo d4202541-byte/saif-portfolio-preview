@@ -66,12 +66,12 @@ test("mobile navigation, language route and dialog keyboard flow", async ({
   await expect(toggle).toHaveAttribute("aria-expanded", "false");
   const opener = page.getByRole("button", { name: "Read the case" }).first();
   await opener.click();
-  await expect(page.locator("dialog")).toBeVisible();
-  await expect(page.locator("dialog")).toContainText(
+  await expect(page.locator("dialog.case-dialog")).toBeVisible();
+  await expect(page.locator("dialog.case-dialog")).toContainText(
     "not the same as confirmed medical bookings",
   );
   await page.keyboard.press("Escape");
-  await expect(page.locator("dialog")).not.toBeVisible();
+  await expect(page.locator("dialog.case-dialog")).not.toBeVisible();
   await expect(opener).toBeFocused();
   await page.locator(".language-link").click();
   await expect(page).toHaveURL(/127\.0\.0\.1:4176\/$/);

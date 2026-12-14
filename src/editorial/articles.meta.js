@@ -3505,6 +3505,84 @@ export const articles = [
     coverTheme: "sand",
     coverIcon: "basket",
   },
+  {
+    slug: "merchant-center-suspension-saudi",
+    coverStyle: "editorial-v2",
+    coverTheme: "cobalt",
+    coverIcon: "basket",
+    coverSubtitle: "وش يسبب الإيقاف، وكيف تصلحه قبل ما تطلب مراجعة",
+    title:
+      "حساب Google Merchant Center لمتجري انوقف أو المنتجات مرفوضة في السعودية والخليج: وش السبب وكيف أرجعه بدون ما أخسر فرص المراجعة؟",
+    seoTitle:
+      "إيقاف حساب Google Merchant Center للمتاجر في السعودية والخليج: الأسباب وخطوات الإصلاح قبل المراجعة",
+    coverTitle: "Merchant Center انوقف؟\nأصلح قبل لا تطلب مراجعة",
+    description:
+      "انوقف حساب Merchant Center لمتجرك على سلة أو زد أو انرفضت منتجاتك في السعودية أو الخليج؟ أشهر أسباب الإيقاف مثل التحريف ونقص سياسات المتجر واختلاف الأسعار، وكيف تراجع متجرك نقطة نقطة قبل ما تطلب مراجعة، عشان ما تضيع فرصك.",
+    targetKeyword: "ايقاف حساب ميرشنت سنتر",
+    secondaryKeywords: [
+      "merchant center suspended",
+      "تحريف ميرشنت سنتر",
+      "رفض منتجات جوجل شوبنق",
+    ],
+    category: "google-ads",
+    service: "google-ads",
+    cta: "whatsapp",
+    published: "2026-12-14",
+    updated: "2026-12-14",
+    readMinutes: 6,
+  },
+  {
+    slug: "google-ads-lead-form-assets-saudi",
+    coverStyle: "editorial-v2",
+    coverTheme: "sand",
+    coverIcon: "message",
+    coverSubtitle: "العميل يعبي بياناته بدون ما يطلع من جوجل",
+    title:
+      "هل نموذج العملاء المحتملين Lead Form في إعلانات Google ينفع لشركتي أو عيادتي في السعودية والخليج؟ وكيف أخليه يجيب ليدات جادة؟",
+    seoTitle:
+      "نموذج العملاء المحتملين Lead Form في Google Ads للسعودية والخليج: متى ينفع وكيف تفلتر الليدات",
+    coverTitle: "نموذج ليدات في جوجل؟\nسهل… بس فلتر صح",
+    description:
+      "تفكر تستخدم نموذج العملاء المحتملين داخل إعلانات Google لشركة خدمات أو عيادة أو عقار في السعودية أو الخليج؟ متى ينفع ومتى الصفحة أو الواتساب أفضل، كيف تكتب أسئلة تفلتر، وكيف توصل الليدات لفريقك بسرعة وتقيس اللي صار عميل.",
+    targetKeyword: "نموذج العملاء المحتملين جوجل",
+    secondaryKeywords: [
+      "lead form google ads",
+      "lead form asset",
+      "نموذج ليدات اعلانات جوجل",
+    ],
+    category: "google-ads",
+    service: "google-ads",
+    cta: "whatsapp",
+    published: "2026-12-14",
+    updated: "2026-12-14",
+    readMinutes: 6,
+  },
+  {
+    slug: "search-console-service-sites-saudi",
+    coverStyle: "editorial-v2",
+    coverTheme: "paper",
+    coverIcon: "page",
+    coverSubtitle: "وش يبحث عنه الناس قبل ما يوصلون لك، مجانًا",
+    title:
+      "كيف أستخدم Google Search Console لموقع عيادتي أو شركتي في السعودية والخليج عشان أعرف وش يبحث عنه العملاء وأي صفحات تحتاج تحسين؟",
+    seoTitle:
+      "Google Search Console لمواقع العيادات والشركات في السعودية والخليج: التقارير المهمة وكيف تقرأها",
+    coverTitle: "عندك موقع خدمات؟\nSearch Console يقول لك وش ناقص",
+    description:
+      "عندك موقع عيادة أو شركة خدمات أو عقار في السعودية أو الخليج وما تعرف وش يبحث عنه الناس قبل ما يوصلونه؟ كيف تربط Search Console، وش التقارير اللي تهمك، كيف تفلتر حسب الدولة والجهاز، وكيف تحول البيانات لتحسينات وإعلانات أذكى.",
+    targetKeyword: "جوجل سيرش كونسول",
+    secondaryKeywords: [
+      "google search console",
+      "شرح سيرش كونسول",
+      "فهرسة موقع في جوجل",
+    ],
+    category: "tracking",
+    service: "google-ads",
+    cta: "whatsapp",
+    published: "2026-12-14",
+    updated: "2026-12-14",
+    readMinutes: 6,
+  },
 ].map((a) => ({
   ...a,
   cover: {
