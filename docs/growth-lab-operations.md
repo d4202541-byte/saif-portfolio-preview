@@ -1,6 +1,26 @@
 # Growth Lab: cloud operations and pending work
 
-Updated with Saif's instruction on 13 December 2026. This file is a durable handoff for the existing tasks. A plan or ACTIVE schedule is not proof of execution. The cloud migration is pending a successful independent run; do not claim that it is complete until the checks below pass.
+Updated on 14 December 2026 after independent scheduled cloud execution was verified. This file is a durable handoff for the tasks. A plan or ACTIVE schedule is not proof of execution; keep verifying each run against GitHub Actions and the live site.
+
+## Verified cloud schedules
+
+The cloud chat is `6b1e942d-a2f8-83eb-b7cb-d46d9648e07f` on host `durable`, with inherited managed configuration `asenvcfg_base` and working directory `/workspace`. The scheduled host probe reported `provider=cloud`, connected and running, on 14 December at 09:03 UTC. Independently scheduled writing and existing-cover runs then published successfully. This is evidence of actual cloud execution without Saif's Windows device, not merely a saved environment selection.
+
+Times below use Saif's personal timezone, **Asia/Jerusalem**. Daily quotas use the Saudi calendar date. Normal production recurrence starts on 15 December because the controlled runs completed 14 December's quotas.
+
+| Task | Cloud automation ID | Schedule | Local equivalent |
+| ---- | ------------------- | -------- | ---------------- |
+| Writing | `Automation_795ca6b482e08191911e663e2f5d1116` | Daily 06:00 and 10:00, up to two articles per run and four/day | `automation`, paused after verified production |
+| Existing covers | `Automation_6df7508373c8819196d0d5799c812baf` | Daily 12:00, up to five/day until legacy covers are complete | `automation-2`, paused after verified production |
+| Read-only audit | `Automation_66f09b406884819181eb7e6baac7269f` | Daily 14:30 | `0c53dd6a-011c-469b-bb38-d054c7ae531f`, paused after verified cloud probe |
+
+The first two articles were published through [PR #88](https://github.com/d4202541-byte/saif-portfolio-preview/pull/88), with their definition/diagnosis structure corrected in [PR #89](https://github.com/d4202541-byte/saif-portfolio-preview/pull/89). The independent scheduled writing run published the second pair through [PR #90](https://github.com/d4202541-byte/saif-portfolio-preview/pull/90); [deployment 49251464061](https://github.com/d4202541-byte/saif-portfolio-preview/actions/runs/49251464061) succeeded on its second attempt after a temporary Pages artifact lookup failure. The independently scheduled cover run published five refreshes through [PR #91](https://github.com/d4202541-byte/saif-portfolio-preview/pull/91) and [deployment 49253097394](https://github.com/d4202541-byte/saif-portfolio-preview/actions/runs/49253097394). Live pages, canonical URLs, sitemap/RSS and image bytes were checked. Result: four new articles, five legacy covers refreshed, 66 legacy covers remaining, 143 total articles.
+
+The test tool's `run_now` returned 404, but the scheduled probe and both scheduled producers subsequently ran. Do not treat a missing automation history row, an early failure, or `last_run_time` alone as proof of success or failure; inspect the actual cloud conversation, PR, Actions and live result.
+
+Do not assume that `/workspace/work/cloud.env`, Chrome downloads or a checkout survive a newly provisioned environment. Discover the authorized connection, read or clone the repository and bootstrap dependencies and official Google Chrome as needed. Never copy credentials or browser cookies. Keep checkpoints in accessible task outputs as well as any durable journal. Cloud execution does not remove account usage limits; record a blocked stage and resume it within the next normal slot. Pause a producer if Saif cancels it; stop the cover task after the last legacy cover and stop the audit if the project is cancelled.
+
+Authenticated Search Console access remains separate. No indexing requests were made by the cloud runs on 14 December. Traffic diagnosis and indexing verification below remain pending documented access, rather than being reported as completed.
 
 ## Source of truth and limits
 
@@ -15,11 +35,11 @@ Updated with Saif's instruction on 13 December 2026. This file is a durable hand
 
 | Work                                                  | Next slot                                                                                | Completion condition                                                                                                                            |
 | ----------------------------------------------------- | ---------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------- |
-| The second writing batch not published on 13 December | First writing slot on 14 December; up to two articles within that day's four-article cap | Research distinct Saudi questions, claim before writing, checks pass, PR merged, Actions successful, live pages verified                        |
+| The second writing batch not published on 13 December | Completed in the first normal slot on 14 December via PR #88 and correction #89 | Live pages and assets verified; no compensating articles above the daily cap |
 | Remaining old covers                                  | Daily batches below, starting 14 December                                                | All existing legacy entries upgraded, assets verified live; stop after the last legacy cover                                                    |
 | Traffic diagnosis follow-up                           | Next available operations slot from 14 December; read-only first                         | Fresh completed GSC periods, Saudi query/page and device breakdown, branded/non-branded where supported; actual counts before assigning a cause |
 | Indexing verification                                 | After the next writing batch; keep publication separate from indexing                    | Check ChatGPT URLs with accepted requests; record indexed vs accepted vs pending. Request indexing only for owned URLs, at most five/day.       |
-| Cloud migration                                       | Before switching the production scheduler                                                | Cloud checklist below passes; only then pause the equivalent local producers                                                                    |
+| Cloud migration                                       | Completed on 14 December after the scheduled probe and both producers ran | Cloud recurrences verified and equivalent local schedules paused; continue checking actual completion each day |
 
 The older skipped days are not permission to invent filler articles or publish a large compensating batch. Use the current queue and remaining normal daily capacity. Record a quality or access blocker explicitly when work cannot be completed.
 
@@ -47,7 +67,7 @@ Baseline: 71 legacy covers after merged PR #85. These dates are planned slots, n
 
 ## Editorial and cover acceptance
 
-For each new article: 800–1200 words, a long Saudi question for H1, a primary keyword and intent, a specific pain/result in the opening words of a concise SEO title and unique description, a matching direct introduction, question H2s followed by 40–60-word answers, three to five solution sections, a practical same-day check, one or two lists, eight FAQs, a three/four-sentence summary, five takeaways, at least two internal links to live articles, and the exact CTA: إذا تبي أراجع حسابك، أرسل «AUDIT» على الواتساب. Author: سيف الشرفا. Use simple Saudi Arabic, no em dash, no invented numbers or client names. Allowed body HTML: h2, p, ul, li, a. Append metadata/content and preserve all earlier articles. Claim writing before drafting and set live with the real Saudi publication date before merge.
+For each new article: 800–1200 words including summary, takeaways and FAQ; a long Saudi question for H1; a primary keyword and intent; a specific pain/result in the opening words of a concise SEO title and unique description; a matching direct introduction; then a definition H2, a diagnostic H2, three to five solution sections, and a practical same-day check. Every content H2 is a question followed by a 40–60-word direct answer. Include one or two lists, eight FAQs, a three/four-sentence summary, five takeaways, at least two internal links to live articles, and the exact CTA: إذا تبي أراجع حسابك، أرسل «AUDIT» على الواتساب. Author: سيف الشرفا. Use simple Saudi Arabic, no em dash, no invented numbers or client names. Allowed body HTML: h2, p, ul, li, a. Append metadata/content and preserve all earlier articles. Claim writing before drafting and set live with the real Saudi publication date before merge.
 
 Covers use the existing scripts/blog-cover-design.mjs system: editorial-v2; short two-line coverTitle, concise coverSubtitle; vary ink, cobalt, paper and sand; use wallet, basket, message, clock, page, sofa, gift, shirt or coffee. Preserve font, logo and spacing. Never display old coverStat numbers. Add coverRefreshed only for an existing article refreshed that day. Cover-only changes are restricted to coverTitle, coverSubtitle, coverStyle, coverTheme, coverIcon, coverRefreshed and the selected WebP/JPEG assets.
 
