@@ -3375,6 +3375,56 @@ export const articles = [
     updated: "2026-12-13",
     readMinutes: 6,
   },
+  {
+    slug: "store-pickup-ads-saudi",
+    title:
+      "كيف أعلن عن الاستلام من الفرع لمتجري في السعودية بدون ما يطلع العميل من بيته قبل تجهيز طلبه؟",
+    seoTitle: "عميلك وصل قبل التجهيز؟ إعلان الاستلام من الفرع بالسعودية",
+    description:
+      "مشوار العميل ضاع؟ وضّح اسم الفرع ووقت التجهيز في إعلان متجرك السعودي، وجرّب رسائل تأكيد الطلب والجاهزية من جوالك قبل ما تطلب منه يمرّك.",
+    targetKeyword: "إعلان الاستلام من الفرع",
+    secondaryKeywords: [
+      "تجهيز طلبات الاستلام في سلة",
+      "رسالة جاهزية الطلب",
+      "استلام الطلب من المحل",
+    ],
+    category: "strategy",
+    service: "meta-ads",
+    cta: "whatsapp",
+    published: "2026-12-14",
+    updated: "2026-12-14",
+    readMinutes: 7,
+    coverStyle: "editorial-v2",
+    coverTitle: "وصل قبل التجهيز؟\nوضّح وقت الاستلام",
+    coverSubtitle: "من اختيار الفرع إلى رسالة الجاهزية",
+    coverTheme: "cobalt",
+    coverIcon: "gift",
+  },
+  {
+    slug: "preorder-ads-saudi",
+    title:
+      "كيف أكتب إعلان طلب مسبق لمتجري في السعودية عشان العميل ما يحسب نهاية الحجز موعد وصول طلبه؟",
+    seoTitle: "موعد الحجز يربك عملاءك؟ إعلان الطلب المسبق في السعودية",
+    description:
+      "افصل الحجز عن الشحن في إعلان الطلب المسبق لمتجرك السعودي. وضّح متى تتوفر القطعة ووش يصير للمنتج الجاهز إذا جمعه العميل معها في سلة وحدة.",
+    targetKeyword: "إعلان الطلب المسبق",
+    secondaryKeywords: [
+      "حملات الطلب المسبق في سلة",
+      "موعد توفر المنتج",
+      "شحن الطلبات المسبقة",
+    ],
+    category: "strategy",
+    service: "meta-ads",
+    cta: "whatsapp",
+    published: "2026-12-14",
+    updated: "2026-12-14",
+    readMinutes: 7,
+    coverStyle: "editorial-v2",
+    coverTitle: "انتهى الحجز؟\nمتى يبدأ الشحن؟",
+    coverSubtitle: "وضّح موعد التوفر قبل ما يدفع العميل",
+    coverTheme: "paper",
+    coverIcon: "clock",
+  },
 ].map((a) => ({
   ...a,
   cover: {
