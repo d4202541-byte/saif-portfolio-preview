@@ -245,6 +245,12 @@ export const articles = [
   },
   {
     slug: "clinic-google-ads-case-study",
+    coverStyle: "editorial-v2",
+    coverTheme: "ink",
+    coverIcon: "wallet",
+    coverTitle: "إعلانات عيادة سعودية\nكم كلّف التحويل؟",
+    coverSubtitle: "دراسة حالة من حملات بحث جوجل",
+    coverRefreshed: "2026-12-14",
     title:
       "دراسة حالة: 464 تحويلًا لعيادة سعودية بتكلفة 4.03 ريال من Google Ads",
     seoTitle: "إعلانات العيادات في السعودية: 464 تحويلًا بـ4.03 ريال",
@@ -299,6 +305,12 @@ export const articles = [
   },
   {
     slug: "whatsapp-ads-saudi-guide",
+    coverStyle: "editorial-v2",
+    coverTheme: "sand",
+    coverIcon: "message",
+    coverTitle: "إعلانات واتساب\nمن النقرة للمحادثة",
+    coverSubtitle: "جهّز إعلان ميتا ورسالة البداية",
+    coverRefreshed: "2026-12-14",
     title: "إعلانات واتساب من ميتا: الدليل العملي للشركات في السعودية",
     seoTitle: "إعلانات واتساب (Click-to-WhatsApp) في السعودية: دليل كامل",
     description:
@@ -322,6 +334,12 @@ export const articles = [
   },
   {
     slug: "meta-pixel-capi-salla",
+    coverStyle: "editorial-v2",
+    coverTheme: "cobalt",
+    coverIcon: "basket",
+    coverTitle: "بكسل ميتا في سلة\nهل وصل الشراء؟",
+    coverSubtitle: "اربط البكسل وافحص أحداث الخادم",
+    coverRefreshed: "2026-12-14",
     title: "ربط بكسل ميتا وConversions API مع متجر سلة: الإعداد والفحص",
     seoTitle: "ربط بكسل ميتا مع سلة وConversions API: الإعداد والفحص",
     description:
@@ -345,6 +363,12 @@ export const articles = [
   },
   {
     slug: "google-ads-conversion-tracking-salla",
+    coverStyle: "editorial-v2",
+    coverTheme: "paper",
+    coverIcon: "page",
+    coverTitle: "تحويلات جوجل في سلة\nهل تكرّر الطلب؟",
+    coverSubtitle: "راجع إعداد الشراء ومصادر التتبع",
+    coverRefreshed: "2026-12-14",
     title:
       "تتبع تحويلات إعلانات جوجل في متجر سلة: الإعداد الصحيح وأخطاء التكرار",
     seoTitle: "ربط إعلانات جوجل مع سلة وتتبع التحويلات: الدليل العملي 2027",
@@ -398,6 +422,12 @@ export const articles = [
   },
   {
     slug: "snapchat-ads-saudi-guide",
+    coverStyle: "editorial-v2",
+    coverTheme: "ink",
+    coverIcon: "clock",
+    coverTitle: "إعلانات سناب شات\nمتى تناسبك؟",
+    coverSubtitle: "اختبر الجمهور والمقطع قبل التوسّع",
+    coverRefreshed: "2026-12-14",
     title: "إعلانات سناب شات في السعودية: متى تنجح وكيف تبدأ؟",
     seoTitle: "إعلانات سناب شات في السعودية 2027: الدليل العملي للشركات",
     description:
