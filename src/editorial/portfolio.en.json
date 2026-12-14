@@ -31,6 +31,84 @@
     }
   ],
   "trustDisclaimer": "Selected project results, not universal performance guarantees.",
+  "results": {
+    "label": "Google Ads results",
+    "heading": "Real results, straight from the ad accounts.",
+    "intro": "Every number here is a screenshot from Google Ads itself. The figure is marked inside the screenshot; click to see it full size. Sector only, no client names.",
+    "zoom": "Click to enlarge",
+    "close": "Close",
+    "periodLabel": "Period",
+    "spendLabel": "Spend",
+    "items": [
+      {
+        "id": "g814",
+        "featured": true,
+        "platform": "Google Ads",
+        "sector": "Skin & dental clinic · Saudi Arabia",
+        "metric": "814",
+        "headline": "814 conversions in 25 days",
+        "marks": [
+          ["Recorded conversions", "814"],
+          ["Cost per conversion", "SAR 7.26"]
+        ],
+        "period": "July 1–25, 2026",
+        "spend": "SAR 5,906",
+        "note": "A recorded conversion is a call, form or WhatsApp action, not necessarily a confirmed booking.",
+        "src": "proof/hl-google-814-jul-2026.webp",
+        "width": 1422,
+        "height": 341
+      },
+      {
+        "id": "gcalls",
+        "platform": "Google Ads",
+        "sector": "Clinic · Saudi Arabia",
+        "metric": "1.11K",
+        "headline": "1.11K call clicks to the clinic",
+        "marks": [
+          ["Call clicks", "1.11K"],
+          ["Local visit actions", "1.23K"]
+        ],
+        "period": "Account snapshot, June 2026",
+        "spend": "SAR 3,135",
+        "note": "A call click is a tap on the ad's call button.",
+        "src": "proof/hl-google-calls-jun-2026.webp",
+        "width": 957,
+        "height": 327
+      },
+      {
+        "id": "g681",
+        "platform": "Google Ads",
+        "sector": "Clinic · Saudi Arabia",
+        "metric": "681",
+        "headline": "681 conversions in one month",
+        "marks": [
+          ["Conversions", "681"],
+          ["Cost per conversion", "SAR 7.63"]
+        ],
+        "period": "June 2026",
+        "spend": "SAR 5,200",
+        "src": "proof/hl-google-681-jun-2026.webp",
+        "width": 1417,
+        "height": 348
+      },
+      {
+        "id": "g464",
+        "platform": "Google Ads",
+        "sector": "Clinic · Saudi Arabia",
+        "metric": "464",
+        "headline": "464 conversions at SAR 4.03",
+        "marks": [
+          ["Conversions", "464"],
+          ["Spend", "SAR 1,871"]
+        ],
+        "period": "May 20 – June 15, 2026",
+        "spend": "SAR 1,871",
+        "src": "proof/hl-google-464-may-jun-2026.webp",
+        "width": 1600,
+        "height": 662
+      }
+    ]
+  },
   "work": {
     "heading": "Selected work. Real performance.",
     "intro": "The thinking, execution and outcomes behind the campaigns.",
@@ -116,34 +194,6 @@
             "width": 1509,
             "height": 393,
             "caption": "Google Ads, February 1 to March 24, 2026: SAR 11.8K cost and 15.4K clicks."
-          }
-        ]
-      },
-      {
-        "id": "europe-meta",
-        "category": "Meta Ads · E-commerce",
-        "industry": "Online store · Norway",
-        "headline": "Website sales in a European market.",
-        "metric": "131",
-        "metricLabel": "website purchases",
-        "secondaryMetric": "≈NOK 47,000 spend · July 1 to October 15, 2026 · best campaign: 69 purchases at NOK 216.95",
-        "challenge": "A Norwegian online store needed Meta Ads to bring in website purchases, not just traffic.",
-        "solution": "Purchase-optimized campaigns on Facebook and Instagram, with budget moved toward the campaigns with the lowest cost per purchase.",
-        "finePrint": "Purchases are attributed by Meta Ads and are not net profit.",
-        "context": "Website purchases reported by Meta Ads, summed across the campaigns shown. In August alone the account recorded 71 purchases on NOK 14,686.73, and the store's own report showed NOK 47,079.70 in sales that month, up 261.5% on July across all channels.",
-        "summary": "Purchase-focused Facebook and Instagram campaigns for a store in Norway.",
-        "proofs": [
-          {
-            "src": "proof/europe-ecommerce-meta-ads-jul-oct-2026.webp",
-            "width": 1600,
-            "height": 564,
-            "caption": "Meta Ads, July 1 to October 15, 2026: website purchases by campaign. Campaign names blurred."
-          },
-          {
-            "src": "proof/europe-ecommerce-meta-ads-aug-2026.webp",
-            "width": 1600,
-            "height": 644,
-            "caption": "August 2026: 71 website purchases on NOK 14,686.73 spend."
           }
         ]
       },
