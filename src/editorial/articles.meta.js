@@ -3425,6 +3425,56 @@ export const articles = [
     coverTheme: "paper",
     coverIcon: "clock",
   },
+  {
+    slug: "digital-download-ads-saudi",
+    title:
+      "كيف أعلن عن منتج رقمي في متجري بالسعودية وأوضح للعميل قبل الدفع إذا يقدر يحمّل الملف ويطبعه أو يستعرضه فقط؟",
+    seoTitle: "عميلك ينتظر شحنة؟ وضّح تسليم المنتج الرقمي في إعلانك",
+    description:
+      "تجنب لبس التحميل والطباعة في إعلان المنتج الرقمي لمتجرك السعودي. جرّب صلاحيات الملف من جوالك وبيّن للعميل وش يستلم وكيف يستخدمه قبل الدفع.",
+    targetKeyword: "إعلان منتج رقمي",
+    secondaryKeywords: [
+      "تسليم المنتجات الرقمية في سلة",
+      "تسويق ملف قابل للطباعة",
+      "رابط عرض ملف PDF",
+    ],
+    category: "strategy",
+    service: "meta-ads",
+    cta: "whatsapp",
+    published: "2026-12-14",
+    updated: "2026-12-14",
+    readMinutes: 7,
+    coverStyle: "editorial-v2",
+    coverTitle: "ملف أو رابط عرض؟\nوضّح طريقة التسليم",
+    coverSubtitle: "جرّب التحميل والطباعة قبل كتابة الإعلان",
+    coverTheme: "ink",
+    coverIcon: "page",
+  },
+  {
+    slug: "custom-bundle-ads-saudi",
+    title:
+      "ليش سعر الباقة المخصصة في متجري بالسعودية يطلع أعلى من الإعلان لما العميل يختار نفس القطع اللي شافها بالصورة؟",
+    seoTitle: "سعر الباقة يختلف؟ طابق إعلانك مع خيارات المجموعة في سلة",
+    description:
+      "فرق السعر يربك المشتري عند تشكيل الباقة. اختبر سعر البداية في متجرك السعودي، وصوّر البدائل بطريقة توضح وش يدخل في الكرتون ووش يتغير مع الاختيار.",
+    targetKeyword: "إعلان الباقة المخصصة",
+    secondaryKeywords: [
+      "سعر مجموعة المنتجات في سلة",
+      "تصوير محتويات الباقة",
+      "سعر يبدأ من",
+    ],
+    category: "strategy",
+    service: "meta-ads",
+    cta: "whatsapp",
+    published: "2026-12-14",
+    updated: "2026-12-14",
+    readMinutes: 7,
+    coverStyle: "editorial-v2",
+    coverTitle: "سعر الباقة تغيّر؟\nراجع القطع بالصورة",
+    coverSubtitle: "طابق اختيارات العميل مع السعر المعلن",
+    coverTheme: "sand",
+    coverIcon: "basket",
+  },
 ].map((a) => ({
   ...a,
   cover: {
