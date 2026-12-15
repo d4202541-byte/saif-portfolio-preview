@@ -3633,6 +3633,56 @@ export const articles = [
     coverTheme: "paper",
     coverIcon: "page",
   },
+  {
+    slug: "cashback-ads-saudi",
+    title:
+      "كيف أكتب إعلان الكاش باك لمتجري بالسعودية عشان العميل يفرق بين خصم اليوم ورصيد محفظته للطلب الجاي؟",
+    seoTitle: "عميلك ينتظر خصمًا؟ وضّح الكاش باك في إعلان متجرك",
+    description:
+      "رصيد المحفظة يربك عميلك؟ افصل سعر اليوم عن مكافأة الطلب الجاي في إعلان الكاش باك، وافحص المنتجات وطرق الدفع المشمولة بعرض متجر سلة.",
+    targetKeyword: "إعلان الكاش باك",
+    secondaryKeywords: [
+      "شروط الكاش باك في سلة",
+      "رصيد محفظة المتجر",
+      "الفرق بين الخصم والكاش باك",
+    ],
+    category: "strategy",
+    service: "meta-ads",
+    cta: "whatsapp",
+    published: "2026-12-15",
+    updated: "2026-12-15",
+    readMinutes: 7,
+    coverStyle: "editorial-v2",
+    coverTitle: "خصم اليوم؟\nأو رصيد لبعدين؟",
+    coverSubtitle: "وضّح متى يستفيد العميل من الكاش باك",
+    coverTheme: "ink",
+    coverIcon: "wallet",
+  },
+  {
+    slug: "product-comparison-ads-saudi",
+    title:
+      "كيف أصوّر إعلان مقارنة بين موديلين من متجري بالسعودية عشان المشتري يعرف أي منتج يناسب استخدامه؟",
+    seoTitle: "المشتري محتار بين موديلين؟ صوّر إعلان مقارنة واضح",
+    description:
+      "سهّل اختيار الموديل بتصوير نفس المهمة على منتجين من متجرك السعودي. ثبّت زاوية الجوال، ووضّح فرق الاستخدام، واختبر وصول المشتري للقطعة اللي اختارها.",
+    targetKeyword: "إعلان مقارنة بين منتجين",
+    secondaryKeywords: [
+      "تصوير المنتجات المتشابهة",
+      "مقارنة موديلات الشنط",
+      "عرض فروقات المنتجات",
+    ],
+    category: "strategy",
+    service: "meta-ads",
+    cta: "whatsapp",
+    published: "2026-12-15",
+    updated: "2026-12-15",
+    readMinutes: 7,
+    coverStyle: "editorial-v2",
+    coverTitle: "محتار بين موديلين؟\nصوّر فرق الاستخدام",
+    coverSubtitle: "نفس الأغراض ونفس الزاوية في كل لقطة",
+    coverTheme: "sand",
+    coverIcon: "page",
+  },
 ].map((a) => ({
   ...a,
   cover: {
