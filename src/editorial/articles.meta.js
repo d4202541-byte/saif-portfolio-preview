@@ -451,6 +451,12 @@ export const articles = [
   },
   {
     slug: "google-ads-guide-saudi",
+    coverStyle: "editorial-v2",
+    coverTheme: "cobalt",
+    coverIcon: "page",
+    coverTitle: "إعلانات جوجل\nكيف تبدأ بالبحث؟",
+    coverSubtitle: "اختر كلمات الشراء وتأكد من تتبّع التحويلات",
+    coverRefreshed: "2026-12-15",
     title: "إعلانات جوجل: الدليل العملي للشركات والمتاجر في السعودية",
     seoTitle: "اعلانات جوجل 2027: دليل عملي للشركات والمتاجر في السعودية",
     description:
@@ -502,6 +508,12 @@ export const articles = [
   },
   {
     slug: "marketing-agency-vs-freelancer-saudi",
+    coverStyle: "editorial-v2",
+    coverTheme: "sand",
+    coverIcon: "message",
+    coverTitle: "شركة تسويق\nأو مسوّق مستقل؟",
+    coverSubtitle: "حدّد المهام قبل ما تختار من ينفّذها",
+    coverRefreshed: "2026-12-15",
     title: "شركة تسويق أم مسوّق مستقل؟ كيف تختار في السعودية",
     seoTitle: "شركة تسويق أم مسوق مستقل في السعودية؟ مقارنة عملية 2027",
     description:
@@ -525,6 +537,12 @@ export const articles = [
   },
   {
     slug: "digital-marketing-saudi-start",
+    coverStyle: "editorial-v2",
+    coverTheme: "ink",
+    coverIcon: "clock",
+    coverTitle: "تسويق شركتك\nمن وين تبدأ؟",
+    coverSubtitle: "حدّد كيف تقيس الطلب قبل اختيار القناة",
+    coverRefreshed: "2026-12-15",
     title: "التسويق الإلكتروني للشركات في السعودية: من أين تبدأ؟",
     seoTitle: "التسويق الإلكتروني في السعودية 2027: خطة البداية للشركات",
     description:
@@ -548,6 +566,12 @@ export const articles = [
   },
   {
     slug: "store-visits-no-sales",
+    coverStyle: "editorial-v2",
+    coverTheme: "paper",
+    coverIcon: "basket",
+    coverTitle: "زيارات بدون مبيعات؟\nوين يتوقف العميل؟",
+    coverSubtitle: "افحص رحلة الشراء من الإعلان إلى الدفع",
+    coverRefreshed: "2026-12-15",
     title: "ليش متجري يجيب زيارات وما يبيع؟ 7 أسباب وكيف تعرف أيها عندك",
     seoTitle: "متجر فيه زيارات بدون مبيعات؟ 7 أسباب وكيف تعرف السبب عندك",
     description:
@@ -629,6 +653,12 @@ export const articles = [
   },
   {
     slug: "fake-roas-google-ads",
+    coverStyle: "editorial-v2",
+    coverTheme: "cobalt",
+    coverIcon: "wallet",
+    coverTitle: "عائد جوجل مرتفع؟\nافحص تكرار الشراء",
+    coverSubtitle: "طابق التحويلات مع طلبات المتجر الفعلية",
+    coverRefreshed: "2026-12-15",
     title: "ROAS من 50 إلى 90 ضعف؟ كيف إجراء شراء مكرر ينفخ نتائج Google Ads",
     seoTitle: "ROAS غير حقيقي في Google Ads؟ كيف تكشف إجراء الشراء المكرر",
     description:
