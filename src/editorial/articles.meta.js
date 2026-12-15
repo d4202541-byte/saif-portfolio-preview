@@ -3583,6 +3583,56 @@ export const articles = [
     updated: "2026-12-14",
     readMinutes: 6,
   },
+  {
+    slug: "gift-card-ads-saudi",
+    title:
+      "كيف أعلن عن بطاقة هدية في متجري بالسعودية عشان المستلم يعرف يفعّل الرصيد وما يحط الرمز في خانة الخصم؟",
+    seoTitle: "بطاقة الهدية ما اشتغلت؟ وضّح التفعيل في إعلان متجرك",
+    description:
+      "رمز الهدية يربك المستلم؟ فرّق في إعلان متجر سلة بين رصيد البطاقة وكوبون الخصم، وجرّب مسار الإهداء من اختيار القيمة إلى ظهورها في المحفظة.",
+    targetKeyword: "إعلان بطاقة هدية",
+    secondaryKeywords: [
+      "طريقة تفعيل بطاقة الهدية في سلة",
+      "رصيد بطاقة الهدية",
+      "تسويق بطاقات الهدايا",
+    ],
+    category: "strategy",
+    service: "meta-ads",
+    cta: "whatsapp",
+    published: "2026-12-15",
+    updated: "2026-12-15",
+    readMinutes: 7,
+    coverStyle: "editorial-v2",
+    coverTitle: "بطاقة هدية أو خصم؟\nوضّح مكان الرصيد",
+    coverSubtitle: "من اختيار قيمة الهدية إلى تفعيلها في سلة",
+    coverTheme: "cobalt",
+    coverIcon: "gift",
+  },
+  {
+    slug: "name-printing-ads-saudi",
+    title:
+      "كيف أعلن عن الطباعة بالاسم لمتجري بالسعودية وأتأكد إن كل اسم يوصل للمطبعة مع القطعة اللي اختارها العميل؟",
+    seoTitle: "الاسم على القطعة الغلط؟ افحص إعلان الطباعة بالاسم",
+    description:
+      "تجنّب خلط أسماء الهدايا في طلبات متجرك السعودي. صوّر خانة الطباعة بالاسم واختبر من الجوال كيف يظهر كل اسم مع قطعته في السلة وأمر التنفيذ.",
+    targetKeyword: "إعلان الطباعة بالاسم",
+    secondaryKeywords: [
+      "تخصيص المنتجات بالأسماء",
+      "كتابة الاسم على المنتج في سلة",
+      "تصوير منتج مخصص",
+    ],
+    category: "strategy",
+    service: "meta-ads",
+    cta: "whatsapp",
+    published: "2026-12-15",
+    updated: "2026-12-15",
+    readMinutes: 7,
+    coverStyle: "editorial-v2",
+    coverTitle: "أي اسم لأي قطعة؟\nاختبر طلب الطباعة",
+    coverSubtitle: "راجع الاسم من شاشة الجوال إلى المطبعة",
+    coverTheme: "paper",
+    coverIcon: "page",
+  },
 ].map((a) => ({
   ...a,
   cover: {
