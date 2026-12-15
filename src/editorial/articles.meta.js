@@ -3713,6 +3713,84 @@ export const articles = [
     coverTheme: "sand",
     coverIcon: "page",
   },
+  {
+    slug: "google-ads-call-ads-saudi",
+    coverStyle: "editorial-v2",
+    coverTheme: "ink",
+    coverIcon: "clock",
+    coverSubtitle: "نقرة وحدة والعميل يتصل، بس لازم أحد يرد",
+    title:
+      "هل إعلانات الاتصال في Google Ads تنفع شركتي أو عيادتي في السعودية والخليج؟ وكيف أخليها تجيب مكالمات جادة مو مكالمات ضايعة؟",
+    seoTitle:
+      "إعلانات الاتصال في Google Ads للسعودية والخليج: متى تنفع وكيف تقيس المكالمة الجادة",
+    coverTitle: "إعلان يخلي العميل يتصل؟\nبشرط أحد يرد",
+    description:
+      "تبي العملاء يتصلون مباشرة من إعلان Google بدل ما يدخلون الموقع؟ وش الفرق بين إعلانات الاتصال وأصل الاتصال، متى تنفع للخدمات والعيادات في السعودية والخليج، كيف تجدولها على ساعات الدوام، وكيف تحسب المكالمة الجادة بس.",
+    targetKeyword: "اعلانات الاتصال جوجل",
+    secondaryKeywords: [
+      "call ads google",
+      "اعلان اتصال جوجل ادز",
+      "تتبع المكالمات من الاعلانات",
+    ],
+    category: "google-ads",
+    service: "google-ads",
+    cta: "whatsapp",
+    published: "2026-12-15",
+    updated: "2026-12-15",
+    readMinutes: 6,
+  },
+  {
+    slug: "private-schools-nurseries-ads-saudi",
+    coverStyle: "editorial-v2",
+    coverTheme: "cobalt",
+    coverIcon: "page",
+    coverSubtitle: "ولي الأمر يقارن بهدوء، فاعطه سبب يزورك",
+    title:
+      "كيف أسوي إعلانات لمدرسة أهلية أو حضانة في الرياض أو جدة أو باقي الخليج تجيب زيارات وتسجيل مو بس استفسارات عن الرسوم؟",
+    seoTitle:
+      "إعلانات المدارس الأهلية والحضانات في السعودية والخليج: كيف تجيب زيارات وتسجيل",
+    coverTitle: "مدرسة أهلية أو حضانة؟\nخل الزيارة هي الهدف",
+    description:
+      "تدير تسويق مدرسة أهلية أو حضانة في الرياض أو جدة أو الخليج؟ متى تبدأ الإعلانات قبل موسم التسجيل، أي كلمات يبحث فيها أولياء الأمور، وش يكون في الصفحة، كيف تتعامل مع سؤال الرسوم، وكيف تقيس الزيارة والتسجيل الفعلي.",
+    targetKeyword: "اعلانات مدارس اهلية",
+    secondaryKeywords: [
+      "تسويق مدرسة اهلية",
+      "اعلانات حضانة اطفال",
+      "تسويق حضانة",
+    ],
+    category: "google-ads",
+    service: "google-ads",
+    cta: "whatsapp",
+    published: "2026-12-15",
+    updated: "2026-12-15",
+    readMinutes: 6,
+  },
+  {
+    slug: "google-ads-location-targeting-saudi",
+    coverStyle: "editorial-v2",
+    coverTheme: "sand",
+    coverIcon: "wallet",
+    coverSubtitle: "إعداد واحد ممكن يصرف ميزانيتك على ناس خارج منطقتك",
+    title:
+      "كيف أضبط استهداف المواقع في Google Ads عشان إعلاناتي تظهر بس للناس في مدينتي أو منطقتي في السعودية والخليج؟",
+    seoTitle:
+      "استهداف المواقع في Google Ads للسعودية والخليج: المدن والنطاق والإعداد اللي يضيع الميزانية",
+    coverTitle: "إعلانك يظهر برا منطقتك؟\nراجع هالإعداد",
+    description:
+      "إعلاناتك في Google Ads تظهر لناس خارج مدينتك أو دولتك؟ الفرق بين استهداف المتواجدين والمهتمين، متى تستخدم المدن ومتى النطاق حول موقعك، كيف تستبعد مناطق، وكيف تقرأ تقرير المواقع للخدمات والمتاجر في السعودية والخليج.",
+    targetKeyword: "استهداف المواقع جوجل ادز",
+    secondaryKeywords: [
+      "location targeting google ads",
+      "استهداف مدينة في جوجل",
+      "استهداف نطاق جغرافي",
+    ],
+    category: "google-ads",
+    service: "google-ads",
+    cta: "whatsapp",
+    published: "2026-12-15",
+    updated: "2026-12-15",
+    readMinutes: 6,
+  },
 ].map((a) => ({
   ...a,
   cover: {
