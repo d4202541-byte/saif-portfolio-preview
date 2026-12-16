@@ -131,6 +131,9 @@ A topic outside your lane needs a claim row first. Never write a slug or topic a
 | reorder-reminder-saudi | ChatGPT | live | 2026-12-16 |
 | free-item-offer-ads-saudi | ChatGPT | live | 2026-12-16 |
 | custom-service-quote-ads-saudi | ChatGPT | live | 2026-12-16 |
+| hotel-serviced-apartments-ads-saudi | Claude | live | 2026-12-16 |
+| car-rental-ads-saudi | Claude | live | 2026-12-16 |
+| google-ads-conversion-value-rules-saudi | Claude | live | 2026-12-16 |
 | snapchat-ads-cost-saudi | Claude | live | 2026-12-16 |
 | tiktok-ads-cost-saudi | Claude | live | 2026-12-16 |
 | clinic-marketing-saudi | Claude | live | 2026-12-16 |

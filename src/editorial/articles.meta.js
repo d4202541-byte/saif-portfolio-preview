@@ -3914,6 +3914,84 @@ export const articles = [
     coverIcon: "page",
   },
   {
+    slug: "hotel-serviced-apartments-ads-saudi",
+    coverStyle: "editorial-v2",
+    coverTheme: "paper",
+    coverIcon: "sofa",
+    coverSubtitle: "خل الحجز المباشر يكبر بدل ما تعطي كل شي للمنصات",
+    title:
+      "كيف أسوي إعلانات لفندق أو شقق فندقية في الرياض أو جدة أو باقي الخليج تجيب حجوزات مباشرة بدل الاعتماد الكامل على منصات الحجز؟",
+    seoTitle:
+      "إعلانات الفنادق والشقق الفندقية في السعودية والخليج: كيف تزيد الحجز المباشر",
+    coverTitle: "فندق أو شقق فندقية؟\nكبّر الحجز المباشر",
+    description:
+      "عندك فندق أو شقق فندقية في الرياض أو جدة أو الخليج وأغلب حجوزاتك من منصات الحجز بعمولة؟ كيف تستخدم بحث جوجل وخرائط جوجل وحملة اسم الفندق، وش يكون في موقع الحجز، كيف تتعامل مع المواسم، وكيف تقيس الحجز المباشر.",
+    targetKeyword: "اعلانات فنادق",
+    secondaryKeywords: [
+      "تسويق شقق فندقية",
+      "اعلانات جوجل للفنادق",
+      "زيادة الحجز المباشر للفندق",
+    ],
+    category: "google-ads",
+    service: "google-ads",
+    cta: "whatsapp",
+    published: "2026-12-16",
+    updated: "2026-12-16",
+    readMinutes: 6,
+  },
+  {
+    slug: "car-rental-ads-saudi",
+    coverStyle: "editorial-v2",
+    coverTheme: "ink",
+    coverIcon: "clock",
+    coverSubtitle: "العميل يبي سيارة اليوم، فكن أول من يرد",
+    title:
+      "كيف أسوي إعلانات لمكتب تأجير سيارات في الرياض أو جدة أو باقي الخليج تجيب حجوزات يومية وشهرية مو بس أسئلة عن السعر؟",
+    seoTitle:
+      "إعلانات مكاتب تأجير السيارات في السعودية والخليج: حجوزات يومية وشهرية من جوجل",
+    coverTitle: "مكتب تأجير سيارات؟\nالحجز يروح لأسرع واحد",
+    description:
+      "عندك مكتب تأجير سيارات في الرياض أو جدة أو الخليج؟ كيف تقسم الحملات بين الإيجار اليومي والشهري والمطار، وش تكتب في الإعلان، كيف تستفيد من خرائط جوجل والواتساب، وكيف تقيس الحجز اللي استلم السيارة فعلًا.",
+    targetKeyword: "اعلانات تاجير سيارات",
+    secondaryKeywords: [
+      "تسويق مكتب تاجير سيارات",
+      "اعلانات جوجل تاجير سيارات",
+      "تاجير سيارات شهري اعلان",
+    ],
+    category: "google-ads",
+    service: "google-ads",
+    cta: "whatsapp",
+    published: "2026-12-16",
+    updated: "2026-12-16",
+    readMinutes: 6,
+  },
+  {
+    slug: "google-ads-conversion-value-rules-saudi",
+    coverStyle: "editorial-v2",
+    coverTheme: "cobalt",
+    coverIcon: "wallet",
+    coverSubtitle: "خل جوجل يعرف إن بعض العملاء أغلى من غيرهم",
+    title:
+      "وش هي قواعد قيمة التحويل في Google Ads وكيف أستخدمها عشان جوجل يدور العملاء الأغلى لمتجري أو شركتي في السعودية والخليج؟",
+    seoTitle:
+      "قواعد قيمة التحويل في Google Ads للسعودية والخليج: متى تستخدمها وكيف تضبطها",
+    coverTitle: "كل العملاء نفس القيمة؟\nلا، علّم جوجل الفرق",
+    description:
+      "عندك عملاء من مدينة أو جهاز أو جمهور قيمتهم أعلى من غيرهم؟ وش هي قواعد قيمة التحويل في Google Ads، متى تفيد المتاجر والشركات في السعودية والخليج، كيف تضبطها بدون مبالغة، وكيف تتأكد إنها حسنت النتائج مو بس الأرقام.",
+    targetKeyword: "قواعد قيمة التحويل",
+    secondaryKeywords: [
+      "conversion value rules",
+      "value based bidding",
+      "قيمة التحويل جوجل ادز",
+    ],
+    category: "google-ads",
+    service: "google-ads",
+    cta: "whatsapp",
+    published: "2026-12-16",
+    updated: "2026-12-16",
+    readMinutes: 6,
+  },
+  {
     slug: "snapchat-ads-cost-saudi",
     coverStyle: "editorial-v2",
     coverTheme: "sand",
