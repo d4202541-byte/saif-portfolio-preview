@@ -3791,6 +3791,48 @@ export const articles = [
     updated: "2026-12-15",
     readMinutes: 6,
   },
+  {
+    slug: "gift-recipient-address-ads-saudi",
+    title:
+      "كيف أعلن عن هدية من متجري بالسعودية إذا المشتري ما يعرف عنوان المستلم بالتفصيل؟",
+    seoTitle: "ما يعرف عنوانه؟ إعلان هدية يكمل مستلمها العنوان",
+    description:
+      "تعطّل طلب الهدية عند العنوان؟ وضّح للمشتري وش يختار بنفسه ومتى يضيف المستلم عنوانه وكيف يؤثر قبول الهدية على الشحن.",
+    targetKeyword: "إعلان هدية بدون عنوان المستلم",
+    secondaryKeywords: ["إهداء منتجات سلة", "توصيل هدية برقم الجوال"],
+    category: "strategy",
+    service: "meta-ads",
+    cta: "whatsapp",
+    published: "2026-12-16",
+    updated: "2026-12-16",
+    readMinutes: 7,
+    coverStyle: "editorial-v2",
+    coverTitle: "ما تعرف عنوانه؟\nهو يكمّل التفاصيل",
+    coverSubtitle: "وضّح مين يختار المدينة ومتى يبدأ الشحن",
+    coverTheme: "sand",
+    coverIcon: "gift",
+  },
+  {
+    slug: "reorder-reminder-saudi",
+    title:
+      "كيف أحدد وقت تذكير إعادة الشراء لمتجري بالسعودية عشان ما أزعج العميل والمنتج باقي عنده؟",
+    seoTitle: "التذكير يوصل بدري؟ اضبط توقيت تذكير إعادة الشراء",
+    description:
+      "العبوة باقي مليانة؟ راجع سجل استلام الصنف وحجم الطلب عشان تضبط تذكير إعادة الشراء وتستبعد اللي اشتروا مؤخرًا.",
+    targetKeyword: "تذكير إعادة الشراء",
+    secondaryKeywords: ["توقيت تذكيرات سلة", "تكرار طلب المنتجات"],
+    category: "strategy",
+    service: "meta-ads",
+    cta: "whatsapp",
+    published: "2026-12-16",
+    updated: "2026-12-16",
+    readMinutes: 7,
+    coverStyle: "editorial-v2",
+    coverTitle: "التذكير بدري؟\nراجع وقت الطلب",
+    coverSubtitle: "قارن حجم العبوة بموعد رجوع المشتري",
+    coverTheme: "ink",
+    coverIcon: "clock",
+  },
 ].map((a) => ({
   ...a,
   cover: {
