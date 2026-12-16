@@ -636,16 +636,19 @@ function Work({ c, l }) {
     </section>
   );
 }
+const platformIcons = {
+  "meta-ads": ["meta.svg", "Meta Ads"],
+  "google-ads": ["google-ads.webp", "Google Ads"],
+  "snapchat-ads": ["snapchat.svg", "Snapchat Ads"],
+};
 function PlatformIcon({ slug }) {
   return (
     <span className={"platform-icon platform-icon-" + slug} aria-hidden="true">
       <img
-        src={sitePath(
-          "brand/" + (slug === "meta-ads" ? "meta.svg" : "google-ads.webp"),
-        )}
+        src={sitePath("brand/" + platformIcons[slug][0])}
         width="64"
         height="64"
-        alt={slug === "meta-ads" ? "Meta Ads" : "Google Ads"}
+        alt={platformIcons[slug][1]}
         loading="lazy"
       />
     </span>
@@ -1097,7 +1100,11 @@ function Contact({ c, l, lang, serviceSlug, wa }) {
                   required
                   defaultValue={
                     serviceSlug
-                      ? l.platforms[serviceSlug === "meta-ads" ? 0 : 1]
+                      ? l.platforms[
+                          ["meta-ads", "google-ads", "snapchat-ads"].indexOf(
+                            serviceSlug,
+                          )
+                        ]
                       : ""
                   }
                 >
@@ -1176,6 +1183,7 @@ function Footer({ l, lang }) {
           <a href={routePath(lang, "services")}>{l.services}</a>
           <a href={routePath(lang, "service", "meta-ads")}>Meta Ads</a>
           <a href={routePath(lang, "service", "google-ads")}>Google Ads</a>
+          <a href={routePath(lang, "service", "snapchat-ads")}>Snapchat Ads</a>
           <a href={routePath(lang, "automation")}>
             {lang === "ar"
               ? "أتمتة التسويق بالذكاء الاصطناعي"
