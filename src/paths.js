@@ -34,7 +34,8 @@ export function resolveRoute(pathname) {
   if (
     segments[0] === "services" &&
     segments.length <= 2 &&
-    (!segments[1] || ["meta-ads", "google-ads"].includes(segments[1]))
+    (!segments[1] ||
+      ["meta-ads", "google-ads", "snapchat-ads"].includes(segments[1]))
   )
     return {
       lang,

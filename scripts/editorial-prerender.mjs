@@ -103,8 +103,8 @@ const seo = {
     ],
     "meta-ads":
       "إدارة إعلانات فيسبوك وإنستغرام في السعودية والخليج | سيف الشرفا",
-    "google-ads":
-      "إدارة إعلانات Google للمتاجر والشركات في السعودية | سيف الشرفا",
+    "google-ads": "خبير إعلانات جوجل في السعودية والخليج | سيف الشرفا",
+    "snapchat-ads": "إدارة إعلانات سناب شات في السعودية والخليج | سيف الشرفا",
   },
   en: {
     home: [
@@ -126,6 +126,8 @@ const seo = {
     "meta-ads": "Meta Ads Management for Saudi & GCC Businesses | Saif Shorfa",
     "google-ads":
       "Google Ads Management for Saudi & GCC Businesses | Saif Shorfa",
+    "snapchat-ads":
+      "Snapchat Ads Management for Saudi & GCC Businesses | Saif Shorfa",
   },
 };
 function htmlFor(route) {

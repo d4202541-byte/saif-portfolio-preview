@@ -49,7 +49,12 @@ export const labels = {
     challenge: "What would you like to improve?",
     optional: "optional",
     choose: "Select a platform",
-    platforms: ["Meta Ads", "Google Ads", "Both platforms"],
+    platforms: [
+      "Meta Ads",
+      "Google Ads",
+      "Snapchat Ads",
+      "More than one platform",
+    ],
     budgets: [
       "Prefer to discuss",
       "Under USD 1,000",
@@ -123,7 +128,12 @@ export const labels = {
     challenge: "ما الذي تريد تحسينه؟",
     optional: "اختياري",
     choose: "اختر المنصة",
-    platforms: ["إعلانات Meta", "إعلانات Google", "المنصتان معًا"],
+    platforms: [
+      "إعلانات Meta",
+      "إعلانات Google",
+      "إعلانات سناب شات",
+      "أكثر من منصة",
+    ],
     budgets: [
       "نناقشها لاحقًا",
       "أقل من 1,000 دولار",
@@ -213,6 +223,37 @@ export const platforms = [
         "مراجعة جودة التحويل والتحسين المستمر",
       ],
       fit: "للشركات الخدمية والمتاجر والتطبيقات التي لديها هدف واضح لاكتساب العملاء. نختار نوع الحملة بحسب العرض والميزانية وجاهزية التتبع.",
+    },
+  },
+  {
+    slug: "snapchat-ads",
+    name: "Snapchat Ads",
+    tag: "Snap Ads / Story / Collection",
+    en: {
+      headline: "Show up where Saudi customers spend their day.",
+      description:
+        "Snapchat campaigns for stores and service businesses in Saudi Arabia and the GCC: Snap Pixel and Conversions API, vertical creatives in your audience's dialect, and a weekly budget decision based on real orders.",
+      items: [
+        "Account review & campaign plan",
+        "Snap Pixel & Conversions API setup",
+        "Vertical creative angles & testing",
+        "Sales, leads & retargeting campaigns",
+        "Reports matched to real orders",
+      ],
+      fit: "For stores, restaurants, clinics and brands whose customers are young and mobile-first in Saudi Arabia. We set the scope after reviewing your account, goal and tracking.",
+    },
+    ar: {
+      headline: "كن حاضرًا حيث يقضي عميلك السعودي يومه.",
+      description:
+        "حملات سناب شات للمتاجر والشركات في السعودية والخليج: إعداد Snap Pixel وConversions API، ومقاطع عمودية بلهجة جمهورك، وقرار أسبوعي للميزانية مبني على الطلبات الفعلية.",
+      items: [
+        "مراجعة الحساب ووضع خطة الحملات",
+        "إعداد Snap Pixel وConversions API",
+        "زوايا إعلانية عمودية واختبارها",
+        "حملات مبيعات وعملاء محتملين وإعادة استهداف",
+        "تقرير يطابق النتائج مع طلباتك الفعلية",
+      ],
+      fit: "للمتاجر والمطاعم والعيادات والبراندات التي جمهورها شاب ويعيش على الجوال في السعودية. نحدد نطاق العمل بعد مراجعة الحساب والهدف والقياس.",
     },
   },
 ];

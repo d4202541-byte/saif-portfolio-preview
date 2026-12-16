@@ -158,7 +158,7 @@ const metaEn = {
 };
 
 const googleAr = {
-  h1: "إدارة إعلانات Google في السعودية والخليج",
+  h1: "خبير إعلانات جوجل في السعودية والخليج: إدارة حملات Google Ads",
   intro:
     "أدير حملات البحث وShopping وPerformance Max واليوتيوب والتطبيقات للمتاجر والعيادات والشركات في السعودية والخليج. أبدأ من نية البحث والقياس الصحيح، لأن ROAS عاليًا في لوحة Google لا يعني شيئًا إذا لم يطابق طلباتك الفعلية.",
   forWhoTitle: "لمن تناسب هذه الخدمة؟",
@@ -207,6 +207,10 @@ const googleAr = {
   area: "نعم. أعمل عن بعد مع عيادات وشركات ومتاجر في الرياض وجدة والدمام وباقي المملكة، ومع متاجر في الكويت والإمارات وقطر والبحرين وعمان. أستهدف المدن والمناطق التي تخدمها فعلًا، وأكتب الإعلانات بالعربية والإنجليزية حسب جمهورك.",
   faqTitle: "أسئلة شائعة عن إدارة إعلانات Google",
   faqs: [
+    [
+      "لماذا تختار خبير إعلانات جوجل بدل شركة إعلانات جوجل؟",
+      "مع الخبير المستقل، الشخص اللي تكلمه هو نفسه اللي يبني الحملات ويقرأ الأرقام كل أسبوع، بدون طبقات حسابات ومدراء مشاريع. الشركة تناسبك إذا تحتاج فريق كبير لخدمات كثيرة معًا مثل الإنتاج والسوشال والإعلانات.",
+    ],
     [
       "كم تكلفة إدارة حملات جوجل ادز في السعودية؟",
       "لا أنشر سعرًا ثابتًا، لأن حملة بحث لعيادة واحدة تختلف عن متجر فيه مئات المنتجات. أحدد السعر بعد مراجعة الحساب والهدف ونطاق الحملات. ميزانية النقرات تدفعها مباشرة لـGoogle من بطاقتك.",
@@ -312,6 +316,150 @@ const googleEn = {
   ],
 };
 
+const snapAr = {
+  h1: "إدارة إعلانات سناب شات في السعودية والخليج",
+  intro:
+    "أدير حملات سناب شات للمتاجر والمطاعم والعيادات والشركات في الرياض وجدة والدمام وباقي الخليج: أبدأ من Snap Pixel وConversions API حتى يُسجَّل الطلب صح، ثم أختبر مقاطع عمودية بلهجة جمهورك، وأنقل الميزانية كل أسبوع للإعلانات التي تجيب طلبات أو حجوزات فعلًا، لا مشاهدات فقط.",
+  forWhoTitle: "لمن تناسب هذه الخدمة؟",
+  forWho: [
+    "متاجر سلة وزد وShopify التي جمهورها شاب في السعودية وتريد طلبات من سناب بتكلفة تعرفها.",
+    "المطاعم والمقاهي ومحلات التجميل التي تبيع بالصورة والمقطع وتريد زيارات وطلبات من منطقتها.",
+    "العيادات والخدمات التي تستقبل العملاء على واتساب وتريد معرفة كم محادثة من سناب تحولت لحجز.",
+    "من يشغّل إعلانات سناب اليوم بنفسه ويرى مشاهدات كثيرة وطلبات قليلة ولا يعرف السبب.",
+  ],
+  stepsTitle: "كيف نعمل خطوة بخطوة؟",
+  steps: [
+    [
+      "مراجعة الحساب والقياس",
+      "أراجع الحملات الحالية، وأتأكد أن Snap Pixel وConversions API يسجلان الشراء أو العميل المحتمل مرة واحدة، وأطابق أرقام سناب مع طلبات متجرك أو حجوزاتك.",
+    ],
+    [
+      "خطة ومقاطع للاختبار",
+      "أحدد الهدف والجمهور والمواضع، وأجهز زوايا مقاطع عمودية قصيرة بلهجة جمهورك الخليجي، ثم أختبرها بميزانية محسوبة قبل أي توسع.",
+    ],
+    [
+      "تشغيل وتحسين أسبوعي",
+      "أراقب تكلفة النتيجة وتعب الإعلان والتكرار، وأنقل الميزانية للمقاطع التي تجيب طلبات أو حجوزات، وأوقف ما يجيب مشاهدات بلا نتيجة.",
+    ],
+    [
+      "تقرير وقرار",
+      "تقرير مختصر بلغة واضحة: ماذا صرفنا على سناب، وماذا جاء من طلبات أو عملاء، وما القرار التالي.",
+    ],
+  ],
+  deliverTitle: "ماذا تستلم؟",
+  deliver: [
+    "مراجعة مكتوبة لحساب سناب والقياس مع أهم النقاط التي تبدأ بها.",
+    "هيكل حملات منظم: اكتساب عملاء، وإعادة استهداف، وحملات كتالوج للمتاجر عند الحاجة.",
+    "إعداد أو فحص Snap Pixel وConversions API وربطهما بسلة أو زد.",
+    "أفكار ونصوص للمقاطع العمودية، وملاحظات على التصوير والتصاميم.",
+    "تقرير دوري يطابق نتائج سناب مع طلباتك أو حجوزاتك الفعلية.",
+  ],
+  areaTitle: "هل تعمل مع عملاء في الرياض وجدة وباقي الخليج؟",
+  area: "نعم. أعمل عن بعد مع نشاطات في الرياض وجدة والدمام ومكة والمدينة، ومع متاجر في الكويت والإمارات وقطر والبحرين وعمان. أكتب الإعلانات بلهجة الجمهور، وأخطط مسبقًا لمواسم السوق السعودي مثل رمضان ويوم التأسيس واليوم الوطني والجمعة البيضاء.",
+  read: [
+    "snapchat-ads-cost-saudi",
+    "snapchat-ads-saudi-guide",
+    "snapchat-vs-tiktok-ads-saudi",
+  ],
+  faqTitle: "أسئلة شائعة عن إدارة إعلانات سناب شات",
+  faqs: [
+    [
+      "كم تكلفة إدارة إعلانات سناب شات؟",
+      "لا أنشر سعرًا ثابتًا، لأن العمل يختلف بين متجر بحملة واحدة ونشاط بعدة فروع ومنصات. أحدد السعر بعد مراجعة حسابك وهدفك. ميزانية الإعلان نفسها تدفعها مباشرة لسناب من بطاقتك، ولا تمر عبري.",
+    ],
+    [
+      "كم ميزانية إعلانات سناب أحتاج حتى أبدأ؟",
+      "سناب يسمح بحد أدنى 5 دولارات يوميًا، ويوصي بين 20 و50 دولارًا يوميًا. الأهم أن تكفي الميزانية لجمع نتائج كافية خلال أسبوعين إلى أربعة. أحسبها معك من تكلفة الطلب المقبولة لك.",
+    ],
+    [
+      "هل سناب أفضل من تيك توك أو إنستغرام لمشروعي؟",
+      "يعتمد على جمهورك ومنتجك. سناب قوي في السعودية للفئات الشابة وللمنتجات التي تُباع بالمقطع والعرض. أبدأ غالبًا بالمنصة الأقرب لجمهورك، ثم أضيف الثانية بعد أن يثبت القياس.",
+    ],
+    [
+      "هل تجهز المقاطع الإعلانية؟",
+      "أكتب أفكار المقاطع والنصوص وأعطي ملاحظات على التصوير والتصميم. التصوير نفسه يكون منك أو من مصورك، أو نتفق عليه حسب الحاجة.",
+    ],
+    [
+      "هل يبقى حساب سناب الإعلاني ملكي؟",
+      "نعم. أعمل على حسابك داخل Business Manager باسم نشاطك وبصلاحية عضو، فتبقى الحسابات والبيانات والجماهير ملكك حتى لو توقف التعاون.",
+    ],
+    [
+      "هل تعمل مع متاجر سلة وزد على سناب؟",
+      "نعم. أربط Snap Pixel وConversions API بمتاجر سلة وزد، وأتأكد أن حدث الشراء يُسجّل مرة واحدة، وأطابق الأرقام مع طلبات المتجر قبل أي قرار ميزانية.",
+    ],
+  ],
+};
+
+const snapEn = {
+  h1: "Snapchat Ads Management for Saudi Arabia & GCC Businesses",
+  intro:
+    "I run Snapchat campaigns for online stores, restaurants, clinics and service businesses in Riyadh, Jeddah, Dammam and across the GCC: starting with the Snap Pixel and Conversions API so every order is recorded correctly, then testing vertical creatives in your audience's dialect, and moving budget each week to the ads that bring real orders or bookings, not just views.",
+  forWhoTitle: "Who is this service for?",
+  forWho: [
+    "Salla, Zid and Shopify stores with a young Saudi audience that want orders from Snapchat at a known cost.",
+    "Restaurants, cafés and beauty businesses that sell through photos and video and want local visits and orders.",
+    "Clinics and service businesses that take enquiries on WhatsApp and want to know how many Snapchat chats became bookings.",
+    "Owners running Snapchat ads themselves who see plenty of views but few orders.",
+  ],
+  stepsTitle: "How does it work, step by step?",
+  steps: [
+    [
+      "Account and measurement review",
+      "I review current campaigns, make sure the Snap Pixel and Conversions API record each purchase or lead once, and match Snapchat's numbers to your store orders or bookings.",
+    ],
+    [
+      "Plan and creative tests",
+      "I set the objective, audience and placements, prepare short vertical creative angles in your Gulf audience's dialect, and test them on a measured budget before scaling.",
+    ],
+    [
+      "Weekly optimisation",
+      "I watch cost per result, creative fatigue and frequency, move budget to the creatives that bring orders or bookings, and stop what only brings views.",
+    ],
+    [
+      "Report and decision",
+      "A short, plain-language report: what we spent on Snapchat, what came back in orders or customers, and what we do next.",
+    ],
+  ],
+  deliverTitle: "What do you receive?",
+  deliver: [
+    "A written Snapchat account and measurement review with the first priorities.",
+    "A clean campaign structure: acquisition, retargeting and catalogue campaigns for stores where needed.",
+    "Snap Pixel and Conversions API setup or checks, connected to Salla or Zid.",
+    "Ideas and scripts for vertical creatives, plus notes on filming and design.",
+    "Regular reports that match Snapchat's results to your real orders or bookings.",
+  ],
+  areaTitle:
+    "Do you work with clients in Riyadh, Jeddah and the rest of the GCC?",
+  area: "Yes. I work remotely with businesses in Riyadh, Jeddah, Dammam, Makkah and Madinah, and with stores in Kuwait, the UAE, Qatar, Bahrain and Oman. Ads are written in your audience's dialect, and Saudi seasons such as Ramadan, Founding Day, National Day and White Friday are planned ahead.",
+  faqTitle: "Snapchat Ads management FAQ",
+  faqs: [
+    [
+      "How much does Snapchat Ads management cost?",
+      "I don't publish a fixed price, because a store with one campaign and a business with several branches and platforms need different work. I quote after reviewing your account and goal. Your ad budget is paid directly to Snapchat from your own card.",
+    ],
+    [
+      "What Snapchat ad budget do I need to start?",
+      "Snapchat's minimum is USD 5 a day and it recommends USD 20 to 50 a day. What matters is enough budget to collect meaningful results within two to four weeks. We work it out from the cost per order you can accept.",
+    ],
+    [
+      "Is Snapchat better than TikTok or Instagram for my business?",
+      "It depends on your audience and product. Snapchat is strong in Saudi Arabia with younger audiences and for products that sell on video and offers. I usually start with the platform closest to your audience, then add another once tracking is proven.",
+    ],
+    [
+      "Do you produce the ad videos?",
+      "I write creative ideas and scripts and give notes on filming and design. The filming itself is done by you or your videographer, or agreed separately when needed.",
+    ],
+    [
+      "Do I keep ownership of my Snapchat ad account?",
+      "Yes. I work in your Business Manager under your business name with member access, so the accounts, data and audiences stay yours even if we stop working together.",
+    ],
+    [
+      "Do you work with Salla and Zid stores on Snapchat?",
+      "Yes. I connect the Snap Pixel and Conversions API to Salla and Zid stores, make sure the purchase event is recorded once, and match the numbers to store orders before any budget decision.",
+    ],
+  ],
+};
+
 const hubAr = {
   h1: "خدمات التسويق وإدارة الإعلانات بالذكاء الاصطناعي في السعودية والخليج",
   intro:
@@ -358,6 +506,10 @@ const hubAr = {
   ],
   faqTitle: "أسئلة شائعة عن خدمات إدارة الإعلانات",
   faqs: [
+    [
+      "شركة إعلانات ممولة أم مسوق مستقل: أيهما أنسب لي؟",
+      "إذا تحتاج إدارة إعلانات Google وMeta وسناب مع قياس دقيق وتواصل مباشر، المسوق المستقل غالبًا أسرع وأوضح. وإذا تحتاج إنتاج محتوى وسوشال وإعلانات وفريق كبير معًا، الشركة أنسب. قارن ما يدخل في العرض، مو السعر بس.",
+    ],
     [
       "هل أبدأ بإعلانات Google أم Meta؟",
       "إذا كان عملاؤك يبحثون عن خدمتك أو منتجك بالاسم، ابدأ بإعلانات Google. وإذا كان منتجك يحتاج أن يراه الناس أولًا ليشتروه، مثل الأزياء والعطور والهدايا، ابدأ بـMeta. كثير من النشاطات تستفيد من المنصتين معًا بعد أن يصبح القياس صحيحًا.",
@@ -457,6 +609,7 @@ export const servicePages = {
   hub: { ar: hubAr, en: hubEn },
   "meta-ads": { ar: metaAr, en: metaEn },
   "google-ads": { ar: googleAr, en: googleEn },
+  "snapchat-ads": { ar: snapAr, en: snapEn },
 };
 
 // Extra facts for the About page (experience, credentials, profiles).
@@ -559,7 +712,7 @@ export const serviceMenu = {
   ar: {
     title: "اختر الخدمة التي تناسب مرحلتك",
     intro:
-      "خمس خدمات واضحة، وكلها بدون باقات ثابتة: نسمع ما تحتاجه، ثم يصلك عرض وسعر على مقاس نشاطك.",
+      "ست خدمات واضحة، وكلها بدون باقات ثابتة: نسمع ما تحتاجه، ثم يصلك عرض وسعر على مقاس نشاطك.",
     newBadge: "خدمة جديدة",
     bestFor: "تناسب:",
     offers: [
@@ -616,6 +769,23 @@ export const serviceMenu = {
         cta: "تفاصيل خدمة Google",
       },
       {
+        id: "snapchat-ads",
+        route: "service",
+        slug: "snapchat-ads",
+        tag: "Snap Ads / Story / Collection",
+        name: "إدارة إعلانات سناب شات",
+        summary:
+          "حملات سناب شات بمقاطع عمودية بلهجة جمهورك، مع إعداد Snap Pixel وقرار أسبوعي للميزانية مبني على الطلبات الفعلية.",
+        bestFor:
+          "المتاجر والمطاعم والبراندات التي جمهورها شاب في السعودية ويشتري من الجوال.",
+        points: [
+          "إعداد Snap Pixel وConversions API",
+          "مقاطع عمودية للاختبار",
+          "تقرير يطابق النتائج مع طلباتك",
+        ],
+        cta: "تفاصيل خدمة سناب شات",
+      },
+      {
         id: "tracking",
         tag: "GA4 · GTM · Pixel · CAPI",
         name: "إعداد وفحص القياس",
@@ -663,6 +833,7 @@ export const serviceMenu = {
         "meta-ads",
       ],
       ["عملائي يبحثون في Google عن خدمتي أو منتجي بالاسم", "google-ads"],
+      ["جمهوري شاب في السعودية ويقضي وقته على سناب شات", "snapchat-ads"],
       ["أرقام الإعلانات لا تطابق طلبات المتجر أو الحجوزات الفعلية", "tracking"],
       ["أدير إعلاناتي بنفسي وأريد رأيًا ثانيًا وخطة واضحة", "consultation"],
     ],
@@ -671,7 +842,7 @@ export const serviceMenu = {
   en: {
     title: "Pick the service that fits where you are",
     intro:
-      "Five clear services, none sold as a fixed package: we hear what you need, then you get a proposal and price built for your business.",
+      "Six clear services, none sold as a fixed package: we hear what you need, then you get a proposal and price built for your business.",
     newBadge: "New service",
     bestFor: "Best for:",
     offers: [
@@ -728,6 +899,23 @@ export const serviceMenu = {
         cta: "Google Ads service details",
       },
       {
+        id: "snapchat-ads",
+        route: "service",
+        slug: "snapchat-ads",
+        tag: "Snap Ads / Story / Collection",
+        name: "Snapchat Ads management",
+        summary:
+          "Snapchat campaigns with vertical creatives in your audience's dialect, Snap Pixel setup and a weekly budget decision based on real orders.",
+        bestFor:
+          "Stores, restaurants and brands with a young Saudi audience that buys on mobile.",
+        points: [
+          "Snap Pixel and Conversions API setup",
+          "Vertical creatives to test",
+          "Reports matched to your orders",
+        ],
+        cta: "Snapchat Ads service details",
+      },
+      {
         id: "tracking",
         tag: "GA4 · GTM · Pixel · CAPI",
         name: "Tracking setup and audit",
@@ -777,6 +965,10 @@ export const serviceMenu = {
       [
         "My customers search Google for my service or product by name",
         "google-ads",
+      ],
+      [
+        "My audience is young, in Saudi Arabia and spends its time on Snapchat",
+        "snapchat-ads",
       ],
       [
         "My ad numbers don't match my real store orders or bookings",

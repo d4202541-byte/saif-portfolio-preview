@@ -105,7 +105,7 @@ for (const lang of ["en", "ar"])
     await popup.close();
   });
 for (const lang of ["en", "ar"])
-  for (const slug of ["meta-ads", "google-ads"])
+  for (const slug of ["meta-ads", "google-ads", "snapchat-ads"])
     test(`${lang} ${slug}: direct service route and language preserves service`, async ({
       page,
       request,

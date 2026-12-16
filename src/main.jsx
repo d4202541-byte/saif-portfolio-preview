@@ -16,7 +16,7 @@ route.articleHtml = root.querySelector(".article-content")?.innerHTML || "";
 const missing =
   route.page === "notfound" ||
   (route.page === "service" &&
-    !["meta-ads", "google-ads"].includes(route.serviceSlug)) ||
+    !["meta-ads", "google-ads", "snapchat-ads"].includes(route.serviceSlug)) ||
   (route.page === "article" && !route.articleHtml);
 if (root.childElementCount && !missing) hydrateRoot(root, <App {...route} />);
 else createRoot(root).render(<App {...route} />);
