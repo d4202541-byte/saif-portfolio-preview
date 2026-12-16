@@ -3833,6 +3833,48 @@ export const articles = [
     coverTheme: "ink",
     coverIcon: "clock",
   },
+  {
+    slug: "free-item-offer-ads-saudi",
+    title:
+      "كيف أعلن عن هدية مع الشراء في متجري بالسعودية عشان العميل يعرف يضيفها للسلة ويتأكد من الخصم؟",
+    seoTitle: "الهدية ما ظهرت؟ وضّح طريقة إضافتها مع الشراء",
+    description:
+      "الهدية تظهر بسعرها؟ تعلّم كيف تشرح اختيار الصنف المجاني في إعلان متجرك وتوضح مكان الخصم في السلة قبل الدفع.",
+    targetKeyword: "إعلان هدية مع الشراء",
+    secondaryKeywords: ["إضافة الهدية للسلة", "عروض سلة الخاصة"],
+    category: "strategy",
+    service: "meta-ads",
+    cta: "whatsapp",
+    published: "2026-12-16",
+    updated: "2026-12-16",
+    readMinutes: 7,
+    coverStyle: "editorial-v2",
+    coverTitle: "وين الهدية؟\nوضّح طريقة إضافتها",
+    coverSubtitle: "ورّ العميل مكان الخصم قبل الدفع",
+    coverTheme: "cobalt",
+    coverIcon: "basket",
+  },
+  {
+    slug: "custom-service-quote-ads-saudi",
+    title:
+      "كيف أكتب إعلان خدمة حسب الطلب لمتجري بالسعودية عشان توصلني تفاصيل تكفي للتسعير؟",
+    seoTitle: "طلبات ناقصة؟ اضبط إعلان خدمة حسب الطلب",
+    description:
+      "تتعطل التسعيرة بسبب التفاصيل الناقصة؟ اربط إعلان الخدمة بنموذج يجمع مواصفات التنفيذ ويشرح للعميل متى يحصل على عرض السعر.",
+    targetKeyword: "إعلان خدمة حسب الطلب",
+    secondaryKeywords: ["نموذج طلب تسعير", "تسعير الخدمات المخصصة"],
+    category: "strategy",
+    service: "meta-ads",
+    cta: "whatsapp",
+    published: "2026-12-16",
+    updated: "2026-12-16",
+    readMinutes: 7,
+    coverStyle: "editorial-v2",
+    coverTitle: "بكم الخدمة؟\nوش تحتاج عشان تسعّر؟",
+    coverSubtitle: "خل أسئلة النموذج مرتبطة بتكلفة التنفيذ",
+    coverTheme: "paper",
+    coverIcon: "page",
+  },
 ].map((a) => ({
   ...a,
   cover: {
