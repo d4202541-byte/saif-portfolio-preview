@@ -1,6 +1,6 @@
 import { routePath, sitePath } from "../paths";
 import { automation } from "./automation.js";
-import { content } from "./copy";
+import { pageSource, splitMessage, whatsappURL } from "./whatsapp.js";
 import "./automation.css";
 
 function track(name, source) {
@@ -10,10 +10,10 @@ function track(name, source) {
   });
 }
 const wa = (lang, text) =>
-  "https://wa.me/" +
-  content[lang].contacts.whatsapp +
-  "?text=" +
-  encodeURIComponent(text);
+  whatsappURL(lang, {
+    ...splitMessage(text),
+    from: pageSource(lang, "automation"),
+  });
 
 function Spark() {
   return (

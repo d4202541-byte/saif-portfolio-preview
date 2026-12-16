@@ -15,9 +15,9 @@
   },
   "trustStrip": [
     {
-      "metric": "814",
-      "label": "recorded conversions",
-      "scope": "Healthcare · Google Ads · 25 days"
+      "metric": "20+",
+      "label": "clients served",
+      "scope": "Stores, clinics and service businesses · Saudi Arabia and the GCC"
     },
     {
       "metric": "4,070",
@@ -113,40 +113,6 @@
     "heading": "Selected work. Real performance.",
     "intro": "The thinking, execution and outcomes behind the campaigns.",
     "cases": [
-      {
-        "id": "healthcare-google",
-        "category": "Google Ads · Lead Generation",
-        "industry": "Healthcare · KSA",
-        "headline": "A clearer account structure for a multi-specialty clinic.",
-        "metric": "814",
-        "metricLabel": "recorded conversions",
-        "secondaryMetric": "SAR 7.26 per recorded conversion · July 1 to 25, 2026 · SAR 5,906.11 spend",
-        "challenge": "A multi-specialty clinic account needed a clearer structure and more reliable measurement for each goal.",
-        "solution": "Separated campaigns by specialty and city, redefined primary conversions and adjusted bidding to the value of each objective.",
-        "finePrint": "Recorded conversions are not necessarily confirmed patient bookings.",
-        "context": "Google Ads recorded conversions during a 25-day reporting window. They may include multiple conversion actions and are not the same as confirmed medical bookings. The account held steady while it scaled: 464 conversions at SAR 4.03 at launch, 681 at SAR 7.63 in June, then 814 at SAR 7.26 in July.",
-        "summary": "Campaigns organized by specialty and city, with measurement aligned to each objective.",
-        "proofs": [
-          {
-            "src": "proof/healthcare-july-campaigns.webp",
-            "width": 1565,
-            "height": 786,
-            "caption": "Google Ads campaigns, July 1 to 25, 2026: 814 conversions at SAR 7.26. Campaign names blurred."
-          },
-          {
-            "src": "proof/healthcare-june-summary.webp",
-            "width": 1417,
-            "height": 348,
-            "caption": "June 2026 account summary: 681 conversions at SAR 7.63."
-          },
-          {
-            "src": "proof/healthcare-google-ads-may-jun-2026.webp",
-            "width": 1600,
-            "height": 662,
-            "caption": "Launch period, May 20 to June 15, 2026: 464 conversions at SAR 4.03, 15.97% conversion rate."
-          }
-        ]
-      },
       {
         "id": "healthcare-meta",
         "category": "Meta Ads · Lead Generation",

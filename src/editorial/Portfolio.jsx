@@ -15,6 +15,9 @@ import {
   servicePages,
   serviceMenu,
 } from "./services-content.js";
+import { pageSource, splitMessage, whatsappURL } from "./whatsapp.js";
+
+const formSuffix = { ar: "، نموذج التواصل", en: ", contact form" };
 
 function Arrow({ diagonal = false }) {
   return (
@@ -648,24 +651,19 @@ function PlatformIcon({ slug }) {
     </span>
   );
 }
-function offerHref(o, lang, c) {
+function offerHref(o, lang, from) {
   if (o.route === "automation") return routePath(lang, "automation");
   if (o.route === "service") return routePath(lang, "service", o.slug);
   if (o.anchor) return o.anchor;
-  return (
-    "https://wa.me/" + c.contacts.whatsapp + "?text=" + encodeURIComponent(o.wa)
-  );
+  return whatsappURL(lang, { ...splitMessage(o.wa), from });
 }
 function Services({ c, l, lang, directory = false }) {
   const Heading = directory ? "h1" : "h2";
   const m = serviceMenu[lang];
   const byId = Object.fromEntries(m.offers.map((o) => [o.id, o]));
   const [featured, ...rest] = m.offers;
-  const waAI =
-    "https://wa.me/" +
-    c.contacts.whatsapp +
-    "?text=" +
-    encodeURIComponent(featured.wa);
+  const from = pageSource(lang, directory ? "services" : "home");
+  const waAI = whatsappURL(lang, { ...splitMessage(featured.wa), from });
   return (
     <section id="services" className="services-section section container">
       <SectionLabel>{l.services}</SectionLabel>
@@ -694,7 +692,7 @@ function Services({ c, l, lang, directory = false }) {
           </ul>
           <a
             className="offer-featured-cta"
-            href={offerHref(featured, lang, c)}
+            href={offerHref(featured, lang, from)}
             onClick={() => track("click_service_card", "ai")}
           >
             {featured.cta}
@@ -717,7 +715,7 @@ function Services({ c, l, lang, directory = false }) {
           return (
             <a
               className="offer-card"
-              href={offerHref(o, lang, c)}
+              href={offerHref(o, lang, from)}
               key={o.id}
               data-reveal
               {...(external ? { target: "_blank", rel: "noreferrer" } : {})}
@@ -755,7 +753,7 @@ function Services({ c, l, lang, directory = false }) {
               <li key={problem}>
                 <span>{problem}</span>
                 <a
-                  href={offerHref(byId[id], lang, c)}
+                  href={offerHref(byId[id], lang, from)}
                   {...(!byId[id].route && !byId[id].anchor
                     ? { target: "_blank", rel: "noreferrer" }
                     : {})}
@@ -972,13 +970,9 @@ function AboutDetails({ lang }) {
     </>
   );
 }
-function Consultation({ c, lang }) {
+function Consultation({ lang, from }) {
   const t = consultation[lang];
-  const url =
-    "https://wa.me/" +
-    c.contacts.whatsapp +
-    "?text=" +
-    encodeURIComponent(t.message);
+  const url = whatsappURL(lang, { keyword: t.keyword, body: t.message, from });
   return (
     <section
       id="consultation"
@@ -1009,7 +1003,7 @@ function Consultation({ c, lang }) {
     </section>
   );
 }
-function Contact({ c, l, lang, serviceSlug }) {
+function Contact({ c, l, lang, serviceSlug, wa }) {
   const [ready, setReady] = useState(false);
   const [messageURL, setMessageURL] = useState("");
   useEffect(() => setReady(true), []);
@@ -1029,19 +1023,15 @@ function Contact({ c, l, lang, serviceSlug }) {
     }
     const body = [
       lang === "ar"
-        ? "مرحبًا سيف، أود مناقشة حملاتي الإعلانية."
-        : "Hi Saif, I’d like to discuss my paid campaigns.",
+        ? "أود مناقشة حملاتي الإعلانية."
+        : "I’d like to discuss my paid campaigns.",
       `${l.name}: ${name}`,
       `${l.business}: ${String(data.get("business") || "").trim() || l.notProvided}`,
       `${l.platform}: ${data.get("platform")}`,
       `${l.budget}: ${data.get("budget")}`,
       `${l.challenge}: ${challenge}`,
     ].join("\n");
-    const url =
-      "https://wa.me/" +
-      c.contacts.whatsapp +
-      "?text=" +
-      encodeURIComponent(body);
+    const url = whatsappURL(lang, { body, from: wa.from + formSuffix[lang] });
     setMessageURL(url);
     track("contact_form_submit", "contact");
     window.open(url, "_blank", "noopener,noreferrer");
@@ -1063,7 +1053,7 @@ function Contact({ c, l, lang, serviceSlug }) {
               <Arrow diagonal />
             </a>
             <a
-              href={"https://wa.me/" + c.contacts.whatsapp}
+              href={whatsappURL(lang, wa)}
               target="_blank"
               rel="noreferrer"
               onClick={() => track("click_whatsapp_cta", "contact")}
@@ -1158,8 +1148,7 @@ function Contact({ c, l, lang, serviceSlug }) {
           </fieldset>
           <noscript>
             <p>
-              {l.noscript}{" "}
-              <a href={"https://wa.me/" + c.contacts.whatsapp}>{l.whatsapp}</a>
+              {l.noscript} <a href={whatsappURL(lang, wa)}>{l.whatsapp}</a>
             </p>
           </noscript>
         </form>
@@ -1483,6 +1472,20 @@ export default function Portfolio({
   }, []);
   const article =
     page === "article" ? articles.find((a) => a.slug === serviceSlug) : null;
+  const from = pageSource(
+    lang,
+    page,
+    page === "service" ? platform?.name || "" : "",
+  );
+  const wa = {
+    from,
+    body:
+      page === "service" && platform
+        ? lang === "ar"
+          ? `أبغى أعرف أكثر عن إدارة حملات ${platform.name}.`
+          : `I'd like to know more about your ${platform.name} management.`
+        : "",
+  };
   const missing =
     page === "notfound" ||
     (page === "service" && !platform) ||
@@ -1555,13 +1558,13 @@ export default function Portfolio({
             <Button href={routePath(lang)}>{l.home}</Button>
           </section>
         )}
-        {page !== "automation" && <Consultation c={c} lang={lang} />}
-        <Contact {...{ c, l, lang, serviceSlug }} />
+        {page !== "automation" && <Consultation lang={lang} from={from} />}
+        <Contact {...{ c, l, lang, serviceSlug, wa }} />
       </main>
       <Footer {...{ l, lang }} />
       <a
         className="floating-whatsapp"
-        href={"https://wa.me/" + c.contacts.whatsapp}
+        href={whatsappURL(lang, wa)}
         aria-label={l.whatsapp}
         target="_blank"
         rel="noreferrer"

@@ -68,7 +68,7 @@ test("mobile navigation, language route and dialog keyboard flow", async ({
   await opener.click();
   await expect(page.locator("dialog.case-dialog")).toBeVisible();
   await expect(page.locator("dialog.case-dialog")).toContainText(
-    "not the same as confirmed medical bookings",
+    "It is not the same as a booked appointment",
   );
   await page.keyboard.press("Escape");
   await expect(page.locator("dialog.case-dialog")).not.toBeVisible();
@@ -98,6 +98,7 @@ for (const lang of ["en", "ar"])
     const url = await page.locator(".form-status a").getAttribute("href");
     const text = new URL(url).searchParams.get("text");
     expect(text).toContain("Saif & فريق");
+    expect(text).toContain("saif-growth.com");
     expect(text).toContain("https://example.com/?a=1&b=2");
     expect(text).toContain("Testing + growth & تحسين");
     expect(text).toContain(lang === "ar" ? "دولار" : "USD");
@@ -139,9 +140,10 @@ test("server-rendered content and safe form without JavaScript", async ({
   await page.goto("http://127.0.0.1:4176/");
   await expect(page.locator("h1")).toContainText("سيف");
   await expect(page.locator("input[name=name]")).toBeDisabled();
-  await expect(page.locator("noscript a")).toHaveAttribute(
-    "href",
-    "https://wa.me/970597200690",
+  const noscriptHref = await page.locator("noscript a").getAttribute("href");
+  expect(noscriptHref).toMatch(/^https:\/\/wa.me\/970597200690\?text=/);
+  expect(new URL(noscriptHref).searchParams.get("text")).toContain(
+    "saif-growth.com",
   );
   await context.close();
 });
@@ -230,4 +232,19 @@ test("category pages, about pages and RSS render", async ({
   }
   const rss = await (await request.get("/blog/rss.xml")).text();
   expect(rss.match(/<item>/g).length).toBeGreaterThanOrEqual(5);
+});
+test("every WhatsApp link says the visitor came from the website", async ({
+  page,
+}) => {
+  for (const path of ["/", "/en/", "/services/meta-ads/", "/en/services/"]) {
+    await page.goto(path);
+    const hrefs = await page
+      .locator('a[href*="wa.me/"]')
+      .evaluateAll((links) => links.map((a) => a.href));
+    expect(hrefs.length).toBeGreaterThan(0);
+    for (const href of hrefs)
+      expect(new URL(href).searchParams.get("text")).toContain(
+        "saif-growth.com",
+      );
+  }
 });
