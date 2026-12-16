@@ -682,6 +682,12 @@ export const articles = [
   },
   {
     slug: "clothing-store-returns-rate",
+    coverTitle: "ترجع الملابس؟\nوش السبب؟",
+    coverSubtitle: "صنّف المرتجعات حسب المقاس والصورة ومصدر الطلب",
+    coverStyle: "editorial-v2",
+    coverTheme: "sand",
+    coverIcon: "shirt",
+    coverRefreshed: "2026-12-16",
     title: "30% من الطلبات ترجع: كيف تعرف وين المشكلة قبل ما تلوم الإعلان",
     seoTitle: "نسبة المرتجع عالية في متجر ملابس؟ كيف تعرف السبب وتقللها",
     description:
@@ -705,6 +711,12 @@ export const articles = [
   },
   {
     slug: "whatsapp-ads-no-orders",
+    coverTitle: "محادثات واتساب\nوين الطلبات؟",
+    coverSubtitle: "راجع سرعة الرد ووين تتوقف المحادثة",
+    coverStyle: "editorial-v2",
+    coverTheme: "cobalt",
+    coverIcon: "message",
+    coverRefreshed: "2026-12-16",
     title: "13,248 محادثة واتساب و2% بس صارت طلبات",
     seoTitle: "إعلانات واتساب ما تجيب طلبات؟ ليش المحادثات ما تتحول",
     description:
@@ -728,6 +740,12 @@ export const articles = [
   },
   {
     slug: "restaurant-delivery-apps-commission",
+    coverTitle: "عمولة التوصيل\nكم يبقى لمطعمك؟",
+    coverSubtitle: "احسب ربح الطلب وقارنه بالطلب المباشر",
+    coverStyle: "editorial-v2",
+    coverTheme: "ink",
+    coverIcon: "wallet",
+    coverRefreshed: "2026-12-16",
     title: "مطعمي يدفع 42 ألف شهريًا لتطبيقات التوصيل: كيف تنقل العميل لقناتك",
     seoTitle: "عمولة تطبيقات التوصيل تاكل ربح المطعم؟ انقل العميل لقناتك",
     description:
@@ -751,6 +769,12 @@ export const articles = [
   },
   {
     slug: "when-to-increase-ad-budget",
+    coverTitle: "متى ترفع\nميزانية الإعلان؟",
+    coverSubtitle: "راجع تكلفة الطلب وثبات الربح قبل الزيادة",
+    coverStyle: "editorial-v2",
+    coverTheme: "paper",
+    coverIcon: "clock",
+    coverRefreshed: "2026-12-16",
     title: "متى ترفع ميزانية الإعلانات؟ 3 أرقام لازم تعرفها قبل",
     seoTitle: "متى أزيد ميزانية الإعلانات؟ 3 أرقام تعرفها قبل ما ترفع",
     description:
@@ -804,6 +828,12 @@ export const articles = [
   },
   {
     slug: "google-ads-vs-appsflyer-conversions",
+    coverTitle: "تحويلات التطبيق\nأي رقم تعتمد؟",
+    coverSubtitle: "طابق تعريف التحويل ومدة الإسناد",
+    coverStyle: "editorial-v2",
+    coverTheme: "cobalt",
+    coverIcon: "page",
+    coverRefreshed: "2026-12-16",
     title: "Google Ads قال 751 تحويل وAppsFlyer قال 191: أي رقم تصدق؟",
     seoTitle: "فرق أرقام Google Ads وAppsFlyer: ليش يختلفون وأي رقم تعتمد",
     description:
