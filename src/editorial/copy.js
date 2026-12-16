@@ -15,7 +15,7 @@ export const labels = {
     location: "Independent specialist · Available internationally",
     hero: "I help businesses turn paid media into a clearer path to growth. Focused campaigns. Reliable measurement. Continuous improvement.",
     workIntro:
-      "Six projects across Meta Ads and Google Ads. Each result comes with the screenshot behind it and the context that matters.",
+      "Four more projects across Meta Ads and Google Ads. Each result comes with the screenshot behind it and the context that matters.",
     caseDetail: "Read the case",
     caseLabel: "Project",
     challengeTitle: "The challenge",
@@ -90,7 +90,7 @@ export const labels = {
     location: "متخصص مستقل · متاح للتعاون دوليًا",
     hero: "أساعد الشركات والمتاجر على الوصول إلى العملاء المناسبين عبر حملات مدروسة، وقياس موثوق، وتحسين مستمر مبني على ما يحدث فعليًا.",
     workIntro:
-      "ستة مشاريع على Meta Ads وGoogle Ads. كل نتيجة معها لقطة الشاشة التي تثبتها، والسياق الذي يشرحها.",
+      "أربعة مشاريع أخرى على Meta Ads وGoogle Ads. كل نتيجة معها لقطة الشاشة التي تثبتها، والسياق الذي يشرحها.",
     caseDetail: "تفاصيل المشروع",
     caseLabel: "المشروع",
     challengeTitle: "التحدي",

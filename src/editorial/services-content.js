@@ -527,8 +527,9 @@ export const consultation = {
       "السعر يتحدد حسب حجم الحساب ونطاق المراجعة، وأرسله لك قبل الحجز.",
     ],
     cta: "احجز استشارة على واتساب",
+    keyword: "استشارة",
     message:
-      "استشارة\nمرحبًا سيف، أبغى أحجز استشارة لحملاتي الإعلانية.\nالمنصة: \nرابط المتجر أو النشاط: ",
+      "أبغى أحجز استشارة لحملاتي الإعلانية.\nالمنصة: \nرابط المتجر أو النشاط: ",
     note: "ترسل الرسالة بنفسك من واتساب، ونحدد الموعد هناك.",
   },
   en: {
@@ -543,8 +544,9 @@ export const consultation = {
       "The price depends on the account size and review scope, and I send it before you book.",
     ],
     cta: "Book a consultation on WhatsApp",
+    keyword: "Consultation",
     message:
-      "Consultation\nHi Saif, I'd like to book a consultation on my ad campaigns.\nPlatform: \nStore or business link: ",
+      "I'd like to book a consultation on my ad campaigns.\nPlatform: \nStore or business link: ",
     note: "You send the message yourself in WhatsApp, and we set the time there.",
   },
 };
@@ -576,7 +578,7 @@ export const serviceMenu = {
           "نشر تلقائي وتنبيهات وتقارير للإعلانات",
         ],
         cta: "شاهد كيف يعمل الفريق",
-        wa: "AUTOMATE",
+        wa: "AUTOMATE\nأبغى أعرف أكثر عن فريق التسويق بالذكاء الاصطناعي.",
         waLabel: "أو أرسل AUTOMATE على واتساب",
       },
       {
@@ -627,7 +629,7 @@ export const serviceMenu = {
           "ربط متاجر سلة وزد وShopify",
         ],
         cta: "اطلب فحص القياس على واتساب",
-        wa: "TRACKING\nمرحبًا سيف، أبغى فحص أو إعداد القياس لنشاطي.\nرابط المتجر أو النشاط: ",
+        wa: "TRACKING\nأبغى فحص أو إعداد القياس لنشاطي.\nرابط المتجر أو النشاط: ",
       },
       {
         id: "consultation",
@@ -688,7 +690,7 @@ export const serviceMenu = {
           "Auto-publishing, ad alerts and reports",
         ],
         cta: "See how the team works",
-        wa: "AUTOMATE",
+        wa: "AUTOMATE\nI'd like to know more about the AI Marketing Team.",
         waLabel: "or send AUTOMATE on WhatsApp",
       },
       {
@@ -739,7 +741,7 @@ export const serviceMenu = {
           "Salla, Zid and Shopify connections",
         ],
         cta: "Ask for a tracking check on WhatsApp",
-        wa: "TRACKING\nHi Saif, I'd like a tracking audit or setup for my business.\nStore or business link: ",
+        wa: "TRACKING\nI'd like a tracking audit or setup for my business.\nStore or business link: ",
       },
       {
         id: "consultation",

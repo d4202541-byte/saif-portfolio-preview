@@ -5,8 +5,7 @@ import { content } from "./articles.body.js";
 import { blog, articles } from "./articles.meta.js";
 import { platforms } from "./copy.js";
 import { automationSlug } from "./automation.js";
-
-const WHATSAPP = "970597200690";
+import { pageSource, whatsappURL } from "./whatsapp.js";
 
 const esc = (s) =>
   String(s)
@@ -83,10 +82,14 @@ export function articleHtml(slug, base = "/") {
   <a class="article-cta-link" href="${servicePath}">تعرّف على خدمة إدارة ${esc(service.name)}</a>
 </aside>`;
   const keyword = ai ? "AUTOMATE" : "AUDIT";
-  const message = ai
-    ? `AUTOMATE\nقرأت مقال «${article.title}» وأبغى أعرف أكثر عن فريق التسويق بالذكاء الاصطناعي.`
-    : `AUDIT\nقرأت مقال «${article.title}» وأريد مراجعة حسابي. رابط متجري أو حسابي: `;
-  const waURL = `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(message)}`;
+  const waBody = ai
+    ? `قرأت مقال «${article.title}» وأبغى أعرف أكثر عن فريق التسويق بالذكاء الاصطناعي.`
+    : `قرأت مقال «${article.title}» وأريد مراجعة حسابي. رابط متجري أو حسابي: `;
+  const waURL = whatsappURL("ar", {
+    keyword,
+    body: waBody,
+    from: pageSource("ar", "article"),
+  });
   const finalText = ai
     ? "إذا تبي نشوف وين يوفر لك النظام وقت، أرسل «AUTOMATE» على واتساب ونحدد مكالمة قصيرة."
     : "إذا تبي أراجع حسابك، أرسل «AUDIT» على واتساب مع رابط متجرك، وأحدد لك أهم 3 نقاط تبدأ فيها.";
