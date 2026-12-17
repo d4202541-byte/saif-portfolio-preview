@@ -139,3 +139,6 @@ A topic outside your lane needs a claim row first. Never write a slug or topic a
 | clinic-marketing-saudi | Claude | live | 2026-12-16 |
 | restaurant-marketing-saudi | Claude | live | 2026-12-16 |
 | ecommerce-marketing-plan-saudi | Claude | live | 2026-12-16 |
+| car-dealership-google-ads-saudi | Claude | live | 2026-12-17 |
+| google-ads-bidding-strategies-saudi | Claude | live | 2026-12-17 |
+| veterinary-clinic-ads-saudi | Claude | live | 2026-12-17 |
