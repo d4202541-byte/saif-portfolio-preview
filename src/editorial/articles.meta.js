@@ -4194,6 +4194,48 @@ export const articles = [
     updated: "2026-12-17",
     readMinutes: 6,
   },
+  {
+    slug: "wishlist-product-ads-saudi",
+    title:
+      "كيف أختار منتج أعلن عنه من تقارير قوائم الأمنيات إذا عملاء متجري بالسعودية يحفظونه وما يشترونه؟",
+    seoTitle: "يحفظونه وما يشترونه؟ اقرأ تقارير قوائم الأمنيات",
+    description:
+      "حفظ كثير وطلبات قليلة؟ قارن زيارات المنتج بمؤشرات قوائم الأمنيات في سلة وحدد سؤال المشتري اللي يستاهل تختبره بإعلان.",
+    targetKeyword: "تقارير قوائم الأمنيات",
+    secondaryKeywords: ["تحليل المفضلة في سلة", "اختيار منتج للإعلان"],
+    category: "strategy",
+    service: "meta-ads",
+    cta: "whatsapp",
+    published: "2026-12-18",
+    updated: "2026-12-18",
+    readMinutes: 7,
+    coverStyle: "editorial-v2",
+    coverTitle: "يحفظونه بالمفضلة\nليش ما يشترونه؟",
+    coverSubtitle: "قارن الزيارات بالطلبات قبل اختيار المنتج",
+    coverTheme: "sand",
+    coverIcon: "basket",
+  },
+  {
+    slug: "loyalty-redemption-ads-saudi",
+    title:
+      "كيف أشرح استبدال نقاط الولاء في إعلان متجري بالسعودية إذا العميل يشوف رصيده وما يعرف يستخدمه؟",
+    seoTitle: "نقاط بلا استفادة؟ اشرح استبدال نقاط الولاء",
+    description:
+      "العميل محتار وين يصرف نقاطه؟ صوّر مسار استبدال المكافأة من حسابه للسلة ووضّح شرط الأهلية والمبلغ المتبقي قبل تأكيد الطلب.",
+    targetKeyword: "إعلان استبدال نقاط الولاء",
+    secondaryKeywords: ["طريقة استخدام نقاط سلة", "شرح مكافآت المتجر"],
+    category: "strategy",
+    service: "meta-ads",
+    cta: "whatsapp",
+    published: "2026-12-18",
+    updated: "2026-12-18",
+    readMinutes: 7,
+    coverStyle: "editorial-v2",
+    coverTitle: "نقاط الولاء\nوين تستبدلها؟",
+    coverSubtitle: "ورّ العميل كيف يطبّق المكافأة في السلة",
+    coverTheme: "ink",
+    coverIcon: "wallet",
+  },
 ].map((a) => ({
   ...a,
   cover: {
