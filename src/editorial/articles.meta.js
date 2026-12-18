@@ -978,6 +978,12 @@ export const articles = [
   },
   {
     slug: "roas-drops-when-scaling",
+    coverTitle: "رفعت الميزانية\nونزل العائد؟",
+    coverSubtitle: "قارن الربح الكلي قبل الزيادة وبعدها",
+    coverStyle: "editorial-v2",
+    coverTheme: "ink",
+    coverIcon: "wallet",
+    coverRefreshed: "2026-12-18",
     title: "ROAS نزل من 8 إلى 4.5 لما رفعنا الميزانية، وكان القرار صح",
     seoTitle: "ROAS ينزل مع زيادة الميزانية؟ ليش هذا طبيعي ومتى يكون مشكلة",
     description:
@@ -1088,6 +1094,12 @@ export const articles = [
   },
   {
     slug: "google-merchant-center-salla",
+    coverTitle: "ربط سلة بجوجل\nكم يكلّف؟",
+    coverSubtitle: "فرّق بين القوائم المجانية وإعلانات التسوق",
+    coverStyle: "editorial-v2",
+    coverTheme: "paper",
+    coverIcon: "basket",
+    coverRefreshed: "2026-12-18",
     title: "ربط سلة مع Google Merchant: هل لازم 100 ريال باليوم؟",
     seoTitle: "Google Merchant Center مع سلة: الربط والقوائم المجانية",
     description:
@@ -1111,6 +1123,12 @@ export const articles = [
   },
   {
     slug: "clinic-whatsapp-ads",
+    coverTitle: "واتساب العيادة\nكم محادثة صارت حجز؟",
+    coverSubtitle: "تابع المريض من أول رد إلى حضور الموعد",
+    coverStyle: "editorial-v2",
+    coverTheme: "cobalt",
+    coverIcon: "message",
+    coverRefreshed: "2026-12-18",
     title:
       "إعلانات واتساب للعيادات: 602 محادثة بـ3.8 ريال، وش يصير بعد المحادثة؟",
     seoTitle: "إعلانات واتساب للعيادات: كيف تحول المحادثة لموعد يحضر",
@@ -1135,6 +1153,12 @@ export const articles = [
   },
   {
     slug: "international-shipping-salla-profit",
+    coverTitle: "الشحن الدولي\nهل الطلب مربح؟",
+    coverSubtitle: "احسب الشحن والجمارك والمرتجعات لكل دولة",
+    coverStyle: "editorial-v2",
+    coverTheme: "sand",
+    coverIcon: "page",
+    coverRefreshed: "2026-12-18",
     title: "الشحن الدولي: احسب ربح الطلب قبل ما تفتح دولة جديدة",
     seoTitle: "الشحن الدولي لمتجر سلة: احسب ربح الطلب قبل دولة جديدة",
     description:
@@ -1187,6 +1211,12 @@ export const articles = [
   },
   {
     slug: "ad-revenue-vs-profit",
+    coverTitle: "مبيعات الإعلان\nكم يبقى لك؟",
+    coverSubtitle: "اخصم تكلفة البضاعة والتوصيل والإعلان",
+    coverStyle: "editorial-v2",
+    coverTheme: "cobalt",
+    coverIcon: "wallet",
+    coverRefreshed: "2026-12-18",
     title: "963 طلب من صفحات فيسبوك: ليش الإيراد مو هو الربح",
     seoTitle: "حساب ربح الإعلانات: ليش الإيراد مو هو الربح وكيف تحسبه صح",
     description:
