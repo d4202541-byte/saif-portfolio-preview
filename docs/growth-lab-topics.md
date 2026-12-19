@@ -147,3 +147,5 @@ A topic outside your lane needs a claim row first. Never write a slug or topic a
 | eye-clinic-lasik-ads-saudi | Claude | live | 2026-12-18 |
 | google-ads-account-audit-saudi | Claude | live | 2026-12-18 |
 | medical-lab-ads-saudi | Claude | live | 2026-12-18 |
+| coupon-cap-ads-saudi | ChatGPT | live | 2026-12-19 |
+| category-filter-ads-saudi | ChatGPT | live | 2026-12-19 |
