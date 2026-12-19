@@ -1240,6 +1240,12 @@ export const articles = [
   },
   {
     slug: "google-maps-ads-restaurants",
+    coverTitle: "مطعمك على الخريطة\nكيف يوصلك الزبون؟",
+    coverSubtitle: "اربط موقع الفرع وتابع طلبات الاتجاهات",
+    coverStyle: "editorial-v2",
+    coverTheme: "ink",
+    coverIcon: "coffee",
+    coverRefreshed: "2026-12-19",
     title:
       "إعلانات Google Maps للمطاعم والمحلات: دليل البداية بنطاق 3 إلى 5 كم",
     seoTitle: "إعلانات قوقل ماب للمطاعم والمحلات: دليل البداية خطوة بخطوة",
@@ -1264,6 +1270,12 @@ export const articles = [
   },
   {
     slug: "salon-or-online-store-test-demand",
+    coverTitle: "قبل إيجار الصالون\nكم حجز جاك؟",
+    coverSubtitle: "اختبري الطلب في حيّك قبل التجهيز",
+    coverStyle: "editorial-v2",
+    coverTheme: "sand",
+    coverIcon: "message",
+    coverRefreshed: "2026-12-19",
     title: "صالون أو متجر إلكتروني؟ كيف تختبر الطلب قبل ما تدفع إيجار",
     seoTitle: "صالون نسائي أو متجر إلكتروني؟ اختبر الطلب قبل الإيجار",
     description:
@@ -1287,6 +1299,12 @@ export const articles = [
   },
   {
     slug: "app-ads-cost-per-registration",
+    coverTitle: "حمّلوا التطبيق\nكم واحد سجّل؟",
+    coverSubtitle: "قارن تكلفة التسجيل بين القنوات",
+    coverStyle: "editorial-v2",
+    coverTheme: "cobalt",
+    coverIcon: "page",
+    coverRefreshed: "2026-12-19",
     title: "تطبيق حجوزات: أندرويد أرخص تثبيت، بس 7% بس سجّلوا",
     seoTitle: "إعلانات التطبيقات: تكلفة التسجيل أهم من تكلفة التثبيت",
     description:
@@ -1310,6 +1328,12 @@ export const articles = [
   },
   {
     slug: "constant-discounts-eat-margin",
+    coverTitle: "خصومات مستمرة\nوش بقي من الربح؟",
+    coverSubtitle: "افصل العملاء الجدد عن العائدين",
+    coverStyle: "editorial-v2",
+    coverTheme: "paper",
+    coverIcon: "wallet",
+    coverRefreshed: "2026-12-19",
     title: "العروض المستمرة: متى تجيب عملاء جدد ومتى تاكل الهامش",
     seoTitle: "الخصومات تاكل الربح؟ متى العرض يجيب عملاء جدد ومتى يضرك",
     description:
@@ -1333,6 +1357,12 @@ export const articles = [
   },
   {
     slug: "seo-organic-traffic-growth",
+    coverTitle: "تظهر في قوقل\nوين النقرات؟",
+    coverSubtitle: "راجع عنوان الصفحة وأسئلة الباحثين",
+    coverStyle: "editorial-v2",
+    coverTheme: "ink",
+    coverIcon: "page",
+    coverRefreshed: "2026-12-19",
     title: "الزيارات من قوقل بدون إعلانات: +195% نقرات لمنصة دورات",
     seoTitle: "زيادة زيارات الموقع من قوقل بدون إعلانات: مثال +195% نقرات",
     description:
