@@ -4343,6 +4343,48 @@ export const articles = [
     updated: "2026-12-18",
     readMinutes: 6,
   },
+  {
+    slug: "coupon-cap-ads-saudi",
+    title:
+      "كيف أوضّح الحد الأعلى للخصم في إعلان متجري بالسعودية إذا الكود انقبل والتوفير وقف مع زيادة الطلب؟",
+    seoTitle: "الكود مقبول والخصم ثابت؟ وضّح سقف التوفير",
+    description:
+      "الخصم وقف والسلة تكبر؟ اختبر الحد الأعلى للخصم في الكوبون وصوّر لحظة ثبات المبلغ عشان يفهم المشتري وش بيوفر قبل الدفع.",
+    targetKeyword: "الحد الأعلى للخصم في الكوبون",
+    secondaryKeywords: ["سقف خصم سلة", "ثبات مبلغ التوفير"],
+    category: "strategy",
+    service: "meta-ads",
+    cta: "whatsapp",
+    published: "2026-12-19",
+    updated: "2026-12-19",
+    readMinutes: 7,
+    coverStyle: "editorial-v2",
+    coverTitle: "زاد الطلب\nوالخصم ثابت؟",
+    coverSubtitle: "وضّح سقف التوفير جنب النسبة",
+    coverTheme: "cobalt",
+    coverIcon: "wallet",
+  },
+  {
+    slug: "category-filter-ads-saudi",
+    title:
+      "كيف أخلي زائر إعلان التشكيلة يلقى الشنطة المناسبة لجهازه بفلاتر صفحة التصنيف في متجري بالسعودية؟",
+    seoTitle: "زائر الإعلان ضايع؟ رتّب فلاتر صفحة التصنيف",
+    description:
+      "الزائر يفتح كل شنطة عشان يعرف إذا تناسب جهازه؟ اربط وعد الإعلان بخيار تصفية واضح وافحص نتائج المقاس واللون من جوالك.",
+    targetKeyword: "فلاتر صفحة التصنيف",
+    secondaryKeywords: ["تصفية المنتجات في سلة", "رابط إعلان التشكيلة"],
+    category: "strategy",
+    service: "meta-ads",
+    cta: "whatsapp",
+    published: "2026-12-19",
+    updated: "2026-12-19",
+    readMinutes: 7,
+    coverStyle: "editorial-v2",
+    coverTitle: "وين الشنطة\nاللي تناسب جهازي؟",
+    coverSubtitle: "جرّب فلتر المقاس من رابط الإعلان",
+    coverTheme: "paper",
+    coverIcon: "basket",
+  },
 ].map((a) => ({
   ...a,
   cover: {
