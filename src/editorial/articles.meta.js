@@ -4415,6 +4415,84 @@ export const articles = [
     coverTheme: "paper",
     coverIcon: "basket",
   },
+  {
+    slug: "hearing-center-ads-saudi",
+    coverStyle: "editorial-v2",
+    coverTheme: "ink",
+    coverIcon: "message",
+    coverSubtitle: "غالبًا الابن أو البنت هم اللي يبحثون، فكلمهم هم",
+    title:
+      "كيف أسوي إعلانات لمركز سمعيات وسماعات طبية في الرياض أو جدة أو باقي الخليج تجيب مواعيد فحص سمع فعلية؟",
+    seoTitle:
+      "إعلانات مراكز السمعيات والسماعات الطبية في السعودية والخليج: مواعيد فحص سمع من جوجل",
+    coverTitle: "مركز سمعيات؟\nخل فحص السمع أول خطوة",
+    description:
+      "عندك مركز سمعيات أو سماعات طبية في الرياض أو جدة أو الخليج؟ كيف تقسم حملات جوجل بين فحص السمع والسماعات وسمع الأطفال، كيف تخاطب الأبناء اللي يبحثون عن أهلهم، وش تكتب في الصفحة، وكيف تقيس الفحص اللي حضر.",
+    targetKeyword: "اعلانات مركز سمعيات",
+    secondaryKeywords: [
+      "تسويق سماعات طبية",
+      "فحص سمع قريب",
+      "اعلانات جوجل سماعات",
+    ],
+    category: "google-ads",
+    service: "google-ads",
+    cta: "whatsapp",
+    published: "2026-12-19",
+    updated: "2026-12-19",
+    readMinutes: 6,
+  },
+  {
+    slug: "merchant-center-promotions-saudi",
+    coverStyle: "editorial-v2",
+    coverTheme: "cobalt",
+    coverIcon: "basket",
+    coverSubtitle: "خل عرضك يبان على المنتج نفسه في نتائج التسوق",
+    title:
+      "كيف أضيف عروض المتجر في Google Merchant Center عشان تظهر على منتجاتي في إعلانات التسوق في السعودية والخليج؟",
+    seoTitle:
+      "عروض Google Merchant Center للمتاجر في السعودية والخليج: كيف تضيفها وتتجنب الرفض",
+    coverTitle: "عندك عرض في المتجر؟\nخله يبان في جوجل",
+    description:
+      "عندك كود خصم أو عرض في متجرك على سلة أو زد أو غيرها؟ وش هي العروض في Google Merchant Center، كيف تضيفها لمنتجات معينة، ليش ممكن تنرفض، وكيف تقيس إذا رفعت النقرات والمبيعات في السعودية والخليج.",
+    targetKeyword: "عروض جوجل ميرشانت سنتر",
+    secondaryKeywords: [
+      "merchant center promotions",
+      "عرض على اعلانات التسوق",
+      "كود خصم جوجل شوبنق",
+    ],
+    category: "google-ads",
+    service: "google-ads",
+    cta: "whatsapp",
+    published: "2026-12-19",
+    updated: "2026-12-19",
+    readMinutes: 6,
+  },
+  {
+    slug: "pediatric-clinic-ads-saudi",
+    coverStyle: "editorial-v2",
+    coverTheme: "sand",
+    coverIcon: "clock",
+    coverSubtitle: "الأم تبحث وطفلها تعبان، فخل الموعد أسهل شي في الصفحة",
+    title:
+      "كيف أسوي إعلانات لعيادة أطفال في الرياض أو جدة أو باقي الخليج تجيب مواعيد من الأمهات والآباء القريبين من العيادة؟",
+    seoTitle:
+      "إعلانات عيادات الأطفال في السعودية والخليج: مواعيد من جوجل والخرائط",
+    coverTitle: "عيادة أطفال؟\nكن الأقرب والأسرع رد",
+    description:
+      "عندك عيادة أطفال أو قسم أطفال في الرياض أو جدة أو الخليج؟ كيف تقسم حملات جوجل بين الكشف العاجل والتطعيمات والمتابعة الدورية، وش يبي الأهل يشوفون في الإعلان والصفحة، كيف تستفيد من الخرائط، وكيف تقيس الموعد اللي حضر.",
+    targetKeyword: "اعلانات عيادة اطفال",
+    secondaryKeywords: [
+      "تسويق عيادة اطفال",
+      "دكتور اطفال قريب",
+      "اعلانات جوجل عيادة اطفال",
+    ],
+    category: "google-ads",
+    service: "google-ads",
+    cta: "whatsapp",
+    published: "2026-12-19",
+    updated: "2026-12-19",
+    readMinutes: 6,
+  },
 ].map((a) => ({
   ...a,
   cover: {
