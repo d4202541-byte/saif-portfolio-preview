@@ -181,7 +181,7 @@ function htmlFor(route) {
     "og:title": title,
     "og:description": description,
     "og:url": origin + path,
-    "og:locale": ar ? "ar_SA" : "en_US",
+    "og:locale": ar ? "ar_SA" : "en_SA",
     "og:image": origin + shareImage,
     "twitter:title": title,
     "twitter:description": description,
@@ -198,17 +198,29 @@ function htmlFor(route) {
     /<link rel="canonical"[^>]*>/,
     `<link rel="canonical" href="${origin + path}" />`,
   );
-  for (const locale of ["en", "ar", "x-default"]) {
-    const pattern = new RegExp(
-      `<link rel="alternate" hreflang="${locale}"[^>]*>\\n?`,
+  // Saudi Arabia is the target market: hreflang uses ar-SA / en-SA.
+  // Arabic-only pages (articles, blog) declare themselves as ar-SA.
+  html = html.replace(/<link rel="alternate" hreflang="[^"]*"[^>]*>\n?/g, "");
+  if (page !== "notfound") {
+    const alternates = route.arOnly
+      ? [
+          ["ar-SA", origin + path],
+          ["x-default", origin + path],
+        ]
+      : [
+          ["ar-SA", origin + local],
+          ["en-SA", origin + "en/" + local],
+          ["x-default", origin + local],
+        ];
+    html = html.replace(
+      "</head>",
+      alternates
+        .map(
+          ([code, href]) =>
+            `<link rel="alternate" hreflang="${code}" href="${href}" />\n`,
+        )
+        .join("") + "</head>",
     );
-    html =
-      route.arOnly || page === "notfound"
-        ? html.replace(pattern, "")
-        : html.replace(
-            pattern,
-            `<link rel="alternate" hreflang="${locale}" href="${origin + (locale === "en" ? "en/" : "") + local}" />\n`,
-          );
   }
   if (article)
     html = html
@@ -547,10 +559,12 @@ else
         .map((r) => {
           const en = origin + "en/" + (r.local || "");
           const ar = origin + (r.local || "");
+          const self = origin + r.path;
           const alternates = r.arOnly
-            ? ""
-            : `<xhtml:link rel="alternate" hreflang="ar" href="${escape(ar)}"/>` +
-              `<xhtml:link rel="alternate" hreflang="en" href="${escape(en)}"/>` +
+            ? `<xhtml:link rel="alternate" hreflang="ar-SA" href="${escape(self)}"/>` +
+              `<xhtml:link rel="alternate" hreflang="x-default" href="${escape(self)}"/>`
+            : `<xhtml:link rel="alternate" hreflang="ar-SA" href="${escape(ar)}"/>` +
+              `<xhtml:link rel="alternate" hreflang="en-SA" href="${escape(en)}"/>` +
               `<xhtml:link rel="alternate" hreflang="x-default" href="${escape(ar)}"/>`;
           return (
             "<url><loc>" +
