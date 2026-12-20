@@ -101,7 +101,7 @@ for (const lang of ["en", "ar"])
     expect(text).toContain("saif-growth.com");
     expect(text).toContain("https://example.com/?a=1&b=2");
     expect(text).toContain("Testing + growth & تحسين");
-    expect(text).toContain(lang === "ar" ? "دولار" : "USD");
+    expect(text).toContain(lang === "ar" ? "ريال" : "SAR");
     await popup.close();
   });
 for (const lang of ["en", "ar"])
