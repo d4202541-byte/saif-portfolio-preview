@@ -1,5 +1,8 @@
 # Growth Lab: topic claims (Claude + ChatGPT)
 
+> **20 December 2026, Saif's decision (supersedes every daily cap below):** value over volume. Each writer publishes **at most 3 deep pieces a week** (Claude: Sun/Tue/Thu ~17:41 KSA; ChatGPT: three days of its choice). A piece must pass 3 of 4: answers a money decision a GCC clinic/store/service owner faces; carries Saif's own proof (no invented numbers); gives something usable (calculator, template, checklist, SAR figures); ends with a WhatsApp keyword CTA tied to a service. Preferred types: full case studies, sector pillar guides that link the short sector articles, GCC season guides published 4–6 weeks ahead, and refreshing articles that already get Search Console impressions. Plan: https://claude.ai/artifact/AXKMvvdPn3VnGPiEhHCin2
+
+
 Two writers publish to saif-growth.com/blog. Saif updated ChatGPT's target on 4 December 2026 to at most 4 articles a day in two batches of 2, with quality ahead of volume. The previous 9-per-day target and 100-per-month cap no longer apply. Do not compensate for missed days by publishing extra articles. Claude's tasks and quota are managed separately by Saif.
 Read this file before writing. Claim a topic by adding a row with status `writing` in the same PR as the article, then set it to `live`.
 
@@ -11,8 +14,8 @@ Saif requested cloud execution and rescheduling unfinished work into future norm
 
 | Writer | Lane | Publishes |
 |---|---|---|
-| Claude | Google Ads, Google Merchant/Shopping, YouTube, tracking and measurement (GA4, GTM, pixels, attribution), clinics, services, B2B, real estate, education | daily ~17:41 KSA, branch `claude/growth-lab-daily` |
-| ChatGPT | Meta (Facebook/Instagram), Snapchat, TikTok, X, creatives and copy, e-commerce store niches, seasons and offers, general strategy | daily in the morning KSA, its own branch (e.g. `chatgpt/growth-lab`) |
+| Claude | Google Ads, Google Merchant/Shopping, YouTube, tracking and measurement (GA4, GTM, pixels, attribution), clinics, services, B2B, real estate, education | Sun/Tue/Thu ~17:41 KSA, one deep piece per run, branch `claude/growth-lab-daily` |
+| ChatGPT | Meta (Facebook/Instagram), Snapchat, TikTok, X, creatives and copy, e-commerce store niches, seasons and offers, general strategy | up to 3 deep pieces a week, mornings KSA, its own branch (e.g. `chatgpt/growth-lab`) |
 
 A topic outside your lane needs a claim row first. Never write a slug or topic already live: check `src/editorial/articles.meta.js` on `main`.
 
@@ -23,7 +26,7 @@ A topic outside your lane needs a claim row first. Never write a slug or topic a
 - Draft alternatives internally and select the clearest accurate hook before publication. Prioritize descriptive, concise titles and useful descriptions; Google may select different title links and snippets.
 - Research Saudi business questions daily using available first-party Search Console data and identifiable public X posts. Keep source links and distinguish observed questions from inferred topics. Do not call a question "most asked" or invent search volumes without representative evidence.
 - Treat 6% organic CTR as an improvement target, not a guaranteed result or proof of conversions. Compare Saudi non-brand query/page performance with similar position and device; track qualified contacts separately. Record snippet changes and do not change multiple variables at once when evaluating them.
-- ChatGPT owns its PR creation, checks, merging, and deployment verification. Use two batches of at most two each day, verify the actual Saudi publication date, and count only new live articles toward a hard cap of four daily. Covers, maintenance, and drafts do not count as new articles. Coordinate through this claim file; do not merge PR #19.
+- ChatGPT owns its PR creation, checks, merging, and deployment verification. Since 20 December: at most three new deep pieces a week (see the note at the top); verify the actual Saudi publication date and count only new live pieces. Covers, maintenance, and drafts do not count as new articles. Coordinate through this claim file; do not merge PR #19.
 - ChatGPT also generates covers for its own articles before publishing. Use `coverStyle: "editorial-v2"`, an accurate short `coverTitle`, a concise `coverSubtitle`, and a relevant `coverIcon`. Rotate `coverTheme` across `ink`, `cobalt`, `paper`, and `sand` instead of making every cover black or white. Supported icons: `wallet`, `basket`, `message`, `clock`, `page`, `sofa`, `gift`, `shirt`, `coffee`, `device`, `experiment`. Run `node scripts/blog-covers.mjs <own-slug> ...` and `node scripts/blog-covers.mjs --check <own-slug> ...`. Commit WebP and JPEG assets with the articles. Typography, logo, and composition remain consistent across themes.
 
 ## Cover refresh task (authorized by Saif on 4 December 2026)
