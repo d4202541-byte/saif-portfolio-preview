@@ -369,7 +369,7 @@ const snapAr = {
     ],
     [
       "كم ميزانية إعلانات سناب أحتاج حتى أبدأ؟",
-      "سناب يسمح بحد أدنى 5 دولارات يوميًا، ويوصي بين 20 و50 دولارًا يوميًا. الأهم أن تكفي الميزانية لجمع نتائج كافية خلال أسبوعين إلى أربعة. أحسبها معك من تكلفة الطلب المقبولة لك.",
+      "سناب يسمح بحد أدنى 5 دولارات يوميًا (نحو 19 ريالًا)، ويوصي بين 20 و50 دولارًا يوميًا (نحو 75 إلى 190 ريالًا). الأهم أن تكفي الميزانية لجمع نتائج كافية خلال أسبوعين إلى أربعة. أحسبها معك من تكلفة الطلب المقبولة لك.",
     ],
     [
       "هل سناب أفضل من تيك توك أو إنستغرام لمشروعي؟",
@@ -439,7 +439,7 @@ const snapEn = {
     ],
     [
       "What Snapchat ad budget do I need to start?",
-      "Snapchat's minimum is USD 5 a day and it recommends USD 20 to 50 a day. What matters is enough budget to collect meaningful results within two to four weeks. We work it out from the cost per order you can accept.",
+      "Snapchat's minimum is USD 5 a day (about SAR 19) and it recommends USD 20 to 50 a day (about SAR 75 to 190). What matters is enough budget to collect meaningful results within two to four weeks. We work it out from the cost per order you can accept.",
     ],
     [
       "Is Snapchat better than TikTok or Instagram for my business?",
@@ -618,11 +618,12 @@ export const aboutDetails = {
   ar: {
     title: "الخبرة بالأرقام",
     facts: [
-      "أكثر من 700 ألف دولار إنفاق إعلاني أدرته عبر كل الحسابات.",
+      "أكثر من 2.6 مليون ريال (700 ألف دولار) إنفاق إعلاني أدرته عبر كل الحسابات.",
       "20 إلى 30+ عميلًا من متاجر وعيادات وشركات وتطبيقات.",
       "أكثر من 1,000 طلب من الحملات التي أدرتها خلال 2026.",
       "814 تحويلًا لعيادة في السعودية بتكلفة 7.26 ريال، من 1 إلى 25 يوليو 2026.",
     ],
+    caseLink: "شاهد نتيجة العيادة في السعودية بلقطات الشاشة وطريقة القياس",
     workTitle: "ماذا أعمل؟",
     work: "أدير إعلانات Meta (فيسبوك وإنستغرام) وGoogle (البحث وShopping وPerformance Max ويوتيوب)، وأعد القياس عبر GA4 وGoogle Tag Manager وMeta Pixel وConversions API. أكتب أيضًا أدلة «مختبر النمو» عن الإعلانات والقياس للسوق السعودي والخليجي، من حسابات أديرها فعلًا.",
     credentialsTitle: "الشهادات والملفات",
@@ -642,11 +643,13 @@ export const aboutDetails = {
   en: {
     title: "Experience in numbers",
     facts: [
-      "More than USD 700K in ad spend managed across all accounts.",
+      "More than SAR 2.6M (USD 700K) in ad spend managed across all accounts.",
       "20 to 30+ clients: online stores, clinics, service businesses and apps.",
       "More than 1,000 orders from campaigns I ran in 2026.",
       "814 conversions for a clinic in Saudi Arabia at SAR 7.26, 1 to 25 July 2026.",
     ],
+    caseLink:
+      "See the Saudi clinic result, with screenshots and how conversions were measured",
     workTitle: "What I do",
     work: "I run Meta Ads (Facebook and Instagram) and Google Ads (Search, Shopping, Performance Max and YouTube), and set up measurement with GA4, Google Tag Manager, the Meta Pixel and Conversions API. I also write the Growth Lab guides on ads and tracking for the Saudi and GCC market, based on accounts I actually manage.",
     credentialsTitle: "Credentials and profiles",

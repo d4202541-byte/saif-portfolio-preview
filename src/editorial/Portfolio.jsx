@@ -944,6 +944,10 @@ function AboutDetails({ lang }) {
             <li key={item}>{item}</li>
           ))}
         </ul>
+        <a className="text-link services-all" href={routePath(lang) + "#work"}>
+          {d.caseLink}
+          <Arrow />
+        </a>
       </section>
       <section className="service-scope section container">
         <h2>{d.workTitle}</h2>
