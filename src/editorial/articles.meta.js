@@ -4535,6 +4535,48 @@ export const articles = [
     coverTheme: "ink",
     coverIcon: "wallet",
   },
+  {
+    slug: "product-questions-video-saudi",
+    title:
+      "محتار وش أصوّر لإعلان متجري بالسعودية وكيف أختار من أسئلة المنتجات في سلة سؤال أجاوبه بفيديو؟",
+    seoTitle: "محتار وش تصوّر؟ فرز أسئلة المنتجات في سلة",
+    description:
+      "أفكار التصوير خلصت؟ فرّز أسئلة المشترين قبل الطلب واختر حركة تثبت الجواب بفيديو قصير من غير كشف بيانات السائل.",
+    targetKeyword: "أسئلة المنتجات في سلة",
+    secondaryKeywords: ["أفكار فيديو للمتجر", "تصوير جواب العميل"],
+    category: "strategy",
+    service: "meta-ads",
+    cta: "whatsapp",
+    published: "2026-12-20",
+    updated: "2026-12-20",
+    readMinutes: 7,
+    coverStyle: "editorial-v2",
+    coverTitle: "محتار وش تصوّر؟\nابدأ بسؤال المشتري",
+    coverSubtitle: "اختَر سؤال تقدر تجاوبه بحركة",
+    coverTheme: "paper",
+    coverIcon: "message",
+  },
+  {
+    slug: "drink-options-ads-saudi",
+    title:
+      "ليش سعر الكوب يطلع أغلى عند الطلب وكيف أوضّح إضافات المشروبات في إعلان مقهاي بالسعودية؟",
+    seoTitle: "الكوب أغلى عند الطلب؟ وضّح إضافات المشروبات",
+    description:
+      "سعر الكوب يفاجئ العميل؟ طابق صورة المشروب مع حجمه وإضافاته وسعره في قائمة الفرع واختبر وصول الوصفة لموظف التحضير.",
+    targetKeyword: "إعلان إضافات المشروبات",
+    secondaryKeywords: ["سعر الكوب في الإعلان", "خيارات المشروبات في سلة"],
+    category: "strategy",
+    service: "meta-ads",
+    cta: "whatsapp",
+    published: "2026-12-20",
+    updated: "2026-12-20",
+    readMinutes: 7,
+    coverStyle: "editorial-v2",
+    coverTitle: "هذا سعر الكوب\nمع الإضافات؟",
+    coverSubtitle: "طابق الوصفة المصوّرة مع مبلغ الطلب",
+    coverTheme: "cobalt",
+    coverIcon: "coffee",
+  },
 ].map((a) => ({
   ...a,
   cover: {
