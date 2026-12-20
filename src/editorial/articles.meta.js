@@ -4493,6 +4493,48 @@ export const articles = [
     updated: "2026-12-19",
     readMinutes: 6,
   },
+  {
+    slug: "fast-checkout-ads-saudi",
+    title:
+      "متى أوجّه زائر إعلان متجري بالسعودية للشراء السريع في سلة ومتى أخليه يضيف للسلة؟",
+    seoTitle: "اختصر طريق الدفع بالشراء السريع في سلة",
+    description:
+      "عميلك محتار وين يكمل؟ جرّب الشراء السريع من رابط الإعلان وافحص خيارات المنتج والملحقات قبل اختيار الدعوة المناسبة للمشتري.",
+    targetKeyword: "الشراء السريع في سلة",
+    secondaryKeywords: ["زر الشراء السريع", "الدفع من صفحة المنتج"],
+    category: "strategy",
+    service: "meta-ads",
+    cta: "whatsapp",
+    published: "2026-12-20",
+    updated: "2026-12-20",
+    readMinutes: 7,
+    coverStyle: "editorial-v2",
+    coverTitle: "يشتري مباشرة\nأو يضيف للسلة؟",
+    coverSubtitle: "اختَر مسار الطلب قبل تصوير الإعلان",
+    coverTheme: "sand",
+    coverIcon: "basket",
+  },
+  {
+    slug: "volumetric-shipping-offer-saudi",
+    title:
+      "ليش شحن منتجات متجري بالسعودية غالي وهي خفيفة وكيف أحسب الوزن الحجمي قبل إعلان الشحن المجاني؟",
+    seoTitle: "منتج خفيف وشحن غالي؟ احسب الوزن الحجمي",
+    description:
+      "الشحن ياكل ربحك؟ قِس الطرد بعد التغليف وطابق تسعيرة الناقل مع هامش الطلب قبل ما تعلن عن توصيل مجاني لتشكيلة متجرك.",
+    targetKeyword: "الوزن الحجمي للشحنة",
+    secondaryKeywords: ["تكلفة شحن المنتجات الخفيفة", "تسعير الشحن المجاني"],
+    category: "strategy",
+    service: "meta-ads",
+    cta: "whatsapp",
+    published: "2026-12-20",
+    updated: "2026-12-20",
+    readMinutes: 7,
+    coverStyle: "editorial-v2",
+    coverTitle: "منتج خفيف\nليش شحنه غالي؟",
+    coverSubtitle: "قِس الكرتون قبل عرض الشحن المجاني",
+    coverTheme: "ink",
+    coverIcon: "wallet",
+  },
 ].map((a) => ({
   ...a,
   cover: {
