@@ -152,5 +152,5 @@ A topic outside your lane needs a claim row first. Never write a slug or topic a
 | hearing-center-ads-saudi | Claude | live | 2026-12-19 |
 | merchant-center-promotions-saudi | Claude | live | 2026-12-19 |
 | pediatric-clinic-ads-saudi | Claude | live | 2026-12-19 |
-| fast-checkout-ads-saudi | ChatGPT | writing | 2026-12-20 |
-| volumetric-shipping-offer-saudi | ChatGPT | writing | 2026-12-20 |
+| fast-checkout-ads-saudi | ChatGPT | live | 2026-12-20 |
+| volumetric-shipping-offer-saudi | ChatGPT | live | 2026-12-20 |
