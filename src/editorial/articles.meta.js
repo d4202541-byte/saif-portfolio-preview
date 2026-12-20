@@ -1386,6 +1386,12 @@ export const articles = [
   },
   {
     slug: "tiktok-ads-saudi-guide",
+    coverTitle: "إعلانات تيك توك\nمن وين تبدأ؟",
+    coverSubtitle: "اختبر تسجيل الشراء قبل إطلاق الحملة",
+    coverStyle: "editorial-v2",
+    coverTheme: "cobalt",
+    coverIcon: "basket",
+    coverRefreshed: "2026-12-20",
     title: "إعلانات تيك توك في السعودية: دليل البداية للمتاجر خطوة بخطوة",
     seoTitle: "اعلانات تيك توك في السعودية: دليل البداية للمتاجر 2027",
     description:
@@ -1409,6 +1415,12 @@ export const articles = [
   },
   {
     slug: "zid-store-tracking-setup",
+    coverTitle: "طلب في متجر زد\nتسجّل مرتين؟",
+    coverSubtitle: "راجع ربط كل منصة بطلب تجريبي",
+    coverStyle: "editorial-v2",
+    coverTheme: "paper",
+    coverIcon: "page",
+    coverRefreshed: "2026-12-20",
     title:
       "متجر زد: كيف تربط بكسل ميتا وتيك توك وقوقل وتتأكد إن الشراء ينحسب صح",
     seoTitle: "ربط بكسل ميتا وتيك توك وقوقل مع متجر زد: خطوات القياس الصحيح",
@@ -1433,6 +1445,12 @@ export const articles = [
   },
   {
     slug: "google-ads-ecommerce-saudi",
+    coverTitle: "قوقل لمتجرك\nوش تعلن أول؟",
+    coverSubtitle: "ابدأ باسم المتجر وأقوى منتجاتك",
+    coverStyle: "editorial-v2",
+    coverTheme: "ink",
+    coverIcon: "basket",
+    coverRefreshed: "2026-12-20",
     title: "إعلانات قوقل للمتاجر الإلكترونية في السعودية: وش تشغّل أول",
     seoTitle: "إعلانات قوقل للمتاجر: Search أو Shopping أو PMax؟",
     description:
@@ -1456,6 +1474,12 @@ export const articles = [
   },
   {
     slug: "google-ads-real-estate-saudi",
+    coverTitle: "إعلان عقاري\nكم استفسار صار موعد؟",
+    coverSubtitle: "حدّد الحي ونوع الوحدة وتابع المعاينات",
+    coverStyle: "editorial-v2",
+    coverTheme: "sand",
+    coverIcon: "message",
+    coverRefreshed: "2026-12-20",
     title:
       "إعلانات قوقل للعقارات في السعودية: كيف تجيب عميل جاد مو رقم جوال وبس",
     seoTitle: "إعلانات قوقل للعقارات في السعودية: دليل المكاتب والمطورين",
@@ -1480,6 +1504,12 @@ export const articles = [
   },
   {
     slug: "cost-per-lead-saudi",
+    coverTitle: "كم تدفع\nللعميل المحتمل؟",
+    coverSubtitle: "احسبها من ربح البيع ونسبة الإغلاق",
+    coverStyle: "editorial-v2",
+    coverTheme: "cobalt",
+    coverIcon: "wallet",
+    coverRefreshed: "2026-12-20",
     title: "كم تدفع على الليد؟ كيف تحسب تكلفة العميل المحتمل المقبولة لنشاطك",
     seoTitle: "تكلفة العميل المحتمل (CPL) في السعودية: كيف تعرف إنها مقبولة",
     description:
