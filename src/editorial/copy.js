@@ -12,8 +12,8 @@ export const labels = {
     menu: "Open navigation",
     close: "Close",
     skip: "Skip to content",
-    location: "Independent specialist · Available internationally",
-    hero: "I help businesses turn paid media into a clearer path to growth. Focused campaigns. Reliable measurement. Continuous improvement.",
+    location: "Independent specialist · Saudi Arabia & GCC",
+    hero: "I manage Meta, Google and Snapchat Ads for clinics, stores and service businesses in Saudi Arabia and the GCC, and track every lead, booking and order.",
     workIntro:
       "Four more projects across Meta Ads and Google Ads. Each result comes with the screenshot behind it and the context that matters.",
     caseDetail: "Read the case",
@@ -57,10 +57,10 @@ export const labels = {
     ],
     budgets: [
       "Prefer to discuss",
-      "Under USD 1,000",
-      "USD 1,000 to 5,000",
-      "USD 5,000 to 15,000",
-      "USD 15,000+",
+      "Under SAR 4,000",
+      "SAR 4,000 to 20,000",
+      "SAR 20,000 to 55,000",
+      "SAR 55,000+",
     ],
     send: "Start the conversation",
     privacy:
@@ -92,8 +92,8 @@ export const labels = {
     menu: "افتح القائمة",
     close: "إغلاق",
     skip: "انتقل إلى المحتوى",
-    location: "متخصص مستقل · متاح للتعاون دوليًا",
-    hero: "أساعد الشركات والمتاجر على الوصول إلى العملاء المناسبين عبر حملات مدروسة، وقياس موثوق، وتحسين مستمر مبني على ما يحدث فعليًا.",
+    location: "متخصص مستقل · السعودية والخليج",
+    hero: "أدير إعلانات Meta وGoogle وسناب شات للعيادات والمتاجر وشركات الخدمات في السعودية والخليج، وأقيس كل عميل محتمل وحجز وطلب.",
     workIntro:
       "أربعة مشاريع أخرى على Meta Ads وGoogle Ads. كل نتيجة معها لقطة الشاشة التي تثبتها، والسياق الذي يشرحها.",
     caseDetail: "تفاصيل المشروع",
@@ -136,10 +136,10 @@ export const labels = {
     ],
     budgets: [
       "نناقشها لاحقًا",
-      "أقل من 1,000 دولار",
-      "من 1,000 إلى 5,000 دولار",
-      "من 5,000 إلى 15,000 دولار",
-      "15,000 دولار فأكثر",
+      "أقل من 4,000 ريال",
+      "من 4,000 إلى 20,000 ريال",
+      "من 20,000 إلى 55,000 ريال",
+      "55,000 ريال فأكثر",
     ],
     send: "ابدأ الحديث معي",
     privacy:

@@ -10,7 +10,7 @@ Times below use Saif's personal timezone, **Asia/Jerusalem**. Daily quotas use t
 
 | Task | Cloud automation ID | Schedule | Local equivalent |
 | ---- | ------------------- | -------- | ---------------- |
-| Writing | `Automation_795ca6b482e08191911e663e2f5d1116` | Daily 06:00 and 10:00, up to two articles per run and four/day | `automation`, paused after verified production |
+| Writing | `Automation_795ca6b482e08191911e663e2f5d1116` | Was daily 06:00 and 10:00 (four/day); since 20 Dec at most three deep pieces a week | `automation`, paused after verified production |
 | Existing covers | `Automation_6df7508373c8819196d0d5799c812baf` | Daily 12:00, up to five/day until legacy covers are complete | `automation-2`, paused after verified production |
 | Read-only audit | `Automation_66f09b406884819181eb7e6baac7269f` | Daily 14:30 | `0c53dd6a-011c-469b-bb38-d054c7ae531f`, paused after verified cloud probe |
 
@@ -26,7 +26,7 @@ Authenticated Search Console access remains separate. No indexing requests were 
 
 - Repository: d4202541-byte/saif-portfolio-preview. Publish to https://saif-growth.com/blog/. Read AGENTS.md if present and docs/growth-lab-topics.md before work.
 - Main, merged PRs, successful deployment Actions, and verified live URLs/assets determine completion. Read all four before resuming or counting work. Never merge PR #19.
-- ChatGPT writes at most four new articles per Saudi calendar day, in two batches of at most two. Aim to finish both batches when quality and distinct topics permit. A carried-over batch occupies a normal batch slot; it is not added on top of the daily cap.
+- Since 20 December 2026 (Saif's decision): ChatGPT writes at most three new deep pieces a week, each passing the value test in [growth-lab-topics.md](growth-lab-topics.md). The earlier four-a-day cap is retired. Missed days are never made up with extra pieces.
 - Existing-cover maintenance is separate: at most five per Saudi day across all authors. New article covers do not count as existing-cover refreshes.
 - Preserve Claude's writing lane and content. Cover maintenance may update only its six allowed cover fields and the matching assets. Do not touch Claude's article copy, SEO snippets, dates, slugs, or social tasks.
 - Saudi Arabia is the main market. Keep the editorial requirements and paused topics in the topic ledger. Do not invent metrics, client stories, search volumes, or X questions. The local numeric proof bank is not part of a fresh cloud checkout: write new articles without numeric case studies unless approved evidence is explicitly supplied.
