@@ -1552,6 +1552,12 @@ export const articles = [
   },
   {
     slug: "google-ads-education-saudi",
+    coverTitle: "إعلان الدورة\nكم شخص سجّل؟",
+    coverSubtitle: "وضّح السعر والموعد وتابع الدفع",
+    coverStyle: "editorial-v2",
+    coverTheme: "ink",
+    coverIcon: "clock",
+    coverRefreshed: "2026-12-21",
     title: "إعلانات قوقل للمعاهد ومراكز التدريب: كيف تجيب طالب يسجل مو بس يسأل",
     seoTitle: "إعلانات قوقل للمعاهد ومراكز التدريب في السعودية: دليل عملي",
     description:
@@ -1575,6 +1581,12 @@ export const articles = [
   },
   {
     slug: "meta-lead-forms-vs-whatsapp",
+    coverTitle: "نموذج ميتا\nأو واتساب؟",
+    coverSubtitle: "قارن جودة الطلبات وسرعة الرد",
+    coverStyle: "editorial-v2",
+    coverTheme: "cobalt",
+    coverIcon: "message",
+    coverRefreshed: "2026-12-21",
     title: "نموذج ليد في ميتا أو محادثة واتساب: وش الأنسب لنشاطك؟",
     seoTitle: "نماذج العملاء المحتملين في ميتا أو واتساب: أيهم أفضل؟",
     description:
@@ -1652,6 +1664,12 @@ export const articles = [
   },
   {
     slug: "static-vs-video-ads-saudi",
+    coverTitle: "صورة أو فيديو\nوش يناسب إعلانك؟",
+    coverSubtitle: "اختبر الفكرة قبل تكلفة التصوير",
+    coverStyle: "editorial-v2",
+    coverTheme: "paper",
+    coverIcon: "wallet",
+    coverRefreshed: "2026-12-21",
     title:
       "إعلان صورة ولا فيديو: أيهم أفضل لمتجري في السعودية والخليج على ميتا وتيك توك وسناب؟",
     seoTitle: "إعلان صورة ولا فيديو؟ أيهم أفضل لمتجرك في السعودية",
@@ -1724,6 +1742,12 @@ export const articles = [
   },
   {
     slug: "competitor-ads-research-saudi",
+    coverTitle: "إعلانات منافسك\nوش تلاحظ فيها؟",
+    coverSubtitle: "قارن العروض وبدايات المقاطع في مكتبة ميتا",
+    coverStyle: "editorial-v2",
+    coverTheme: "sand",
+    coverIcon: "page",
+    coverRefreshed: "2026-12-21",
     title:
       "كيف أشوف إعلانات المنافسين في السعودية والخليج وأحللها بالذكاء الاصطناعي في 15 دقيقة؟",
     seoTitle: "كيف أشوف إعلانات المنافسين في السعودية؟ مكتبة إعلانات ميتا",
@@ -1744,6 +1768,12 @@ export const articles = [
   },
   {
     slug: "ai-ugc-ads-gulf",
+    coverTitle: "إعلان بالذكاء الاصطناعي\nوين المخاطرة؟",
+    coverSubtitle: "اختبر النص وتجنّب التجارب الوهمية",
+    coverStyle: "editorial-v2",
+    coverTheme: "ink",
+    coverIcon: "message",
+    coverRefreshed: "2026-12-21",
     title:
       "هل إعلانات UGC بالذكاء الاصطناعي تنفع لمتجري في السعودية والخليج؟ وكيف أسويها بدون ما تبان مزيفة؟",
     seoTitle: "إعلانات UGC بالذكاء الاصطناعي لمتاجر السعودية: متى تنفع؟",
