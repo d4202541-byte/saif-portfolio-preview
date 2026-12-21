@@ -39,3 +39,6 @@ jobs:
       - name: Publish site
         id: deployment
         uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5
+      - name: Ping IndexNow (Bing) with sitemap URLs
+        continue-on-error: true
+        run: node scripts/indexnow-submit.mjs
