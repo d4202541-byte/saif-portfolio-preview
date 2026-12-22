@@ -1190,7 +1190,10 @@ function Footer({ l, lang }) {
           <a href={routePath(lang, "service", "google-ads")}>Google Ads</a>
           <a href={routePath(lang, "service", "snapchat-ads")}>Snapchat Ads</a>
           {lang === "ar" && (
-            <a href={routePath("ar", "city", "riyadh")}>تسويق في الرياض</a>
+            <>
+              <a href={routePath("ar", "city", "riyadh")}>تسويق في الرياض</a>
+              <a href={routePath("ar", "city", "jeddah")}>تسويق في جدة</a>
+            </>
           )}
           <a href={routePath(lang, "automation")}>
             {lang === "ar"

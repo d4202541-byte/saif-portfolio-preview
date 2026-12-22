@@ -345,7 +345,7 @@ function htmlFor(route) {
       url: origin + path,
       provider: { "@id": personId },
       areaServed: [
-        { "@type": "City", name: "Riyadh" },
+        { "@type": "City", name: city.cityName },
         { "@type": "Country", name: "Saudi Arabia" },
       ],
       availableLanguage: ["ar"],
@@ -663,7 +663,10 @@ if (!preview) {
       (p) =>
         `- [${p.name} (Arabic)](${origin}services/${p.slug}/): the ${p.name} service page in Arabic`,
     ),
-    `- [شركة تسويق إلكتروني في الرياض؟ (Arabic)](${origin}riyadh/): ${cityPages.riyadh.ar.description}`,
+    ...Object.entries(cityPages).map(
+      ([slug, { ar: c }]) =>
+        `- [${c.seoTitle} (Arabic)](${origin}${slug}/): ${c.description}`,
+    ),
     "",
     "## Growth Lab articles (Arabic)",
     `- [${blog.name}](${origin}blog/): ${blog.description}`,
