@@ -160,3 +160,4 @@ A topic outside your lane needs a claim row first. Never write a slug or topic a
 | product-questions-video-saudi | ChatGPT | live | 2026-12-20 |
 | drink-options-ads-saudi | ChatGPT | live | 2026-12-20 |
 | ramadan-2027-ads-budget-saudi | Claude | live | 2026-12-20 |
+| salla-zid-store-ads-guide-saudi | Claude | live | 2026-12-22 |

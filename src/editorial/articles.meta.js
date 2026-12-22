@@ -4696,6 +4696,32 @@ export const articles = [
     updated: "2026-12-20",
     readMinutes: 9,
   },
+  {
+    slug: "salla-zid-store-ads-guide-saudi",
+    coverStyle: "editorial-v2",
+    coverTheme: "ink",
+    coverIcon: "basket",
+    coverSubtitle: "من التتبع إلى الميزانية خطوة بخطوة",
+    title:
+      "كيف أعلن لمتجري على سلة أو زد في السعودية والخليج بدون ما أخسر؟ الدليل الكامل من التتبع إلى الميزانية وGoogle Shopping",
+    seoTitle:
+      "إعلانات متجر سلة أو زد في السعودية: الدليل الكامل من التتبع إلى الميزانية",
+    coverTitle: "متجرك على سلة أو زد؟\nأعلن بالترتيب الصح",
+    description:
+      "دليل كامل لإعلانات متاجر سلة وزد في السعودية والخليج: وش تجهز قبل أول ريال، كيف تحسب الميزانية وتكلفة الطلب المسموحة، من وين تبدأ بين Google وMeta، وكيف تتأكد إن ROAS حقيقي، مع مثال من متجر حقيقي وجدول متابعة أسبوعي.",
+    targetKeyword: "اعلانات متجر سلة",
+    secondaryKeywords: [
+      "اعلانات متجر زد",
+      "تسويق متجر سلة",
+      "اعلانات المتاجر الالكترونية في السعودية",
+    ],
+    category: "google-ads",
+    service: "google-ads",
+    cta: "whatsapp",
+    published: "2026-12-22",
+    updated: "2026-12-22",
+    readMinutes: 11,
+  },
 ].map((a) => ({
   ...a,
   cover: {
