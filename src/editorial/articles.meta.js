@@ -223,7 +223,7 @@ export const articles = [
   {
     slug: "ads-specialist-jeddah",
     title: "إدارة إعلانات Google وMeta للشركات والمتاجر في جدة",
-    seoTitle: "مسوق إعلانات Google وMeta في جدة | سيف الشرفا",
+    seoTitle: "مسوق إعلانات Google وMeta في جدة",
     description:
       "حملات Google وMeta لشركات ومتاجر جدة: التخطيط حول المواسم، والاستهداف داخل جدة ومكة، وقياس طلبات واتساب، ونتائج موثقة من حسابات سعودية، مع طريقة العمل عن بُعد.",
     targetKeyword: "مسوق إعلانات في جدة",
