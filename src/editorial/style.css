@@ -1123,7 +1123,8 @@ em {
 }
 .footer-bottom > div {
   display: flex;
-  gap: 18px;
+  flex-wrap: wrap;
+  gap: 8px 18px;
 }
 .floating-whatsapp {
   position: fixed;
