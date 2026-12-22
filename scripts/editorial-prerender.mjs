@@ -8,6 +8,7 @@ import {
   articleData,
   automation,
   servicePages,
+  cityPages,
 } from "../.ssr/entry-server.js";
 const base = process.env.VITE_BASE_PATH || "/";
 const template = fs.readFileSync("dist/index.html", "utf8");
@@ -64,6 +65,16 @@ for (const lang of ["ar", "en"]) {
       platform,
     });
 }
+for (const slug of Object.keys(cityPages))
+  routes.push({
+    lang: "ar",
+    page: "city",
+    slug,
+    path: slug + "/",
+    local: slug + "/",
+    arOnly: true,
+    city: cityPages[slug].ar,
+  });
 routes.push({ lang: "ar", page: "blog", path: "blog/", arOnly: true });
 for (const category of categories)
   routes.push({
@@ -131,7 +142,16 @@ const seo = {
   },
 };
 function htmlFor(route) {
-  const { lang, page, path, local = "", platform, article, category } = route;
+  const {
+    lang,
+    page,
+    path,
+    local = "",
+    platform,
+    article,
+    category,
+    city,
+  } = route;
   const data = article ? articleData(article.slug) : null;
   const ar = lang === "ar";
   // Keep the title tag within ~65 characters so Google shows it whole: the
@@ -149,18 +169,21 @@ function htmlFor(route) {
         ? `${blog.name}: أدلة إعلانات Google وMeta والقياس | سيف الشرفا`
         : platform
           ? seo[lang][platform.slug]
-          : page === "notfound"
-            ? ar
-              ? "الصفحة غير موجودة | سيف الشرفا"
-              : "Page not found | Saif Shorfa"
-            : seo[lang][page][0];
+          : city
+            ? withBrand(city.seoTitle.replace(brandSuffix, ""))
+            : page === "notfound"
+              ? ar
+                ? "الصفحة غير موجودة | سيف الشرفا"
+                : "Page not found | Saif Shorfa"
+              : seo[lang][page][0];
   const description = article
     ? article.description
     : category
       ? category.intro
       : page === "blog"
         ? blog.description
-        : platform?.[lang].description ||
+        : city?.description ||
+          platform?.[lang].description ||
           (seo[lang][page] || seo[lang].home)[1];
   let html = template
     .replace("<!--app-->", render(lang, page, route.slug || "", base))
@@ -311,6 +334,23 @@ function htmlFor(route) {
       availableLanguage: ["ar", "en"],
     });
     graph.push(faqPage(copy.faqs));
+  }
+  if (city) {
+    graph.push({
+      "@type": "Service",
+      "@id": origin + path + "#service",
+      name: city.h1,
+      serviceType: "Digital marketing and paid advertising management",
+      description,
+      url: origin + path,
+      provider: { "@id": personId },
+      areaServed: [
+        { "@type": "City", name: "Riyadh" },
+        { "@type": "Country", name: "Saudi Arabia" },
+      ],
+      availableLanguage: ["ar"],
+    });
+    graph.push(faqPage(city.faqs));
   }
   if (page === "services") {
     const copy = servicePages.hub[lang];
@@ -623,6 +663,7 @@ if (!preview) {
       (p) =>
         `- [${p.name} (Arabic)](${origin}services/${p.slug}/): the ${p.name} service page in Arabic`,
     ),
+    `- [شركة تسويق إلكتروني في الرياض؟ (Arabic)](${origin}riyadh/): ${cityPages.riyadh.ar.description}`,
     "",
     "## Growth Lab articles (Arabic)",
     `- [${blog.name}](${origin}blog/): ${blog.description}`,

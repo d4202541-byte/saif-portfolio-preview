@@ -11,6 +11,7 @@ import {
 import { AutomationPage } from "./Automation.jsx";
 import {
   aboutDetails,
+  cityPages,
   consultation,
   servicePages,
   serviceMenu,
@@ -172,7 +173,7 @@ function Header({ lang, page, serviceSlug, l }) {
             className="language-link"
             href={routePath(
               lang === "en" ? "ar" : "en",
-              ["notfound", "blog", "article", "category"].includes(page)
+              ["notfound", "blog", "article", "category", "city"].includes(page)
                 ? "home"
                 : page,
               serviceSlug,
@@ -1188,6 +1189,9 @@ function Footer({ l, lang }) {
           <a href={routePath(lang, "service", "meta-ads")}>Meta Ads</a>
           <a href={routePath(lang, "service", "google-ads")}>Google Ads</a>
           <a href={routePath(lang, "service", "snapchat-ads")}>Snapchat Ads</a>
+          {lang === "ar" && (
+            <a href={routePath("ar", "city", "riyadh")}>تسويق في الرياض</a>
+          )}
           <a href={routePath(lang, "automation")}>
             {lang === "ar"
               ? "أتمتة التسويق بالذكاء الاصطناعي"
@@ -1202,6 +1206,38 @@ function Footer({ l, lang }) {
         </div>
       </div>
     </footer>
+  );
+}
+function CityDetail({ slug, lang, l }) {
+  const copy = cityPages[slug][lang];
+  return (
+    <>
+      <section className="service-hero container">
+        <a className="text-link breadcrumb" href={routePath(lang)}>
+          {l.home}
+          <Arrow />
+        </a>
+        <div className="service-brand">
+          <p className="eyebrow">{copy.eyebrow}</p>
+        </div>
+        <h1>{copy.h1}</h1>
+        <p className="service-tagline">{copy.tagline}</p>
+        <div className="service-lead">
+          <p>{copy.intro}</p>
+          <Button href="#contact">{l.serviceCTA}</Button>
+        </div>
+      </section>
+      <ServiceLongform copy={copy} lang={lang} />
+      <section className="related-service container">
+        <p className="eyebrow">{l.related}</p>
+        {platforms.map((item) => (
+          <a key={item.slug} href={routePath(lang, "service", item.slug)}>
+            {item.name}
+            <Arrow diagonal />
+          </a>
+        ))}
+      </section>
+    </>
   );
 }
 function ServiceDetail({ platform: p, lang, l }) {
@@ -1501,6 +1537,7 @@ export default function Portfolio({
   const missing =
     page === "notfound" ||
     (page === "service" && !platform) ||
+    (page === "city" && !cityPages[serviceSlug]?.[lang]) ||
     (page === "article" && !article) ||
     (page === "category" && !categoryBySlug[serviceSlug]);
   return (
@@ -1555,6 +1592,8 @@ export default function Portfolio({
             <ServiceLongform copy={servicePages.hub[lang]} lang={lang} />
             <ArticleTeasers lang={lang} title={"أحدث الأدلة من " + blog.name} />
           </>
+        ) : page === "city" && !missing ? (
+          <CityDetail slug={serviceSlug} lang={lang} l={l} />
         ) : !missing ? (
           <>
             <ServiceDetail {...{ platform, lang, l }} />
