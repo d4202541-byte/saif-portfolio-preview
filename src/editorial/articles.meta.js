@@ -1532,6 +1532,12 @@ export const articles = [
   },
   {
     slug: "black-friday-results-review",
+    coverTitle: "بعد البلاك فرايدي\nوش ربحت فعلاً؟",
+    coverSubtitle: "راجع الهامش قبل زيادة الميزانية",
+    coverStyle: "editorial-v2",
+    coverTheme: "ink",
+    coverIcon: "basket",
+    coverRefreshed: "2026-12-22",
     title: "البلاك فرايدي خلص: 5 أسئلة تسألها لأرقامك قبل ما تحكم وش نجح",
     seoTitle: "تقييم نتائج البلاك فرايدي لمتجرك: 5 أسئلة قبل ما تحكم",
     description:
@@ -1823,6 +1829,12 @@ export const articles = [
   },
   {
     slug: "google-vs-meta-ads-saudi",
+    coverTitle: "جوجل أو ميتا؟\nوين تحط ميزانيتك؟",
+    coverSubtitle: "فرّق بين البحث عنك واكتشافك",
+    coverStyle: "editorial-v2",
+    coverTheme: "cobalt",
+    coverIcon: "wallet",
+    coverRefreshed: "2026-12-22",
     title:
       "إعلانات جوجل ولا ميتا: أيهم أفضل لمتجري أو عيادتي في السعودية والخليج؟ وكيف أقسم الميزانية بينهم",
     seoTitle: "إعلانات جوجل أو ميتا: أيهم أفضل لمتجرك في السعودية؟",
@@ -1843,6 +1855,12 @@ export const articles = [
   },
   {
     slug: "meta-ad-account-disabled-saudi",
+    coverTitle: "حساب ميتا مقفل؟\nوش تراجع أول؟",
+    coverSubtitle: "افحص الدفع والدخول قبل الاعتراض",
+    coverStyle: "editorial-v2",
+    coverTheme: "sand",
+    coverIcon: "page",
+    coverRefreshed: "2026-12-22",
     title:
       "ليش انقفل حساب إعلانات ميتا عندي في السعودية والخليج؟ وكيف أرجعه وأحمي حسابي الجاي",
     seoTitle: "حساب إعلانات ميتا انقفل؟ الأسباب وطريقة الاستئناف",
@@ -1889,6 +1907,12 @@ export const articles = [
   },
   {
     slug: "snapchat-vs-tiktok-ads-saudi",
+    coverTitle: "سناب أو تيك توك؟\nوش يناسب متجرك؟",
+    coverSubtitle: "اختر حسب جمهورك وطريقة العرض",
+    coverStyle: "editorial-v2",
+    coverTheme: "paper",
+    coverIcon: "message",
+    coverRefreshed: "2026-12-22",
     title:
       "إعلانات سناب شات ولا تيك توك: أيهم أفضل لمتجري في السعودية والخليج؟ ومتى أختار كل وحدة",
     seoTitle: "سناب شات أو تيك توك: أي منصة إعلانات أفضل لمتجرك؟",
@@ -1909,6 +1933,12 @@ export const articles = [
   },
   {
     slug: "ad-creative-fatigue-saudi",
+    coverTitle: "إعلانك تعب؟\nمتى تغيّره؟",
+    coverSubtitle: "راقب التكرار والنقر وتكلفة الطلب",
+    coverStyle: "editorial-v2",
+    coverTheme: "ink",
+    coverIcon: "clock",
+    coverRefreshed: "2026-12-22",
     title:
       "متى أغير إعلاناتي؟ كيف أعرف إن الإعلان تعب في ميتا وتيك توك لمتجري في السعودية والخليج",
     seoTitle: "متى تغير إعلانك؟ علامات تعب الإعلان (Creative Fatigue)",
