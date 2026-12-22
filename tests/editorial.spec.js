@@ -15,7 +15,7 @@ for (const lang of ["en", "ar"])
       await page.evaluate(() => document.fonts.ready);
       await expect(page.locator("h1")).toHaveCount(1);
       await expect(page.locator("h1")).toContainText(
-        lang === "ar" ? "سيف" : "Meet Saif",
+        lang === "ar" ? "سيف" : "Saif Shorfa",
       );
       expect(
         await page.evaluate(

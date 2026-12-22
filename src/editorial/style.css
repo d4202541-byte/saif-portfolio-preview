@@ -80,7 +80,8 @@ p {
   line-height: 1.7;
 }
 h1,
-h2 {
+h2,
+.hero-title {
   font-family: var(--display);
   font-weight: 500;
   letter-spacing: -0.055em;
@@ -276,7 +277,7 @@ em {
   font-size: 11px;
   margin-bottom: 30px;
 }
-.hero h1 {
+.hero .hero-title {
   font-size: clamp(112px, 13.1vw, 206px);
   line-height: 0.95;
   letter-spacing: -0.065em;
@@ -1278,7 +1279,7 @@ em {
 [dir="rtl"] .section-label {
   letter-spacing: 0;
 }
-[dir="rtl"] .hero h1 {
+[dir="rtl"] .hero .hero-title {
   font-size: clamp(85px, 9.8vw, 154px);
   white-space: normal;
   max-width: 72%;
@@ -1371,7 +1372,7 @@ em {
     min-height: 740px;
     padding-top: 85px;
   }
-  .hero h1 {
+  .hero .hero-title {
     font-size: 14vw;
   }
   .hero-portrait {
@@ -1423,7 +1424,7 @@ em {
   .header-inner {
     height: 80px;
   }
-  [dir="rtl"] .hero h1 {
+  [dir="rtl"] .hero .hero-title {
     font-size: 10.7vw;
     max-width: 65%;
   }
@@ -1538,7 +1539,7 @@ em {
   [dir="rtl"] .hero-description {
     max-width: 350px;
   }
-  [dir="rtl"] .hero h1 {
+  [dir="rtl"] .hero .hero-title {
     max-width: 67%;
   }
   [dir="rtl"] .contact-copy h2 {
@@ -1627,7 +1628,7 @@ em {
     letter-spacing: 0.17em;
     margin-bottom: 24px;
   }
-  .hero h1 {
+  .hero .hero-title {
     font-size: clamp(78px, 18vw, 138px);
     margin-inline-start: -3px;
     white-space: nowrap;
@@ -1947,7 +1948,7 @@ em {
   .related-service > a {
     font-size: 30px;
   }
-  [dir="rtl"] .hero h1 {
+  [dir="rtl"] .hero .hero-title {
     font-size: clamp(61px, 13.6vw, 99px);
     max-width: none;
     line-height: 1.25;
@@ -1988,7 +1989,7 @@ em {
   :root {
     --gutter: 16px;
   }
-  .hero h1 {
+  .hero .hero-title {
     font-size: 18vw;
   }
   .hero-buttons {
@@ -2022,7 +2023,7 @@ em {
   .section-heading :is(h1, h2) {
     font-size: 43px;
   }
-  [dir="rtl"] .hero h1 {
+  [dir="rtl"] .hero .hero-title {
     font-size: 14vw;
   }
 }
@@ -2506,7 +2507,7 @@ em {
 }
 
 /* SEO audit (Dec 2026): keyword H1s and long-form service pages */
-.hero h1 .hero-kicker {
+.hero .hero-title .hero-kicker {
   display: block;
   font-family: Manrope, Arial, sans-serif;
   font-size: 11px;
@@ -2516,14 +2517,19 @@ em {
   margin: 0 0 30px;
   max-width: 720px;
 }
-[dir="rtl"] .hero h1 .hero-kicker {
+[dir="rtl"] .hero .hero-title .hero-kicker {
   text-transform: none;
   font-family: inherit;
   font-size: 13px;
   letter-spacing: 0;
 }
-.hero h1 .hero-name {
+.hero .hero-title .hero-name {
   display: block;
+}
+.hero .hero-title h1 {
+  margin: 0;
+  font: inherit;
+  letter-spacing: inherit;
 }
 .service-tagline {
   font-family: var(--display);
