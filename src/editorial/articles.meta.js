@@ -4734,6 +4734,35 @@ export const articles = [
 
 export const articleSlugs = articles.map((a) => a.slug);
 
+// Hidden from search (Dec 23 2026, SEO report): store-operations topics whose
+// readers are shoppers or store staff, not people hiring a marketer. The pages
+// stay live and linked on the blog but get noindex and leave the sitemap,
+// RSS and llms.txt. Review after 3 months: delete any that still get nothing.
+export const hiddenFromSearch = new Set([
+  "gift-card-ads-saudi",
+  "name-printing-ads-saudi",
+  "free-item-offer-ads-saudi",
+  "coupon-cap-ads-saudi",
+  "wishlist-product-ads-saudi",
+  "loyalty-redemption-ads-saudi",
+  "volumetric-shipping-offer-saudi",
+  "drink-options-ads-saudi",
+  "product-questions-video-saudi",
+  "category-filter-ads-saudi",
+  "fast-checkout-ads-saudi",
+  "custom-bundle-ads-saudi",
+  "digital-download-ads-saudi",
+  "product-comparison-ads-saudi",
+  "gift-recipient-address-ads-saudi",
+  "reorder-reminder-saudi",
+  "cashback-ads-saudi",
+  "custom-service-quote-ads-saudi",
+  "abaya-store-size-chart",
+  "clothing-store-returns-rate",
+  "salon-or-online-store-test-demand",
+  "losing-restaurant-branch",
+]);
+
 export function formatDate(iso) {
   const [y, m, d] = iso.split("-").map(Number);
   const months = [

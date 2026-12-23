@@ -9,6 +9,7 @@ import {
   automation,
   servicePages,
   cityPages,
+  hiddenFromSearch,
 } from "../.ssr/entry-server.js";
 const base = process.env.VITE_BASE_PATH || "/";
 const template = fs.readFileSync("dist/index.html", "utf8");
@@ -39,6 +40,10 @@ const escape = (value) =>
     .replaceAll('"', "&quot;")
     .replaceAll("<", "&lt;")
     .replaceAll(">", "&gt;");
+// Articles hidden from search stay live but get noindex and leave the
+// sitemap, RSS and llms.txt (see hiddenFromSearch in articles.meta.js).
+const hidden = (route) => route.article && hiddenFromSearch.has(route.slug);
+const listed = articles.filter((a) => !hiddenFromSearch.has(a.slug));
 // Arabic is the default language at the site root; English lives under /en/.
 const prefixFor = (lang) => (lang === "en" ? "en/" : "");
 const routes = [];
@@ -535,7 +540,9 @@ function htmlFor(route) {
     "</head>",
     preview || page === "notfound"
       ? '<meta name="robots" content="noindex, nofollow" /></head>'
-      : '<meta name="robots" content="index, follow, max-image-preview:large" /></head>',
+      : hidden(route)
+        ? '<meta name="robots" content="noindex, follow" /></head>'
+        : '<meta name="robots" content="index, follow, max-image-preview:large" /></head>',
   );
   if (page === "blog" || category || article)
     html = html.replace(
@@ -596,6 +603,7 @@ else
     "dist/sitemap.xml",
     '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n' +
       routes
+        .filter((r) => !hidden(r))
         .map((r) => {
           const en = origin + "en/" + (r.local || "");
           const ar = origin + (r.local || "");
@@ -631,7 +639,7 @@ if (!preview) {
     `<description>${escape(blog.description)}</description>`,
     "<language>ar</language>",
     `<atom:link href="${origin}blog/rss.xml" rel="self" type="application/rss+xml" />`,
-    ...articles.map(
+    ...listed.map(
       (a) =>
         `<item><title>${escape(a.title)}</title><link>${origin}blog/${a.slug}/</link><guid>${origin}blog/${a.slug}/</guid><pubDate>${new Date(a.published + "T09:00:00+03:00").toUTCString()}</pubDate><description>${escape(a.description)}</description></item>`,
     ),
@@ -673,7 +681,7 @@ if (!preview) {
     ...categories.map(
       (c) => `- [${c.title}](${origin}blog/category/${c.slug}/): ${c.intro}`,
     ),
-    ...articles.map(
+    ...listed.map(
       (a) => `- [${a.title}](${origin}blog/${a.slug}/): ${a.description}`,
     ),
     "",
