@@ -66,6 +66,13 @@ export function articleHtml(slug, base = "/") {
     ? { slug: automationSlug, name: "فريق التسويق بالذكاء الاصطناعي" }
     : platforms.find((p) => p.slug === article.service);
   const servicePath = base + "services/" + service.slug + "/";
+  // Vary the author-box anchor by service instead of one repeated phrase.
+  const serviceAnchor =
+    {
+      "meta-ads": "إدارة إعلانات فيسبوك وإنستغرام",
+      "google-ads": "إدارة إعلانات جوجل",
+      "snapchat-ads": "إدارة إعلانات سناب شات",
+    }[service.slug] || service.name;
   const cta = ai
     ? `
 <aside class="article-cta">
@@ -135,7 +142,7 @@ ${
   <div>
     <p class="article-author-name"><a href="${base}about/">${esc(blog.author)}</a></p>
     <p>${esc(blog.authorRole)} مستقل. أدير حملات المتاجر والعيادات والشركات وأتحقق من قياسها، في السعودية والخليج، بالعربية والإنجليزية.</p>
-    <p class="article-author-links"><a class="text-link" href="${base}about/">المزيد عن سيف</a> · <a class="text-link" href="${base}services/">خدمات إدارة الإعلانات</a></p>
+    <p class="article-author-links"><a class="text-link" href="${base}about/">المزيد عن سيف</a> · <a class="text-link" href="${servicePath}">${esc(serviceAnchor)}</a></p>
   </div>
 </aside>
 <div class="article-final-cta">

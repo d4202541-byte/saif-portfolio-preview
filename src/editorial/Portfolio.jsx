@@ -266,12 +266,14 @@ function Hero({ c, l, lang }) {
     >
       <FloatingGrid />
       <div className="hero-copy">
-        <h1 id="hero-heading">
-          <span className="eyebrow hero-kicker">
-            {lang === "en"
-              ? "Saif Shorfa · Meta Ads & Google Ads management in Saudi Arabia & the GCC"
-              : "سيف الشرفا · إدارة إعلانات Meta وGoogle في السعودية والخليج"}
-          </span>{" "}
+        <div className="hero-title">
+          <h1 id="hero-heading">
+            <span className="eyebrow hero-kicker">
+              {lang === "en"
+                ? "Saif Shorfa · Freelance Google, Meta & Snapchat Ads manager in Saudi Arabia & the GCC"
+                : "سيف الشرفا · مسوق إلكتروني مستقل لإدارة إعلانات Google وMeta وسناب في السعودية"}
+            </span>
+          </h1>{" "}
           <span className="hero-name">
             {lang === "en" ? (
               <>
@@ -283,7 +285,7 @@ function Hero({ c, l, lang }) {
               </>
             )}
           </span>
-        </h1>
+        </div>
         <p className="hero-role">
           <span dir="ltr">Meta Ads</span>
           <span className="role-dot">·</span>
