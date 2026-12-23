@@ -49,8 +49,12 @@ export function resolveRoute(pathname) {
     segments.length === 2
   )
     return { lang, page: "automation", serviceSlug: "" };
-  if (lang === "ar" && segments[0] === "riyadh" && segments.length === 1)
-    return { lang, page: "city", serviceSlug: "riyadh" };
+  if (
+    lang === "ar" &&
+    ["riyadh", "jeddah"].includes(segments[0]) &&
+    segments.length === 1
+  )
+    return { lang, page: "city", serviceSlug: segments[0] };
   if (segments[0] === "about" && segments.length === 1)
     return { lang, page: "about", serviceSlug: "" };
   if (
