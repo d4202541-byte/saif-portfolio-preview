@@ -190,7 +190,8 @@ test("Growth Lab index and articles render, hydrate and pass axe", async ({
       expect(html).toContain('class="article-body"');
       expect(html).toContain('"@type":"FAQPage"');
       expect(html).toContain('class="article-summary"');
-      expect(html).toContain("max-image-preview:large");
+      // Articles in hiddenFromSearch stay listed but are noindex.
+      expect(html).toMatch(/max-image-preview:large|noindex, follow/);
       await page.goto(href);
       await expect(page.locator("h1")).toHaveCount(1);
       await expect(page.locator(".article-body h2").first()).toBeVisible();

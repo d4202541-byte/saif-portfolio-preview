@@ -13,7 +13,12 @@ export function render(lang, page = "home", serviceSlug = "", base = "/") {
 }
 
 export { platforms } from "./editorial/copy.js";
-export { articles, blog, categories } from "./editorial/articles.meta.js";
+export {
+  articles,
+  blog,
+  categories,
+  hiddenFromSearch,
+} from "./editorial/articles.meta.js";
 export { articleData } from "./editorial/article-html.js";
 export { automation } from "./editorial/automation.js";
 export { servicePages, cityPages } from "./editorial/services-content.js";
