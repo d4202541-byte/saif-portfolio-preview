@@ -43,6 +43,11 @@ A topic outside your lane needs a claim row first. Never write a slug or topic a
 - Title = long question naming the GCC market; every H2 a question with a 40–60 word direct answer; 8 FAQs; 2+ internal links to live slugs.
 - No invented help-center URLs.
 
+## Hidden and merged articles (December 2026)
+
+- 23 Dec: 22 store-operations articles are `noindex` (list: `hiddenFromSearch` in `src/editorial/articles.meta.js`). Do not write new articles on those store-operations topics.
+- 24 Dec: 13 articles were merged into a stronger article on the same question (list: `mergedInto` in the same file). Their URLs redirect. Before claiming a topic, check it is not already covered by one of the target articles, and link to the target, never to a merged slug.
+
 ## Claims
 
 | Slug | Writer | Status | Date |

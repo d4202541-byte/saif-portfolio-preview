@@ -46,6 +46,25 @@ export const categoryBySlug = Object.fromEntries(
   categories.map((c) => [c.slug, c]),
 );
 
+// Articles merged into a stronger article on the same question (Dec 24 2026,
+// SEO report 2.2). Old URL -> article that replaces it. The prerender writes
+// a redirect page at each old URL.
+export const mergedInto = {
+  "hire-media-buyer-saudi": "best-marketing-services-saudi-2027",
+  "digital-marketing-saudi-start": "best-marketing-services-saudi-2027",
+  "ramadan-ads-prep-saudi": "ramadan-2027-ads-budget-saudi",
+  "whatsapp-abandoned-cart-recovery-saudi": "abandoned-cart-shipping-salla",
+  "youtube-ads-stores-saudi": "youtube-ads-saudi",
+  "youtube-ads-clinics-saudi": "youtube-ads-saudi",
+  "static-ad-mistakes-saudi": "static-ad-formats-gulf",
+  "whatsapp-ads-no-orders": "whatsapp-ads-saudi-guide",
+  "hearing-center-ads-saudi": "clinic-marketing-saudi",
+  "medical-lab-ads-saudi": "clinic-marketing-saudi",
+  "pediatric-clinic-ads-saudi": "clinic-marketing-saudi",
+  "eye-clinic-lasik-ads-saudi": "clinic-marketing-saudi",
+  "day-surgery-center-ads-saudi": "clinic-marketing-saudi",
+};
+
 export const articles = [
   {
     slug: "google-ads-vs-salla-sales",
@@ -4218,7 +4237,7 @@ export const articles = [
     service: "google-ads",
     cta: "whatsapp",
     published: "2026-12-16",
-    updated: "2026-12-16",
+    updated: "2026-12-24",
     readMinutes: 8,
   },
   {
@@ -4722,15 +4741,19 @@ export const articles = [
     updated: "2026-12-22",
     readMinutes: 11,
   },
-].map((a) => ({
-  ...a,
-  cover: {
-    src: `blog/covers/${a.slug}.webp`,
-    width: 1200,
-    height: 630,
-    alt: `غلاف مقال «${a.title}» من مختبر النمو، بقلم سيف الشرفا`,
-  },
-}));
+]
+  .map((a) => ({
+    ...a,
+    cover: {
+      src: `blog/covers/${a.slug}.webp`,
+      width: 1200,
+      height: 630,
+      alt: `غلاف مقال «${a.title}» من مختبر النمو، بقلم سيف الشرفا`,
+    },
+  }))
+  // Merged articles are not pages any more: their URLs redirect to the
+  // article that now answers the same question (see mergedInto below).
+  .filter((a) => !mergedInto[a.slug]);
 
 export const articleSlugs = articles.map((a) => a.slug);
 

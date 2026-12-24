@@ -9,7 +9,9 @@ import {
   automation,
   servicePages,
   cityPages,
+  workPage,
   hiddenFromSearch,
+  mergedInto,
 } from "../.ssr/entry-server.js";
 const base = process.env.VITE_BASE_PATH || "/";
 const template = fs.readFileSync("dist/index.html", "utf8");
@@ -53,6 +55,7 @@ for (const lang of ["ar", "en"]) {
     { lang, page: "home", path: prefix, local: "" },
     { lang, page: "services", path: prefix + "services/", local: "services/" },
     { lang, page: "about", path: prefix + "about/", local: "about/" },
+    { lang, page: "work", path: prefix + "work/", local: "work/" },
     {
       lang,
       page: "automation",
@@ -176,11 +179,13 @@ function htmlFor(route) {
           ? seo[lang][platform.slug]
           : city
             ? withBrand(city.seoTitle.replace(brandSuffix, ""))
-            : page === "notfound"
-              ? ar
-                ? "الصفحة غير موجودة | سيف الشرفا"
-                : "Page not found | Saif Shorfa"
-              : seo[lang][page][0];
+            : page === "work"
+              ? withBrand(workPage[lang].seoTitle)
+              : page === "notfound"
+                ? ar
+                  ? "الصفحة غير موجودة | سيف الشرفا"
+                  : "Page not found | Saif Shorfa"
+                : seo[lang][page][0];
   const description = article
     ? article.description
     : category
@@ -188,6 +193,7 @@ function htmlFor(route) {
       : page === "blog"
         ? blog.description
         : city?.description ||
+          (page === "work" && workPage[lang].description) ||
           platform?.[lang].description ||
           (seo[lang][page] || seo[lang].home)[1];
   let html = template
@@ -566,14 +572,17 @@ const legacy = [
   "services/",
   ...platforms.map((p) => "services/" + p.slug + "/"),
 ];
-for (const local of legacy) {
-  const target = origin + local;
-  fs.mkdirSync("dist/ar/" + local, { recursive: true });
+// Merged articles: their old URLs redirect to the article that replaced them.
+for (const [from, to] of Object.entries(mergedInto))
+  legacyRedirect("blog/" + from + "/", origin + "blog/" + to + "/");
+function legacyRedirect(path, target) {
+  fs.mkdirSync("dist/" + path, { recursive: true });
   fs.writeFileSync(
-    "dist/ar/" + local + "index.html",
+    "dist/" + path + "index.html",
     `<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8" /><title>تم نقل الصفحة</title><link rel="canonical" href="${target}" /><meta http-equiv="refresh" content="0; url=${target}" /><script>location.replace(${JSON.stringify(target)} + location.hash)</script></head><body><p>تم نقل هذه الصفحة إلى <a href="${target}">${target}</a>.</p></body></html>\n`,
   );
 }
+for (const local of legacy) legacyRedirect("ar/" + local, origin + local);
 fs.writeFileSync(
   "dist/robots.txt",
   preview
@@ -661,6 +670,8 @@ if (!preview) {
     `- [Home (English)](${origin}en/): the same site in English`,
     `- [About Saif Shorfa](${origin}en/about/): who writes the articles and runs the campaigns`,
     `- [About Saif Shorfa (Arabic)](${origin}about/): the same page in Arabic`,
+    `- [Case studies](${origin}en/work/): ${workPage.en.description}`,
+    `- [Case studies (Arabic)](${origin}work/): the same page in Arabic`,
     `- [Services (English)](${origin}en/services/): Meta Ads and Google Ads management for KSA and GCC`,
     `- [Services (Arabic)](${origin}services/): the same page in Arabic`,
     ...platforms.map(

@@ -3128,3 +3128,28 @@ em {
     gap: 22px;
   }
 }
+
+/* Case studies page (/work/) */
+.work-page {
+  display: grid;
+  gap: 56px;
+  padding-bottom: 96px;
+}
+.work-case {
+  display: grid;
+  gap: 14px;
+  max-width: 900px;
+  padding-top: 40px;
+  border-top: 1px solid var(--line);
+}
+.work-case h2,
+.work-case h3 {
+  font-size: clamp(26px, 3vw, 40px);
+}
+.work-case h4 {
+  margin: 10px 0 0;
+  font-size: 15px;
+}
+.work-page-subtitle {
+  font-size: clamp(30px, 4vw, 54px);
+}

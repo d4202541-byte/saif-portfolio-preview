@@ -786,6 +786,44 @@ export const cityPages = {
   jeddah: { ar: jeddahAr },
 };
 
+// The case studies page (/work/ and /en/work/). Case data comes from
+// portfolio.*.json (work.cases and results.items); this is the page copy.
+export const workPage = {
+  ar: {
+    seoTitle: "نتائج ودراسات حالة إعلانات Google وMeta في السعودية",
+    description:
+      "دراسات حالة من حسابات إعلانية سعودية: عيادة وصلت 814 تحويلًا بـ7.26 ريال، ومتجر سلة سجل 234 طلبًا في 30 يومًا، و602 محادثة واتساب لعيادة. كل رقم بلقطة من الحساب وفترته.",
+    eyebrow: "الأعمال · دراسات حالة",
+    h1: "نتائج ودراسات حالة من حسابات إعلانية سعودية",
+    intro:
+      "كل دراسة هنا فيها القطاع، والمشكلة، وش سويت، والرقم مع فترته، ولقطة من داخل الحساب. أسماء العملاء مخفية. الأرقام هي اللي سجلتها المنصة أو لوحة المتجر، ومكتوب تحت كل رقم وش يعني بالضبط.",
+    clinicEyebrow: "Google Ads · عيادة · السعودية",
+    clinicTitle: "عيادة جلدية وأسنان: من 464 إلى 814 تحويلًا مع رفع الميزانية",
+    clinicIntro:
+      "بدأنا بحملات بحث مركزة على الخدمات الأكثر طلبًا، وبعد ما ثبتت تكلفة التحويل رفعنا الميزانية تدريجيًا. التكلفة ارتفعت من 4.03 إلى 7.26 ريال للتحويل، لكن عدد التحويلات تضاعف تقريبًا، وهذا المتوقع لما توسع الحملة لجمهور أوسع.",
+    clinicRead: "اقرأ دراسة الحالة كاملة",
+    clinicArticle: "clinic-google-ads-case-study",
+    casesTitle: "دراسات حالة أخرى",
+  },
+  en: {
+    seoTitle: "Google & Meta Ads case studies from Saudi accounts",
+    description:
+      "Case studies from Saudi ad accounts: a clinic reaching 814 conversions at SAR 7.26, a Salla store with 234 orders in 30 days, and 602 WhatsApp conversations for a clinic. Every number has a screenshot and its period.",
+    eyebrow: "Work · Case studies",
+    h1: "Results and case studies from Saudi ad accounts",
+    intro:
+      "Each case shows the sector, the problem, what I did, the number with its period, and a screenshot from inside the account. Client names are hidden. Numbers are what the ad platform or store dashboard recorded, and each one says exactly what it counts.",
+    clinicEyebrow: "Google Ads · Clinic · Saudi Arabia",
+    clinicTitle:
+      "Skin & dental clinic: from 464 to 814 conversions as budget grew",
+    clinicIntro:
+      "We started with search campaigns focused on the most requested services, then raised the budget step by step once cost per conversion held. Cost rose from SAR 4.03 to SAR 7.26 per conversion while conversions almost doubled, which is what you expect when a campaign reaches a wider audience.",
+    clinicRead: "",
+    clinicArticle: "",
+    casesTitle: "More case studies",
+  },
+};
+
 // Extra facts for the About page (experience, credentials, profiles).
 // Numbers here were confirmed by Saif (Nov 2026).
 export const aboutDetails = {
