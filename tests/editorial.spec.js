@@ -63,7 +63,10 @@ test("mobile navigation, language route and dialog keyboard flow", async ({
     .locator("#navigation")
     .getByText("Selected work", { exact: true })
     .click();
-  await expect(toggle).toHaveAttribute("aria-expanded", "false");
+  // "Selected work" opens the case studies page; the dialog lives on home.
+  await expect(page).toHaveURL(/\/en\/work\/$/);
+  await expect(page.locator("h1")).toContainText("case studies");
+  await page.goto("/en/#work");
   const opener = page.getByRole("button", { name: "Read the case" }).first();
   await opener.click();
   await expect(page.locator("dialog.case-dialog")).toBeVisible();

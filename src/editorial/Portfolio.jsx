@@ -13,6 +13,7 @@ import {
   aboutDetails,
   cityPages,
   consultation,
+  workPage,
   servicePages,
   serviceMenu,
 } from "./services-content.js";
@@ -115,8 +116,15 @@ function Header({ lang, page, serviceSlug, l }) {
           className={open ? "navigation is-open" : "navigation"}
           aria-label={lang === "ar" ? "القائمة الرئيسية" : "Main navigation"}
         >
+          <a
+            href={routePath(lang, "work")}
+            aria-current={page === "work" ? "page" : undefined}
+            className={page === "work" ? "is-current" : undefined}
+            onClick={() => setOpen(false)}
+          >
+            {l.work}
+          </a>
           {[
-            ["work", l.work],
             ["approach", l.approach],
             ["about", l.about],
           ].map(([id, text]) => (
@@ -1213,6 +1221,95 @@ function Footer({ l, lang }) {
     </footer>
   );
 }
+function WorkPage({ c, l, lang }) {
+  const copy = workPage[lang];
+  const steps = ["g464", "g681", "g814"]
+    .map((id) => c.results.items.find((item) => item.id === id))
+    .filter(Boolean);
+  return (
+    <>
+      <section className="service-hero container">
+        <a className="text-link breadcrumb" href={routePath(lang)}>
+          {l.home}
+          <Arrow />
+        </a>
+        <div className="service-brand">
+          <p className="eyebrow">{copy.eyebrow}</p>
+        </div>
+        <h1>{copy.h1}</h1>
+        <div className="service-lead">
+          <p>{copy.intro}</p>
+          <Button href="#contact">{l.serviceCTA}</Button>
+        </div>
+      </section>
+      <section className="work-page container">
+        <article className="work-case">
+          <p className="eyebrow">{copy.clinicEyebrow}</p>
+          <h2>{copy.clinicTitle}</h2>
+          <p>{copy.clinicIntro}</p>
+          <div className="proof-gallery">
+            {steps.map((item) => (
+              <ProofFigure
+                key={item.id}
+                l={l}
+                proof={{
+                  src: item.src,
+                  width: item.width,
+                  height: item.height,
+                  caption: [item.headline, item.period, item.spend]
+                    .filter(Boolean)
+                    .join(" · "),
+                }}
+              />
+            ))}
+          </div>
+          {steps[2]?.note && <p className="case-fine">{steps[2].note}</p>}
+          {copy.clinicArticle && (
+            <a
+              className="text-link"
+              href={routePath(lang, "article", copy.clinicArticle)}
+            >
+              {copy.clinicRead}
+              <Arrow diagonal />
+            </a>
+          )}
+        </article>
+        <h2 className="work-page-subtitle">{copy.casesTitle}</h2>
+        {c.work.cases.map((item) => (
+          <article className="work-case" key={item.id} id={item.id}>
+            <p className="eyebrow">
+              {item.category} · {item.industry}
+            </p>
+            <h3>{item.title || item.headline}</h3>
+            <div className="dialog-result">
+              <strong dir="ltr">{item.metric}</strong>
+              <p>
+                {item.metricLabel}
+                <br />
+                {item.secondaryMetric}
+              </p>
+            </div>
+            <h4>{l.challengeTitle}</h4>
+            <p>{item.challenge}</p>
+            <h4>{l.contribution}</h4>
+            <p>{item.solution}</p>
+            <h4>{l.context}</h4>
+            <p>{item.context}</p>
+            {item.proofs?.length > 0 && (
+              <div className="proof-gallery">
+                {item.proofs.map((proof) => (
+                  <ProofFigure key={proof.src} proof={proof} l={l} />
+                ))}
+              </div>
+            )}
+            <p className="case-fine">{item.disclaimer || item.finePrint}</p>
+          </article>
+        ))}
+        <p className="fine-print">{l.evidence}</p>
+      </section>
+    </>
+  );
+}
 function CityDetail({ slug, lang, l }) {
   const copy = cityPages[slug][lang];
   return (
@@ -1597,6 +1694,8 @@ export default function Portfolio({
             <ServiceLongform copy={servicePages.hub[lang]} lang={lang} />
             <ArticleTeasers lang={lang} title={"أحدث الأدلة من " + blog.name} />
           </>
+        ) : page === "work" ? (
+          <WorkPage {...{ c, l, lang }} />
         ) : page === "city" && !missing ? (
           <CityDetail slug={serviceSlug} lang={lang} l={l} />
         ) : !missing ? (

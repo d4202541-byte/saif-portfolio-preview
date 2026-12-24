@@ -18,7 +18,12 @@ export {
   blog,
   categories,
   hiddenFromSearch,
+  mergedInto,
 } from "./editorial/articles.meta.js";
 export { articleData } from "./editorial/article-html.js";
 export { automation } from "./editorial/automation.js";
-export { servicePages, cityPages } from "./editorial/services-content.js";
+export {
+  servicePages,
+  cityPages,
+  workPage,
+} from "./editorial/services-content.js";
