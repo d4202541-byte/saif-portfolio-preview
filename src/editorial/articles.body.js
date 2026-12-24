@@ -1774,7 +1774,7 @@ export const content = {
   <li>دراسات حالة بلا أرقام أو بلا تاريخ.</li>
 </ul>
 
-<p>وإذا قررت البحث عن جهة، اقرأ أيضًا <a href="/blog/best-marketing-services-saudi-2027/">كيف تختار أفضل شركة تسويق إلكتروني في السعودية</a>، و<a href="/blog/ads-specialist-riyadh/">متخصص إعلانات في الرياض</a> أو <a href="/blog/ads-specialist-jeddah/">في جدة</a>.</p>
+<p>وإذا قررت البحث عن جهة، اقرأ أيضًا <a href="/blog/best-marketing-services-saudi-2027/">كيف تختار أفضل شركة تسويق إلكتروني في السعودية</a>، و<a href="/riyadh/">متخصص إعلانات في الرياض</a> أو <a href="/jeddah/">في جدة</a>.</p>
 `,
     faq: [
       [

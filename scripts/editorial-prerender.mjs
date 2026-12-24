@@ -574,7 +574,10 @@ const legacy = [
 ];
 // Merged articles: their old URLs redirect to the article that replaced them.
 for (const [from, to] of Object.entries(mergedInto))
-  legacyRedirect("blog/" + from + "/", origin + "blog/" + to + "/");
+  legacyRedirect(
+    "blog/" + from + "/",
+    origin + (to.startsWith("/") ? to.slice(1) : "blog/" + to + "/"),
+  );
 function legacyRedirect(path, target) {
   fs.mkdirSync("dist/" + path, { recursive: true });
   fs.writeFileSync(

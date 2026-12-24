@@ -63,6 +63,11 @@ export const mergedInto = {
   "pediatric-clinic-ads-saudi": "clinic-marketing-saudi",
   "eye-clinic-lasik-ads-saudi": "clinic-marketing-saudi",
   "day-surgery-center-ads-saudi": "clinic-marketing-saudi",
+  // Dec 24: the city articles duplicated the city service pages, so Google
+  // indexed the article and skipped /riyadh/. A target starting with "/" is
+  // a site path, not an article slug.
+  "ads-specialist-riyadh": "/riyadh/",
+  "ads-specialist-jeddah": "/jeddah/",
 };
 
 export const articles = [
