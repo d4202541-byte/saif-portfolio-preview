@@ -43,6 +43,15 @@ A topic outside your lane needs a claim row first. Never write a slug or topic a
 - Title = long question naming the GCC market; every H2 a question with a 40–60 word direct answer; 8 FAQs; 2+ internal links to live slugs.
 - No invented help-center URLs.
 
+## Write for the business owner, not the shopper (Saif, 24 December 2026)
+
+Search Console showed our seasonal and store articles appearing for shoppers' questions (supermarket for Eid, coffee refills, school flash sales). Those visitors never become clients. From now on, for every new or refreshed article (Claude and ChatGPT):
+
+- The title and the first sentence address the business owner directly, for example «لو عندك متجر عطور...», «إذا عندك متجر أو عيادة...». Never open with the season or the product in general.
+- Do not write for, or chase, shoppers' questions (what to buy, where to shop, when sales start). Answer the owner's money decision instead: budget, platform, offer, timing, tracking.
+- End with the matching service link (/services/meta-ads/, /services/google-ads/, /services/snapchat-ads/ or /services/ai-marketing-automation/) and the WhatsApp CTA.
+- Judge results by service-intent queries in Search Console, not total impressions. Query regex: `(شركة|وكالة|مسوق|خبير|ادارة|إدارة|اعلانات|إعلانات|حملة|تسويق|سعر|تكلفة)`.
+
 ## Hidden and merged articles (December 2026)
 
 - 23 Dec: 22 store-operations articles are `noindex` (list: `hiddenFromSearch` in `src/editorial/articles.meta.js`). Do not write new articles on those store-operations topics.
@@ -167,3 +176,4 @@ A topic outside your lane needs a claim row first. Never write a slug or topic a
 | ramadan-2027-ads-budget-saudi | Claude | live | 2026-12-20 |
 | salla-zid-store-ads-guide-saudi | Claude | live | 2026-12-22 |
 | real-estate-marketing-saudi | Claude | live | 2026-12-24 |
+| ai-competitor-mentions-saudi | Claude | live | 2026-12-24 |
