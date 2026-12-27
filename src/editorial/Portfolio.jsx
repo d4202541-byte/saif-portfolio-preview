@@ -13,6 +13,7 @@ import {
   aboutDetails,
   cityPages,
   consultation,
+  industryPages,
   workPage,
   servicePages,
   serviceMenu,
@@ -181,7 +182,14 @@ function Header({ lang, page, serviceSlug, l }) {
             className="language-link"
             href={routePath(
               lang === "en" ? "ar" : "en",
-              ["notfound", "blog", "article", "category", "city"].includes(page)
+              [
+                "notfound",
+                "blog",
+                "article",
+                "category",
+                "city",
+                "industry",
+              ].includes(page)
                 ? "home"
                 : page,
               serviceSlug,
@@ -839,7 +847,7 @@ function ServiceLongform({ copy, lang }) {
             </ul>
             <p className="fine-print">
               {copy.proofNote}{" "}
-              <a href={routePath(lang) + "#work"}>
+              <a href={routePath(lang, "work")}>
                 {lang === "ar" ? "شاهد الأعمال" : "See the work"}
               </a>
             </p>
@@ -1203,6 +1211,12 @@ function Footer({ l, lang }) {
             <>
               <a href={routePath("ar", "city", "riyadh")}>تسويق في الرياض</a>
               <a href={routePath("ar", "city", "jeddah")}>تسويق في جدة</a>
+              <a href={routePath("ar", "industry", "clinics")}>
+                تسويق العيادات
+              </a>
+              <a href={routePath("ar", "industry", "salla-zid-stores")}>
+                إعلانات متاجر سلة وزد
+              </a>
             </>
           )}
           <a href={routePath(lang, "automation")}>
@@ -1310,8 +1324,7 @@ function WorkPage({ c, l, lang }) {
     </>
   );
 }
-function CityDetail({ slug, lang, l }) {
-  const copy = cityPages[slug][lang];
+function CityDetail({ copy, lang, l }) {
   return (
     <>
       <section className="service-hero container">
@@ -1640,6 +1653,7 @@ export default function Portfolio({
     page === "notfound" ||
     (page === "service" && !platform) ||
     (page === "city" && !cityPages[serviceSlug]?.[lang]) ||
+    (page === "industry" && !industryPages[serviceSlug]?.[lang]) ||
     (page === "article" && !article) ||
     (page === "category" && !categoryBySlug[serviceSlug]);
   return (
@@ -1697,7 +1711,13 @@ export default function Portfolio({
         ) : page === "work" ? (
           <WorkPage {...{ c, l, lang }} />
         ) : page === "city" && !missing ? (
-          <CityDetail slug={serviceSlug} lang={lang} l={l} />
+          <CityDetail copy={cityPages[serviceSlug][lang]} lang={lang} l={l} />
+        ) : page === "industry" && !missing ? (
+          <CityDetail
+            copy={industryPages[serviceSlug][lang]}
+            lang={lang}
+            l={l}
+          />
         ) : !missing ? (
           <>
             <ServiceDetail {...{ platform, lang, l }} />

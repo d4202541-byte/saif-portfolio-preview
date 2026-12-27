@@ -9,6 +9,7 @@ import {
   automation,
   servicePages,
   cityPages,
+  industryPages,
   workPage,
   hiddenFromSearch,
   mergedInto,
@@ -89,6 +90,16 @@ for (const slug of Object.keys(cityPages))
     arOnly: true,
     city: cityPages[slug].ar,
   });
+for (const slug of Object.keys(industryPages))
+  routes.push({
+    lang: "ar",
+    page: "industry",
+    slug,
+    path: "services/" + slug + "/",
+    local: "services/" + slug + "/",
+    arOnly: true,
+    industry: industryPages[slug].ar,
+  });
 routes.push({ lang: "ar", page: "blog", path: "blog/", arOnly: true });
 for (const category of categories)
   routes.push({
@@ -165,6 +176,7 @@ function htmlFor(route) {
     article,
     category,
     city,
+    industry,
   } = route;
   const data = article ? articleData(article.slug) : null;
   const ar = lang === "ar";
@@ -183,8 +195,8 @@ function htmlFor(route) {
         ? `${blog.name}: أدلة إعلانات Google وMeta والقياس | سيف الشرفا`
         : platform
           ? seo[lang][platform.slug]
-          : city
-            ? withBrand(city.seoTitle.replace(brandSuffix, ""))
+          : city || industry
+            ? withBrand((city || industry).seoTitle.replace(brandSuffix, ""))
             : page === "work"
               ? withBrand(workPage[lang].seoTitle)
               : page === "notfound"
@@ -199,6 +211,7 @@ function htmlFor(route) {
       : page === "blog"
         ? blog.description
         : city?.description ||
+          industry?.description ||
           (page === "work" && workPage[lang].description) ||
           platform?.[lang].description ||
           (seo[lang][page] || seo[lang].home)[1];
@@ -423,6 +436,21 @@ function htmlFor(route) {
         })),
       },
     });
+  }
+  if (industry) {
+    graph.push({
+      "@type": "Service",
+      "@id": origin + path + "#service",
+      name: industry.h1,
+      serviceType: industry.serviceType,
+      description,
+      url: origin + path,
+      provider: { "@id": personId },
+      audience: { "@type": "BusinessAudience", name: industry.audience },
+      areaServed: gcc,
+      availableLanguage: ["ar"],
+    });
+    graph.push(faqPage(industry.faqs));
   }
   if (page === "services") {
     const copy = servicePages.hub[lang];
@@ -749,6 +777,10 @@ if (!preview) {
     ...Object.entries(cityPages).map(
       ([slug, { ar: c }]) =>
         `- [${c.seoTitle} (Arabic)](${origin}${slug}/): ${c.description}`,
+    ),
+    ...Object.entries(industryPages).map(
+      ([slug, { ar: c }]) =>
+        `- [${c.seoTitle} (Arabic)](${origin}services/${slug}/): ${c.description}`,
     ),
     "",
     "## Growth Lab articles (Arabic)",
