@@ -2815,6 +2815,11 @@ export const articles = [
     seoTitle:
       "تقرير إعلانات في Looker Studio: اجمع Google Ads وGA4 وطلبات المتجر في صفحة وحدة",
     coverTitle: "كل منصة\nبتقرير مختلف؟",
+    coverSubtitle: "اجمع الصرف والطلبات في تقرير واحد",
+    coverStyle: "editorial-v2",
+    coverTheme: "paper",
+    coverIcon: "page",
+    coverRefreshed: "2026-12-27",
     description:
       "تفتح Google Ads وميتا وسلة كل يوم وتجمع الأرقام بيدك؟ كيف تسوي تقرير واحد مجاني في Looker Studio لمتجرك أو شركتك في السعودية والخليج، وش الأرقام اللي تحطها فيه، وكيف تخليه يقارن المنصات مع الطلبات الحقيقية.",
     targetKeyword: "تقرير لوكر ستوديو",
@@ -3014,6 +3019,11 @@ export const articles = [
     seoTitle:
       "إعلانات الصالونات والسبا في الرياض وجدة والخليج: جوجل ولا سناب وكيف تجيب حجوزات تتكرر",
     coverTitle: "صالون فاضي\nوسط الأسبوع؟",
+    coverSubtitle: "اربط إعلان الخدمة بالمواعيد المتاحة",
+    coverStyle: "editorial-v2",
+    coverTheme: "sand",
+    coverIcon: "clock",
+    coverRefreshed: "2026-12-27",
     description:
       "صالون نسائي أو سبا في الرياض أو جدة أو الخليج وتبي حجوزات من الإعلانات؟ أي منصة تبدأ فيها، وش الخدمات اللي تعلن عنها، كيف تملا أيام وسط الأسبوع، وكيف تقيس العميلة اللي ترجع مو بس أول حجز.",
     targetKeyword: "اعلانات صالون نسائي",
@@ -3036,6 +3046,11 @@ export const articles = [
     seoTitle:
       "Enhanced Conversions في Google Ads: متى تحتاجها وكيف تفعلها لمتجر في السعودية والخليج",
     coverTitle: "تحويلات ضايعة\nمن التتبع؟",
+    coverSubtitle: "افحص مطابقة بيانات الشراء في جوجل",
+    coverStyle: "editorial-v2",
+    coverTheme: "cobalt",
+    coverIcon: "message",
+    coverRefreshed: "2026-12-27",
     description:
       "Google Ads يقترح عليك تفعيل التحويلات المحسنة (Enhanced Conversions) وما تدري وش هي؟ كيف تشتغل، متى تفيد متجرك أو شركتك في السعودية والخليج، طرق تفعيلها، وكيف تتأكد إنها ما سببت تكرار في التحويلات.",
     targetKeyword: "enhanced conversions جوجل ادز",
@@ -3058,6 +3073,11 @@ export const articles = [
     seoTitle:
       "استيراد التحويلات الأوفلاين في Google Ads: علّم جوجل أي عميل صار بيع فعلي",
     coverTitle: "عملاء كثير\nوالمبيعات قليلة؟",
+    coverSubtitle: "اربط مبيعاتك الفعلية بحملات جوجل",
+    coverStyle: "editorial-v2",
+    coverTheme: "ink",
+    coverIcon: "wallet",
+    coverRefreshed: "2026-12-27",
     description:
       "إعلاناتك تجيب نماذج واتصالات كثيرة بس قليل منها يشتري؟ كيف ترجع نتيجة كل عميل من الـ CRM أو ملف المتابعة إلى Google Ads، عشان الحملات تتعلم تجيب عملاء يشترون مو بس يعبون نموذج، للشركات والعيادات في السعودية والخليج.",
     targetKeyword: "استيراد التحويلات جوجل ادز",
@@ -3080,6 +3100,11 @@ export const articles = [
     seoTitle:
       "نقاط الجودة في Google Ads: ليش تدفع أكثر على نفس الكلمة وكيف ترفعها في السعودية والخليج",
     coverTitle: "نفس الكلمة\nوتدفع أكثر؟",
+    coverSubtitle: "راجع صلة الإعلان وتجربة صفحة الهبوط",
+    coverStyle: "editorial-v2",
+    coverTheme: "paper",
+    coverIcon: "page",
+    coverRefreshed: "2026-12-27",
     description:
       "تكلفة النقرة عندك أعلى من المتوقع في Google Ads؟ وش هي نقاط الجودة (Quality Score)، الأجزاء الثلاثة اللي تتكون منها، وكيف ترفعها بإعلان وصفحة هبوط أقرب لبحث العميل، للمتاجر والشركات في السعودية والخليج.",
     targetKeyword: "نقاط الجودة جوجل ادز",
