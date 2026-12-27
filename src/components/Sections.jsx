@@ -179,7 +179,7 @@ export function About() {
             ))}
           </div>
           <a
-            href="https://www.linkedin.com/in/saif-shorfa/"
+            href="https://www.linkedin.com/in/saif-shorfa7/"
             target="_blank"
             rel="noopener noreferrer"
             className="text-link"

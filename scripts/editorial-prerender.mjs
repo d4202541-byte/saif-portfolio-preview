@@ -9,6 +9,7 @@ import {
   automation,
   servicePages,
   cityPages,
+  industryPages,
   workPage,
   hiddenFromSearch,
   mergedInto,
@@ -25,6 +26,12 @@ const origin = (
 ).replace(/\/?$/, "/");
 if (!/^https?:\/\//.test(origin)) throw new Error("Invalid site origin.");
 const person = JSON.parse(fs.readFileSync("src/person.json", "utf8"));
+const portfolio = Object.fromEntries(
+  ["ar", "en"].map((l) => [
+    l,
+    JSON.parse(fs.readFileSync(`src/editorial/portfolio.${l}.json`, "utf8")),
+  ]),
+);
 person.url = origin;
 person.jobTitle = "Independent Meta Ads & Google Ads Specialist";
 person.knowsAbout = [
@@ -82,6 +89,16 @@ for (const slug of Object.keys(cityPages))
     local: slug + "/",
     arOnly: true,
     city: cityPages[slug].ar,
+  });
+for (const slug of Object.keys(industryPages))
+  routes.push({
+    lang: "ar",
+    page: "industry",
+    slug,
+    path: "services/" + slug + "/",
+    local: "services/" + slug + "/",
+    arOnly: true,
+    industry: industryPages[slug].ar,
   });
 routes.push({ lang: "ar", page: "blog", path: "blog/", arOnly: true });
 for (const category of categories)
@@ -159,6 +176,7 @@ function htmlFor(route) {
     article,
     category,
     city,
+    industry,
   } = route;
   const data = article ? articleData(article.slug) : null;
   const ar = lang === "ar";
@@ -177,8 +195,8 @@ function htmlFor(route) {
         ? `${blog.name}: أدلة إعلانات Google وMeta والقياس | سيف الشرفا`
         : platform
           ? seo[lang][platform.slug]
-          : city
-            ? withBrand(city.seoTitle.replace(brandSuffix, ""))
+          : city || industry
+            ? withBrand((city || industry).seoTitle.replace(brandSuffix, ""))
             : page === "work"
               ? withBrand(workPage[lang].seoTitle)
               : page === "notfound"
@@ -193,6 +211,7 @@ function htmlFor(route) {
       : page === "blog"
         ? blog.description
         : city?.description ||
+          industry?.description ||
           (page === "work" && workPage[lang].description) ||
           platform?.[lang].description ||
           (seo[lang][page] || seo[lang].home)[1];
@@ -362,6 +381,76 @@ function htmlFor(route) {
       availableLanguage: ["ar"],
     });
     graph.push(faqPage(city.faqs));
+  }
+  if (page === "work") {
+    // Each case study is one list item that points at its section on the
+    // page, so search engines and AI assistants can read the cases as a set.
+    const copy = workPage[lang];
+    const pageUrl = origin + path;
+    const cases = [
+      {
+        id: "clinic-google",
+        name: copy.clinicTitle,
+        description: copy.clinicIntro,
+        about: "Google Ads",
+        url: copy.clinicArticle
+          ? origin + "blog/" + copy.clinicArticle + "/"
+          : pageUrl + "#clinic-google",
+      },
+      ...portfolio[lang].work.cases.map((c) => ({
+        id: c.id,
+        name: `${c.industry}: ${c.metric} ${c.metricLabel}`,
+        description: [c.title || c.headline, c.secondaryMetric]
+          .filter(Boolean)
+          .join(" "),
+        about: c.category.split("·")[0].trim(),
+        url: pageUrl + "#" + c.id,
+      })),
+    ];
+    graph.push({
+      "@type": "CollectionPage",
+      "@id": pageUrl + "#page",
+      url: pageUrl,
+      name: copy.h1,
+      description,
+      inLanguage: lang,
+      isPartOf: { "@id": websiteId },
+      author: { "@id": personId },
+      mainEntity: {
+        "@type": "ItemList",
+        name: copy.h1,
+        numberOfItems: cases.length,
+        itemListElement: cases.map((c, i) => ({
+          "@type": "ListItem",
+          position: i + 1,
+          item: {
+            "@type": "CreativeWork",
+            "@id": pageUrl + "#" + c.id,
+            name: c.name,
+            description: c.description,
+            url: c.url,
+            about: c.about,
+            inLanguage: lang,
+            author: { "@id": personId },
+          },
+        })),
+      },
+    });
+  }
+  if (industry) {
+    graph.push({
+      "@type": "Service",
+      "@id": origin + path + "#service",
+      name: industry.h1,
+      serviceType: industry.serviceType,
+      description,
+      url: origin + path,
+      provider: { "@id": personId },
+      audience: { "@type": "BusinessAudience", name: industry.audience },
+      areaServed: gcc,
+      availableLanguage: ["ar"],
+    });
+    graph.push(faqPage(industry.faqs));
   }
   if (page === "services") {
     const copy = servicePages.hub[lang];
@@ -688,6 +777,10 @@ if (!preview) {
     ...Object.entries(cityPages).map(
       ([slug, { ar: c }]) =>
         `- [${c.seoTitle} (Arabic)](${origin}${slug}/): ${c.description}`,
+    ),
+    ...Object.entries(industryPages).map(
+      ([slug, { ar: c }]) =>
+        `- [${c.seoTitle} (Arabic)](${origin}services/${slug}/): ${c.description}`,
     ),
     "",
     "## Growth Lab articles (Arabic)",

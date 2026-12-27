@@ -25,5 +25,6 @@ export { automation } from "./editorial/automation.js";
 export {
   servicePages,
   cityPages,
+  industryPages,
   workPage,
 } from "./editorial/services-content.js";

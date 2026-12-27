@@ -14,6 +14,7 @@ export function localPath(page = "home", slug = "") {
   if (page === "article") return "blog/" + slug + "/";
   if (page === "automation") return "services/ai-marketing-automation/";
   if (page === "city") return slug + "/";
+  if (page === "industry") return "services/" + slug + "/";
   if (page === "work") return "work/";
   return "services/" + (slug ? slug + "/" : "");
 }
@@ -52,6 +53,13 @@ export function resolveRoute(pathname) {
     segments.length === 2
   )
     return { lang, page: "automation", serviceSlug: "" };
+  if (
+    lang === "ar" &&
+    segments[0] === "services" &&
+    ["clinics", "salla-zid-stores"].includes(segments[1]) &&
+    segments.length === 2
+  )
+    return { lang, page: "industry", serviceSlug: segments[1] };
   if (
     lang === "ar" &&
     ["riyadh", "jeddah"].includes(segments[0]) &&
