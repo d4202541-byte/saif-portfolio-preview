@@ -115,13 +115,13 @@ export default function Contact({ compact = false, selectedService = "" }) {
                   </span>
                 </a>
                 <a
-                  href="https://www.linkedin.com/in/saif-shorfa/"
+                  href="https://www.linkedin.com/in/saif-shorfa7/"
                   target="_blank"
                   rel="noopener noreferrer"
                 >
                   <span>LinkedIn</span>
                   <span>
-                    saif-shorfa
+                    saif-shorfa7
                     <Arrow />
                   </span>
                 </a>
@@ -252,7 +252,7 @@ export function Footer({ page = "home" }) {
           </div>
           <div className="footer-social">
             <a
-              href="https://www.linkedin.com/in/saif-shorfa/"
+              href="https://www.linkedin.com/in/saif-shorfa7/"
               target="_blank"
               rel="noopener noreferrer"
             >

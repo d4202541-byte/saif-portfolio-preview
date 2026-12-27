@@ -1243,7 +1243,7 @@ function WorkPage({ c, l, lang }) {
         </div>
       </section>
       <section className="work-page container">
-        <article className="work-case">
+        <article className="work-case" id="clinic-google">
           <p className="eyebrow">{copy.clinicEyebrow}</p>
           <h2>{copy.clinicTitle}</h2>
           <p>{copy.clinicIntro}</p>

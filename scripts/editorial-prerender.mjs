@@ -25,6 +25,12 @@ const origin = (
 ).replace(/\/?$/, "/");
 if (!/^https?:\/\//.test(origin)) throw new Error("Invalid site origin.");
 const person = JSON.parse(fs.readFileSync("src/person.json", "utf8"));
+const portfolio = Object.fromEntries(
+  ["ar", "en"].map((l) => [
+    l,
+    JSON.parse(fs.readFileSync(`src/editorial/portfolio.${l}.json`, "utf8")),
+  ]),
+);
 person.url = origin;
 person.jobTitle = "Independent Meta Ads & Google Ads Specialist";
 person.knowsAbout = [
@@ -362,6 +368,61 @@ function htmlFor(route) {
       availableLanguage: ["ar"],
     });
     graph.push(faqPage(city.faqs));
+  }
+  if (page === "work") {
+    // Each case study is one list item that points at its section on the
+    // page, so search engines and AI assistants can read the cases as a set.
+    const copy = workPage[lang];
+    const pageUrl = origin + path;
+    const cases = [
+      {
+        id: "clinic-google",
+        name: copy.clinicTitle,
+        description: copy.clinicIntro,
+        about: "Google Ads",
+        url: copy.clinicArticle
+          ? origin + "blog/" + copy.clinicArticle + "/"
+          : pageUrl + "#clinic-google",
+      },
+      ...portfolio[lang].work.cases.map((c) => ({
+        id: c.id,
+        name: `${c.industry}: ${c.metric} ${c.metricLabel}`,
+        description: [c.title || c.headline, c.secondaryMetric]
+          .filter(Boolean)
+          .join(" "),
+        about: c.category.split("·")[0].trim(),
+        url: pageUrl + "#" + c.id,
+      })),
+    ];
+    graph.push({
+      "@type": "CollectionPage",
+      "@id": pageUrl + "#page",
+      url: pageUrl,
+      name: copy.h1,
+      description,
+      inLanguage: lang,
+      isPartOf: { "@id": websiteId },
+      author: { "@id": personId },
+      mainEntity: {
+        "@type": "ItemList",
+        name: copy.h1,
+        numberOfItems: cases.length,
+        itemListElement: cases.map((c, i) => ({
+          "@type": "ListItem",
+          position: i + 1,
+          item: {
+            "@type": "CreativeWork",
+            "@id": pageUrl + "#" + c.id,
+            name: c.name,
+            description: c.description,
+            url: c.url,
+            about: c.about,
+            inLanguage: lang,
+            author: { "@id": personId },
+          },
+        })),
+      },
+    });
   }
   if (page === "services") {
     const copy = servicePages.hub[lang];
