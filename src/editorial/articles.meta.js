@@ -4823,6 +4823,27 @@ export const articles = [
     updated: "2026-12-24",
     readMinutes: 9,
   },
+  {
+    slug: "wholesale-ads-saudi",
+    title:
+      "إعلان الجملة يجيب أفراد؟ كيف توصل لتجّار يشترون بالكرتون من متجرك بالسعودية قبل ما تزيد ميزانية إنستغرام؟",
+    seoTitle: "إعلان الجملة يجيب أفراد؟ افحص تكلفة طلب التاجر",
+    description:
+      "رسائل الأفراد تستهلك ميزانيتك؟ افحص إعلان الجملة في إنستغرام من صورة الكرتون إلى عرض السعر، واحسب وش يبقى لك من طلب التاجر قبل زيادة الصرف.",
+    targetKeyword: "إعلانات البيع بالجملة",
+    secondaryKeywords: ["استهداف تجار التجزئة في إنستغرام", "تكلفة طلب الجملة"],
+    category: "meta-ads",
+    service: "meta-ads",
+    cta: "whatsapp",
+    published: "2026-12-27",
+    updated: "2026-12-27",
+    readMinutes: 6,
+    coverStyle: "editorial-v2",
+    coverTitle: "تبي تجّار\nوتوصلك طلبات أفراد؟",
+    coverSubtitle: "افحص تكلفة طلب الجملة قبل زيادة الصرف",
+    coverTheme: "cobalt",
+    coverIcon: "basket",
+  },
 ]
   .map((a) => ({
     ...a,
