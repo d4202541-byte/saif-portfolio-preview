@@ -177,4 +177,5 @@ Search Console showed our seasonal and store articles appearing for shoppers' qu
 | salla-zid-store-ads-guide-saudi | Claude | live | 2026-12-22 |
 | real-estate-marketing-saudi | Claude | live | 2026-12-24 |
 | ai-competitor-mentions-saudi | Claude | live | 2026-12-24 |
+| services-company-marketing-saudi | Claude | live | 2026-12-27 |
 | wholesale-ads-saudi | ChatGPT | live | 2026-12-27 |

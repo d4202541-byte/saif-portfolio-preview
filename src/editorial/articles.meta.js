@@ -4869,6 +4869,31 @@ export const articles = [
     coverTheme: "cobalt",
     coverIcon: "basket",
   },
+  {
+    slug: "services-company-marketing-saudi",
+    coverStyle: "editorial-v2",
+    coverTheme: "paper",
+    coverIcon: "clock",
+    coverSubtitle: "اتصال، عرض سعر، شغلة: تابعها كل أسبوع",
+    title:
+      "لو عندك شركة خدمات في السعودية والخليج (صيانة، تنظيف، مقاولات، محاماة، ورش): كيف تجيب عملاء من الإعلانات بدون ما تدفع على اتصالات ما تشتري؟",
+    seoTitle: "لو عندك شركة خدمات: كيف تجيب عملاء من الإعلانات في السعودية؟",
+    coverTitle: "عندك شركة خدمات؟\nاحسب تكلفة الشغلة",
+    description:
+      "لصاحب شركة خدمات في السعودية والخليج (صيانة، تنظيف، مقاولات، محاماة، ورش سيارات): كيف تحسب الميزانية من تكلفة الشغلة المنفذة، من وين تبدأ بين Google وMeta، كيف تفلتر الاتصالات، وجدول متابعة أسبوعي.",
+    targetKeyword: "تسويق شركات الخدمات",
+    secondaryKeywords: [
+      "كيف احصل على عملاء صيانة",
+      "اعلانات شركات الخدمات",
+      "شركة تسويق لشركات الخدمات في السعودية",
+    ],
+    category: "google-ads",
+    service: "google-ads",
+    cta: "whatsapp",
+    published: "2026-12-27",
+    updated: "2026-12-27",
+    readMinutes: 10,
+  },
 ]
   .map((a) => ({
     ...a,
