@@ -179,3 +179,4 @@ Search Console showed our seasonal and store articles appearing for shoppers' qu
 | ai-competitor-mentions-saudi | Claude | live | 2026-12-24 |
 | services-company-marketing-saudi | Claude | live | 2026-12-27 |
 | wholesale-ads-saudi | ChatGPT | live | 2026-12-27 |
+| subscription-ads-saudi | ChatGPT | writing | 2026-12-28 |
