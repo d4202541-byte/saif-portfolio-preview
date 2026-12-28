@@ -4894,6 +4894,27 @@ export const articles = [
     updated: "2026-12-27",
     readMinutes: 10,
   },
+  {
+    slug: "subscription-ads-saudi",
+    title:
+      "مشتركين جدد والربح يتأخر؟ كيف تعرف متى تزيد ميزانية إعلانات الاشتراكات الشهرية لمتجرك بالسعودية؟",
+    seoTitle: "ربح الاشتراكات يتأخر؟ احسب متى تسترد تكلفة الإعلان",
+    description:
+      "تكلفة المشترك تأكل ربحك؟ قارن هامش الشحنات المدفوعة بصرف الحملة، واعرف متى تقدر تزيد ميزانية إعلانات الاشتراكات الشهرية بدون ما تعتمد على تجديد متوقع.",
+    targetKeyword: "إعلانات الاشتراكات الشهرية",
+    secondaryKeywords: ["تكلفة اكتساب المشترك", "ربحية تجديد الاشتراك"],
+    category: "meta-ads",
+    service: "meta-ads",
+    cta: "whatsapp",
+    published: "2026-12-28",
+    updated: "2026-12-28",
+    readMinutes: 6,
+    coverStyle: "editorial-v2",
+    coverTitle: "متى يرجع لك\nصرف الإعلان؟",
+    coverSubtitle: "احسب هامش الاشتراكات بعد كل تجديد",
+    coverTheme: "sand",
+    coverIcon: "clock",
+  },
 ]
   .map((a) => ({
     ...a,
