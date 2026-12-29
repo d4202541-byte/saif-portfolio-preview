@@ -890,6 +890,12 @@ export const articles = [
   },
   {
     slug: "cash-on-delivery-refused-orders",
+    coverTitle: "العميل رفض\nعند الباب؟",
+    coverSubtitle: "أكّد طلب الدفع عند الاستلام قبل الشحن",
+    coverTheme: "sand",
+    coverIcon: "basket",
+    coverStyle: "editorial-v2",
+    coverRefreshed: "2026-12-29",
     title: "الرفض عند الباب: 3 طرق تقلل خسارة الدفع عند الاستلام بدون ما تلغيه",
     seoTitle: "رفض الطلب عند الاستلام: 3 طرق تقلل خسارة الدفع عند الاستلام",
     description:
@@ -913,6 +919,12 @@ export const articles = [
   },
   {
     slug: "roas-with-discounts",
+    coverTitle: "خصمت من السعر\nوش بقي من الربح؟",
+    coverSubtitle: "احسب عائد الإعلان بعد الخصم",
+    coverTheme: "ink",
+    coverIcon: "wallet",
+    coverStyle: "editorial-v2",
+    coverRefreshed: "2026-12-29",
     title: "ROAS 2 مع خصم 40%: ليش ممكن تخسر وانت شايف نفسك تربح",
     seoTitle: "ROAS كم لازم يكون مع الخصومات؟ ليش خصم 40% ممكن يخسرك",
     description:
@@ -936,6 +948,12 @@ export const articles = [
   },
   {
     slug: "tiktok-views-no-sales",
+    coverTitle: "مشاهدات تيك توك\nوين الطلبات؟",
+    coverSubtitle: "افحص مسار الشراء من المقطع إلى السلة",
+    coverTheme: "cobalt",
+    coverIcon: "message",
+    coverStyle: "editorial-v2",
+    coverRefreshed: "2026-12-29",
     title: "30 مقطع تيك توك بدون مبيعات: الفرق بين محتوى مشاهدات ومحتوى يبيع",
     seoTitle: "تيك توك مشاهدات بدون مبيعات؟ محتوى يجيب مشاهدات أم يبيع",
     description:
@@ -959,6 +977,12 @@ export const articles = [
   },
   {
     slug: "store-marketing-no-budget",
+    coverTitle: "تسويق متجرك\nبدون ميزانية؟",
+    coverSubtitle: "ابدأ بالبحث والمحتوى وعملائك الحاليين",
+    coverTheme: "paper",
+    coverIcon: "page",
+    coverStyle: "editorial-v2",
+    coverRefreshed: "2026-12-29",
     title: "متجر بدون ميزانية إعلانات: 3 قنوات مجانية تبدأ فيها",
     seoTitle: "تسويق متجر بدون ميزانية: 3 قنوات مجانية تبدأ فيها اليوم",
     description:
@@ -982,6 +1006,12 @@ export const articles = [
   },
   {
     slug: "losing-restaurant-branch",
+    coverTitle: "فرع مطعمك\nيبيع ولا يربح؟",
+    coverSubtitle: "افصل تكاليف الفرع قبل قرار الإغلاق",
+    coverTheme: "sand",
+    coverIcon: "coffee",
+    coverStyle: "editorial-v2",
+    coverRefreshed: "2026-12-29",
     title: "فرع ثالث مبيعاته 85 ألف ويصفي 3 آلاف: تقفله أو تصلحه؟",
     seoTitle: "فرع مطعم خسران: تقفله أو تصلحه؟ كيف تقرر بالأرقام",
     description:
