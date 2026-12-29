@@ -180,3 +180,4 @@ Search Console showed our seasonal and store articles appearing for shoppers' qu
 | services-company-marketing-saudi | Claude | live | 2026-12-27 |
 | wholesale-ads-saudi | ChatGPT | live | 2026-12-27 |
 | subscription-ads-saudi | ChatGPT | live | 2026-12-28 |
+| geo-lift-ads-saudi | ChatGPT | live | 2026-12-29 |
