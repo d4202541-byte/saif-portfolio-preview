@@ -1,4 +1,4 @@
-import { useEffect, useRef } from "react";
+import { useEffect, useRef, useState } from "react";
 import { mediaURL, videoPage } from "./video-content.js";
 import { pageSource, whatsappURL } from "./whatsapp.js";
 import "./video-service.css";
@@ -18,20 +18,85 @@ const waHref = () =>
     from: pageSource("ar", "video"),
   });
 
+// Download protection (code only, no watermark): the page HTML carries no
+// video URL; the file is fetched on first play and handed to the player as a
+// blob: URL, so "open/save video" and copy-link don't lead to the file. The
+// browser's download button, picture-in-picture, casting, right-click and
+// dragging are switched off. No protection is 100%, but casual saving is gone.
+const blobs = new Map();
+async function loadBlob(file) {
+  if (!blobs.has(file))
+    blobs.set(
+      file,
+      fetch(mediaURL(file + ".mp4"), { credentials: "same-origin" })
+        .then((r) => {
+          if (!r.ok) throw new Error("video " + r.status);
+          return r.blob();
+        })
+        .then((b) => URL.createObjectURL(b))
+        .catch((e) => {
+          blobs.delete(file);
+          throw e;
+        }),
+    );
+  return blobs.get(file);
+}
+const block = (e) => e.preventDefault();
+
 function Clip({ item, wide = false }) {
+  const video = useRef(null);
+  const [state, setState] = useState("idle");
+  const start = async () => {
+    if (state === "loading") return;
+    setState("loading");
+    try {
+      const url = await loadBlob(item.file);
+      const v = video.current;
+      if (!v) return;
+      if (v.src !== url) v.src = url;
+      setState("ready");
+      track("play_service_video", "video-" + item.file);
+      await v.play().catch(() => {});
+    } catch {
+      setState("error");
+    }
+  };
   return (
     <figure className={"vid-clip" + (wide ? " is-wide" : "")}>
-      <div className="vid-frame">
+      <div
+        className={"vid-frame is-" + state}
+        onContextMenu={block}
+        onDragStart={block}
+      >
         <video
-          controls
+          ref={video}
+          controls={state === "ready"}
           playsInline
           preload="none"
           poster={mediaURL(item.file + ".jpg")}
           aria-label={item.title}
-          onPlay={() => track("play_service_video", "video-" + item.file)}
-        >
-          <source src={mediaURL(item.file + ".mp4")} type="video/mp4" />
-        </video>
+          controlsList="nodownload noremoteplayback noplaybackrate"
+          disablePictureInPicture
+          disableRemotePlayback
+          onContextMenu={block}
+        />
+        {state !== "ready" && (
+          <button
+            type="button"
+            className="vid-play"
+            onClick={start}
+            aria-label={"تشغيل: " + item.title}
+          >
+            {state === "loading" ? (
+              <span className="vid-spinner" aria-hidden="true" />
+            ) : (
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M8 5v14l11-7z" fill="currentColor" />
+              </svg>
+            )}
+            {state === "error" && <em>تعذّر التشغيل، حاول مرة ثانية</em>}
+          </button>
+        )}
       </div>
       <figcaption>
         <span className="vid-meta">{item.meta}</span>
