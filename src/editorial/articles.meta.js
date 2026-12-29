@@ -4971,6 +4971,31 @@ export const articles = [
     coverTheme: "paper",
     coverIcon: "wallet",
   },
+  {
+    slug: "salla-store-google-ads-case-study",
+    coverStyle: "editorial-v2",
+    coverTheme: "sand",
+    coverIcon: "wallet",
+    coverTitle: "عندك متجر على سلة؟\nلا تصدق ROAS قبل الطلبات",
+    coverSubtitle: "دراسة حالة متجر شنط سعودي على Google Ads",
+    title:
+      "لو عندك متجر على سلة أو زد: كيف تعرف إن إعلانات جوجل تبيع فعلًا؟ دراسة حالة متجر شنط سعودي",
+    seoTitle: "لو عندك متجر على سلة: دراسة حالة إعلانات جوجل لمتجر شنط سعودي",
+    description:
+      "دراسة حالة لصاحب متجر على سلة أو زد في السعودية والخليج: Google Ads كان يعرض ROAS من 50 إلى 90 ضعف بسبب شراء مكرر، وطلبات سلة كانت 234 طلب من كل القنوات. كيف صححنا القياس، وكيف تحسب ROAS التعادل لمتجرك.",
+    targetKeyword: "دراسة حالة إعلانات جوجل لمتجر سلة",
+    secondaryKeywords: [
+      "إعلانات جوجل لمتاجر سلة",
+      "ROAS غير حقيقي",
+      "إدارة إعلانات متجر إلكتروني في السعودية",
+    ],
+    category: "google-ads",
+    service: "google-ads",
+    cta: "whatsapp",
+    published: "2026-12-29",
+    updated: "2026-12-29",
+    readMinutes: 9,
+  },
 ]
   .map((a) => ({
     ...a,
