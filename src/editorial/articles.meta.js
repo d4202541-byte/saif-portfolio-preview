@@ -4920,6 +4920,27 @@ export const articles = [
     coverTheme: "sand",
     coverIcon: "clock",
   },
+  {
+    slug: "geo-lift-ads-saudi",
+    title:
+      "زادت مبيعات متجرك، بس هل إعلان إنستغرام هو السبب؟ كيف تختبر أثر زيادة الصرف بين مدينتين بالسعودية؟",
+    seoTitle: "زادت مبيعات متجرك؟ اختبر أثر الإعلان بين مدينتين",
+    description:
+      "مبيعات متجرك ارتفعت؟ قارن الطلبات بين مدينتين عشان تقدّر وش أضاف إعلان إنستغرام فوق نمو السوق، وتعرف هل الهامش يغطي زيادة الصرف.",
+    targetKeyword: "قياس المبيعات الإضافية",
+    secondaryKeywords: ["اختبار المدن للإعلانات", "أثر إعلانات إنستغرام"],
+    category: "meta-ads",
+    service: "meta-ads",
+    cta: "whatsapp",
+    published: "2026-12-29",
+    updated: "2026-12-29",
+    readMinutes: 6,
+    coverStyle: "editorial-v2",
+    coverTitle: "زادت المبيعات\nبسبب الإعلان؟",
+    coverSubtitle: "قارن الطلبات بين مدينتين قبل زيادة الصرف",
+    coverTheme: "paper",
+    coverIcon: "wallet",
+  },
 ]
   .map((a) => ({
     ...a,
