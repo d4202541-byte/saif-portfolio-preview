@@ -7,6 +7,7 @@ import {
   categories,
   articleData,
   automation,
+  videoPage,
   servicePages,
   cityPages,
   industryPages,
@@ -100,6 +101,13 @@ for (const slug of Object.keys(industryPages))
     arOnly: true,
     industry: industryPages[slug].ar,
   });
+routes.push({
+  lang: "ar",
+  page: "video",
+  path: "services/ai-video-motion/",
+  local: "services/ai-video-motion/",
+  arOnly: true,
+});
 routes.push({ lang: "ar", page: "blog", path: "blog/", arOnly: true });
 for (const category of categories)
   routes.push({
@@ -133,6 +141,7 @@ const seo = {
       "خدمات التسويق الإلكتروني وإدارة الإعلانات في السعودية | سيف الشرفا",
       "فريق تسويق بالذكاء الاصطناعي، وإدارة إعلانات Google وMeta، وإعداد القياس، واستشارات للمتاجر والعيادات والشركات في السعودية والخليج. السعر حسب احتياجك.",
     ],
+    video: [videoPage.seoTitle + " | سيف الشرفا", videoPage.description],
     automation: [
       "كيف تأتمت المحتوى والإعلانات بالذكاء الاصطناعي في الخليج؟",
       "أتمتة المحتوى والإعلانات بالذكاء الاصطناعي في السعودية والخليج بست خطوات: صوت براند بلهجة جمهورك، بحث وكتابة وفحص جودة، موافقتك قبل النشر، نشر مجدول، وتقارير ميتا وقوقل تلقائية.",
@@ -364,6 +373,20 @@ function htmlFor(route) {
       availableLanguage: ["ar", "en"],
     });
     graph.push(faqPage(copy.faqs));
+  }
+  if (page === "video") {
+    graph.push({
+      "@type": "Service",
+      "@id": origin + path + "#service",
+      name: videoPage.seoTitle,
+      serviceType: "AI video production and motion graphics",
+      description,
+      url: origin + path,
+      provider: { "@id": personId },
+      areaServed: gcc,
+      availableLanguage: ["ar"],
+    });
+    graph.push(faqPage(videoPage.faqs));
   }
   if (city) {
     graph.push({

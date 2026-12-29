@@ -22,6 +22,7 @@ export {
 } from "./editorial/articles.meta.js";
 export { articleData } from "./editorial/article-html.js";
 export { automation } from "./editorial/automation.js";
+export { videoPage } from "./editorial/video-content.js";
 export {
   servicePages,
   cityPages,
