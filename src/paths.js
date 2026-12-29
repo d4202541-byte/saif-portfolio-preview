@@ -13,6 +13,7 @@ export function localPath(page = "home", slug = "") {
   if (page === "category") return "blog/category/" + slug + "/";
   if (page === "article") return "blog/" + slug + "/";
   if (page === "automation") return "services/ai-marketing-automation/";
+  if (page === "video") return "services/ai-video-motion/";
   if (page === "city") return slug + "/";
   if (page === "industry") return "services/" + slug + "/";
   if (page === "work") return "work/";
@@ -53,6 +54,13 @@ export function resolveRoute(pathname) {
     segments.length === 2
   )
     return { lang, page: "automation", serviceSlug: "" };
+  if (
+    lang === "ar" &&
+    segments[0] === "services" &&
+    segments[1] === "ai-video-motion" &&
+    segments.length === 2
+  )
+    return { lang, page: "video", serviceSlug: "" };
   if (
     lang === "ar" &&
     segments[0] === "services" &&

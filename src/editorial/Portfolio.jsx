@@ -9,6 +9,7 @@ import {
   formatDate,
 } from "./articles.meta.js";
 import { AutomationPage } from "./Automation.jsx";
+import { VideoServicePage } from "./VideoService.jsx";
 import {
   aboutDetails,
   cityPages,
@@ -189,6 +190,7 @@ function Header({ lang, page, serviceSlug, l }) {
                 "category",
                 "city",
                 "industry",
+                "video",
               ].includes(page)
                 ? "home"
                 : page,
@@ -1217,6 +1219,9 @@ function Footer({ l, lang }) {
               <a href={routePath("ar", "industry", "salla-zid-stores")}>
                 إعلانات متاجر سلة وزد
               </a>
+              <a href={routePath("ar", "video")}>
+                فيديوهات بالذكاء الاصطناعي وموشن
+              </a>
             </>
           )}
           <a href={routePath(lang, "automation")}>
@@ -1655,6 +1660,7 @@ export default function Portfolio({
     (page === "city" && !cityPages[serviceSlug]?.[lang]) ||
     (page === "industry" && !industryPages[serviceSlug]?.[lang]) ||
     (page === "article" && !article) ||
+    (page === "video" && lang !== "ar") ||
     (page === "category" && !categoryBySlug[serviceSlug]);
   return (
     <div
@@ -1702,6 +1708,8 @@ export default function Portfolio({
           <Article article={article} html={articleHtml} />
         ) : page === "automation" ? (
           <AutomationPage lang={lang} />
+        ) : page === "video" && lang === "ar" ? (
+          <VideoServicePage />
         ) : page === "services" ? (
           <>
             <Services {...{ c, l, lang }} directory />
@@ -1733,7 +1741,9 @@ export default function Portfolio({
             <Button href={routePath(lang)}>{l.home}</Button>
           </section>
         )}
-        {page !== "automation" && <Consultation lang={lang} from={from} />}
+        {page !== "automation" && page !== "video" && (
+          <Consultation lang={lang} from={from} />
+        )}
         <Contact {...{ c, l, lang, serviceSlug, wa }} />
       </main>
       <Footer {...{ l, lang }} />
