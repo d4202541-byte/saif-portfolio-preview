@@ -2013,6 +2013,12 @@ export const articles = [
   },
   {
     slug: "expand-ads-to-gcc",
+    coverTitle: "بتعلن في الخليج؟\nاحسبها قبل تبدأ",
+    coverSubtitle: "راجع الشحن والعملة وطرق الدفع",
+    coverTheme: "sand",
+    coverIcon: "wallet",
+    coverStyle: "editorial-v2",
+    coverRefreshed: "2026-12-30",
     title:
       "كيف أوسع إعلانات متجري من السعودية للكويت والإمارات وقطر وباقي الخليج؟ وش أجهز قبل ما أصرف",
     seoTitle: "توسيع إعلانات متجرك من السعودية لباقي دول الخليج",
@@ -2059,6 +2065,12 @@ export const articles = [
   },
   {
     slug: "retargeting-ads-saudi",
+    coverTitle: "زار متجرك\nوما اشترى؟",
+    coverSubtitle: "خصّص إعلان الرجوع حسب آخر خطوة",
+    coverTheme: "cobalt",
+    coverIcon: "basket",
+    coverStyle: "editorial-v2",
+    coverRefreshed: "2026-12-30",
     title:
       "كيف أسوي إعادة استهداف (ريتارجتنق) للي زاروا متجري أو تركوا السلة في السعودية والخليج؟ وكم أصرف عليها",
     seoTitle: "إعادة الاستهداف (Retargeting) لمتجرك: لمين وبكم وبأي إعلان",
@@ -2079,6 +2091,12 @@ export const articles = [
   },
   {
     slug: "google-ads-negative-keywords-saudi",
+    coverTitle: "بحث ما يخصك\nيسحب ميزانيتك؟",
+    coverSubtitle: "استبعد الكلمات اللي تجيب زيارات غير مناسبة",
+    coverTheme: "ink",
+    coverIcon: "page",
+    coverStyle: "editorial-v2",
+    coverRefreshed: "2026-12-30",
     title:
       "ليش Google Ads يصرف ميزانيتي على كلمات ما لها علاقة بنشاطي في السعودية والخليج؟ وكيف أوقف الهدر بالكلمات السلبية",
     seoTitle: "الكلمات السلبية في Google Ads: كيف توقف هدر الميزانية",
@@ -2099,6 +2117,12 @@ export const articles = [
   },
   {
     slug: "meta-advantage-plus-sales-saudi",
+    coverTitle: "متى تخلي ميتا\nتختار جمهورك؟",
+    coverSubtitle: "افحص تتبّع المبيعات قبل تشغيل الحملة",
+    coverTheme: "paper",
+    coverIcon: "wallet",
+    coverStyle: "editorial-v2",
+    coverRefreshed: "2026-12-30",
     title:
       "هل أستخدم حملات Advantage+ للمبيعات في ميتا لمتجري في السعودية والخليج؟ ومتى تنفع ومتى تخرب",
     seoTitle: "حملات Advantage+ للمبيعات في ميتا: متى تنفع متجرك؟",
@@ -2119,6 +2143,12 @@ export const articles = [
   },
   {
     slug: "ai-marketing-team-saudi",
+    coverTitle: "فريق تسويق\nبالذكاء الاصطناعي",
+    coverSubtitle: "رتّب الأدوار من بحث السوق إلى التنفيذ",
+    coverTheme: "ink",
+    coverIcon: "message",
+    coverStyle: "editorial-v2",
+    coverRefreshed: "2026-12-30",
     title:
       "كيف أبني فريق تسويق بالذكاء الاصطناعي لمتجري أو شركتي في السعودية والخليج؟ الأدوار الثمانية وكيف تشتغل",
     seoTitle: "فريق تسويق بالذكاء الاصطناعي في السعودية: 8 أدوار",
