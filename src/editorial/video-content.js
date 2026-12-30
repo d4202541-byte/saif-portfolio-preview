@@ -1,10 +1,9 @@
 // The AI video and motion graphics service page (/services/ai-video-motion/).
 // Arabic only. Client brands are not named on the page.
 //
-// MEDIA_BASE is the one place that says where the video files live. They are
-// served from the site itself (public-editorial/video/motion/) at full 1080p.
-// To move them to another server or CDN, upload the same file names there and
-// set VITE_VIDEO_MEDIA_BASE (e.g. https://media.example.com/motion/).
+// Videos play from YouTube (Saif's channel saif_sho, uploaded Dec 30 2026, the
+// client pieces unlisted). Only the poster images live on the site, in
+// public-editorial/video/motion/ (or VITE_VIDEO_MEDIA_BASE if set).
 import { sitePath } from "../paths";
 
 const external = import.meta.env?.VITE_VIDEO_MEDIA_BASE;
@@ -31,6 +30,7 @@ export const videoPage = {
   ],
   featured: {
     file: "course-launch-film",
+    youtube: "auvpjRI9agc",
     title: "فيلم إطلاق منصة تعليمية «من أول فكرة إلى آخر شهادة»",
     meta: "فيلم إطلاق · 90 ثانية · تعليق صوتي",
     story:
@@ -45,6 +45,7 @@ export const videoPage = {
       items: [
         {
           file: "fahad-story",
+          youtube: "HX8zcAmaRBs",
           title: "قصة فهد: «هالشق خطير ولا عادي؟»",
           meta: "18 ثانية · تطبيق استشارات هندسية",
           story:
@@ -52,6 +53,7 @@ export const videoPage = {
         },
         {
           file: "fahad-house",
+          youtube: "eJotxOh_4xo",
           title: "قصة فهد: شراء البيت",
           meta: "20 ثانية · 60fps",
           story:
@@ -59,6 +61,7 @@ export const videoPage = {
         },
         {
           file: "fahad-leak",
+          youtube: "-wsYabWqwD8",
           title: "قصة فهد: تسريب السقف",
           meta: "18 ثانية · تعليق صوتي",
           story:
@@ -66,6 +69,7 @@ export const videoPage = {
         },
         {
           file: "property-ai",
+          youtube: "sGfM-xo18c8",
           title: "مالك عقار بين المكالمات والأوراق",
           meta: "21 ثانية · لقطات AI + موشن",
           story:
@@ -81,12 +85,14 @@ export const videoPage = {
       items: [
         {
           file: "course-five-units",
+          youtube: "bjLk8ofor0M",
           title: "«جهّز دورة في خمس وحدات»",
           meta: "19 ثانية · مقطع ميزة",
           story: "طلب واحد للمساعد الذكي، خطة، ملاحظة، ثم ختم الموافقة.",
         },
         {
           file: "course-brand-colors",
+          youtube: "iHTrsuCN6c0",
           title: "«أكاديميتك. بهويّتك.»",
           meta: "15 ثانية · مقطع ميزة",
           story:
@@ -94,6 +100,7 @@ export const videoPage = {
         },
         {
           file: "course-after-thanks",
+          youtube: "hqgJTNuM2aI",
           title: "ريل «بعد شكرًا»",
           meta: "13 ثانية · لقطة ورقية بالذكاء الاصطناعي",
           story:
@@ -109,6 +116,7 @@ export const videoPage = {
       items: [
         {
           file: "legal-brand",
+          youtube: "lBhZ6MwMcrw",
           title: "فيديو هوية لتطبيق قانوني",
           meta: "32 ثانية · ستوري وريلز",
           story:
@@ -116,6 +124,7 @@ export const videoPage = {
         },
         {
           file: "ai-team-roles",
+          youtube: "Er7Lwap63Fg",
           title: "فريق تسويق بالذكاء الاصطناعي في 8 أدوار",
           meta: "ريل موشن · من أعمالي",
           story: "شرح خدمة كاملة بصريًا: كل دور في الفريق يظهر ببطاقة وحركة.",
