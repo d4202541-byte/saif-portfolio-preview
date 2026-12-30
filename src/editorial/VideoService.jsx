@@ -20,10 +20,14 @@ const waHref = () =>
 
 // The page loads only a poster per video. YouTube's player is added when the
 // visitor presses play, so the page stays light and the video streams.
+// Only YouTube's own embed options trim the player (no control bar, no
+// captions or annotations, related videos from this channel only); nothing
+// covers or hides YouTube's own branding, which its terms forbid.
 const ytSrc = (id) =>
   "https://www.youtube-nocookie.com/embed/" +
   id +
-  "?autoplay=1&rel=0&playsinline=1&modestbranding=1";
+  "?autoplay=1&controls=0&rel=0&playsinline=1&modestbranding=1" +
+  "&iv_load_policy=3&cc_load_policy=0&fs=0&disablekb=1";
 
 function Clip({ item, wide = false }) {
   const [playing, setPlaying] = useState(false);
