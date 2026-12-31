@@ -2171,6 +2171,12 @@ export const articles = [
   },
   {
     slug: "read-monthly-ads-report-saudi",
+    coverStyle: "editorial-v2",
+    coverTheme: "ink",
+    coverIcon: "page",
+    coverRefreshed: "2026-12-31",
+    coverSubtitle: "قارن طلبات التقرير بطلبات متجرك",
+    coverTitle: "تقرير الإعلانات\nوش تقرأ أول؟",
     title:
       "كيف أقرأ تقرير الإعلانات الشهري من المسوق أو الوكالة في السعودية والخليج؟ وش الأرقام اللي لازم أسأل عنها",
     seoTitle: "كيف تقرأ تقرير الإعلانات الشهري من المسوق؟ أرقام وأسئلة",
@@ -2191,6 +2197,12 @@ export const articles = [
   },
   {
     slug: "youtube-ads-saudi",
+    coverStyle: "editorial-v2",
+    coverTheme: "cobalt",
+    coverIcon: "wallet",
+    coverRefreshed: "2026-12-31",
+    coverSubtitle: "حدّد هدف الفيديو قبل ما تبدأ",
+    coverTitle: "إعلانات يوتيوب\nتستاهل ميزانيتك؟",
     title:
       "هل إعلانات يوتيوب تنفع متجري أو نشاطي في السعودية والخليج؟ وكيف أبدأها بدون ما أضيع الميزانية",
     seoTitle: "إعلانات يوتيوب في السعودية: متى تنفع وكيف تبدأ بدون هدر",
@@ -2237,6 +2249,12 @@ export const articles = [
   },
   {
     slug: "clinic-booking-no-show-saudi",
+    coverStyle: "editorial-v2",
+    coverTheme: "paper",
+    coverIcon: "clock",
+    coverRefreshed: "2026-12-31",
+    coverSubtitle: "راجع وقت الرد والتذكير بالموعد",
+    coverTitle: "يحجزون بالعيادة\nوما يحضرون؟",
     title:
       "ليش عملاء العيادة يتواصلون من الإعلان ويحجزون وما يحضرون في السعودية والخليج؟ وكيف أقلل الغياب",
     seoTitle: "عملاء العيادة يحجزون وما يحضرون: كيف تقلل الغياب؟",
@@ -2257,6 +2275,12 @@ export const articles = [
   },
   {
     slug: "meta-lookalike-audience-saudi",
+    coverStyle: "editorial-v2",
+    coverTheme: "ink",
+    coverIcon: "basket",
+    coverRefreshed: "2026-12-31",
+    coverSubtitle: "اختبر قائمة المشترين مقابل الاستهداف الواسع",
+    coverTitle: "جمهور يشبه\nمين من عملائك؟",
     title:
       "هل الجمهور المشابه (Lookalike) في ميتا لسه ينفع لمتجري في السعودية والخليج؟ وكيف أسويه صح",
     seoTitle: "الجمهور المشابه Lookalike في ميتا: هل لسه ينفع لمتجرك؟",
@@ -2434,6 +2458,11 @@ export const articles = [
   },
   {
     slug: "furniture-store-ads-saudi",
+    coverStyle: "editorial-v2",
+    coverTheme: "sand",
+    coverIcon: "sofa",
+    coverRefreshed: "2026-12-31",
+    coverSubtitle: "وضّح المقاس والخامة وتكلفة التركيب",
     coverTitle: "يعجبهم الأثاث\nوما يشترون؟",
     title:
       "كيف أعلن لمتجر أثاث ومفروشات في السعودية إذا المنتج غالي والعميل يسأل ويطول قبل ما يشتري؟",
