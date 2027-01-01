@@ -2484,6 +2484,11 @@ export const articles = [
   },
   {
     slug: "gifts-flowers-ads-saudi",
+    coverStyle: "editorial-v2",
+    coverTheme: "sand",
+    coverIcon: "gift",
+    coverRefreshed: "2027-01-01",
+    coverSubtitle: "حدّد نطاق التوصيل وآخر وقت للطلب",
     coverTitle: "الهدية تعجبهم\nوالتوصيل يضيّعها؟",
     title:
       "كيف أعلن لمتجر هدايا وورد في السعودية وأستغل المناسبات بدون ما تضيع الطلبات بسبب التوصيل والتجهيز؟",
@@ -2505,6 +2510,11 @@ export const articles = [
   },
   {
     slug: "menswear-store-ads-saudi",
+    coverStyle: "editorial-v2",
+    coverTheme: "paper",
+    coverIcon: "shirt",
+    coverRefreshed: "2027-01-01",
+    coverSubtitle: "وضّح القصّة والخامة وطريقة القياس",
     coverTitle: "الثوب يعجبهم\nوالمقاس يوقفهم؟",
     title:
       "كيف أعلن لمتجر ثياب وأشمغة وملابس رجالية في السعودية وأجيب طلبات مناسبة بدل أسئلة ومرتجعات؟",
@@ -2526,6 +2536,11 @@ export const articles = [
   },
   {
     slug: "specialty-coffee-store-ads-saudi",
+    coverStyle: "editorial-v2",
+    coverTheme: "ink",
+    coverIcon: "coffee",
+    coverRefreshed: "2027-01-01",
+    coverSubtitle: "اربط وصف المحصول بطريقة التحضير",
     coverTitle: "يشتري القهوة\nوما يرجع يطلب؟",
     title:
       "لو عندك متجر قهوة مختصة في السعودية: كيف تعلن عنه وتخلي العميل يختار المحصول المناسب ويرجع يطلب؟",
@@ -2547,6 +2562,11 @@ export const articles = [
   },
   {
     slug: "google-tag-manager-salla-zid",
+    coverStyle: "editorial-v2",
+    coverTheme: "cobalt",
+    coverIcon: "page",
+    coverRefreshed: "2027-01-01",
+    coverSubtitle: "راجع الربط في سلة وزد قبل إضافة وسم",
     title:
       "كيف أربط Google Tag Manager بمتجري على سلة أو زد في السعودية؟ ومتى أحتاجه أصلًا",
     seoTitle: "ربط Google Tag Manager بسلة أو زد: متى تحتاجه وكيف",
@@ -2568,6 +2588,11 @@ export const articles = [
   },
   {
     slug: "google-ads-call-tracking-saudi",
+    coverStyle: "editorial-v2",
+    coverTheme: "sand",
+    coverIcon: "clock",
+    coverRefreshed: "2027-01-01",
+    coverSubtitle: "فرّق بين اتصال من الإعلان وآخر من موقعك",
     title:
       "كيف أتتبع المكالمات اللي تجي من إعلانات جوجل لعيادتي أو شركتي في السعودية والخليج؟",
     seoTitle: "تتبع المكالمات من Google Ads للعيادات والشركات",
